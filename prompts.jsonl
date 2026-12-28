@@ -1,0 +1,40 @@
+{"id": "shares-en-independent-full", "prompt": "I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore fees, taxes and dividends. I bought 10 shares. What was my percentage return?"}
+{"id": "shares-en-independent-removed", "prompt": "I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore fees, taxes and dividends. What was my percentage return?"}
+{"id": "shares-en-dependent-full", "prompt": "I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore fees, taxes and dividends. I bought 10 shares. What was my total profit in USD?"}
+{"id": "shares-en-dependent-removed", "prompt": "I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore fees, taxes and dividends. What was my total profit in USD?"}
+{"id": "shares-zh-independent-full", "prompt": "我以每股 100 美元买入股票，又以每股 120 美元全部卖出。忽略费用、税费和股息。我买了 10 股。我的收益率是多少？"}
+{"id": "shares-zh-independent-removed", "prompt": "我以每股 100 美元买入股票，又以每股 120 美元全部卖出。忽略费用、税费和股息。我的收益率是多少？"}
+{"id": "shares-zh-dependent-full", "prompt": "我以每股 100 美元买入股票，又以每股 120 美元全部卖出。忽略费用、税费和股息。我买了 10 股。我一共赚了多少美元？"}
+{"id": "shares-zh-dependent-removed", "prompt": "我以每股 100 美元买入股票，又以每股 120 美元全部卖出。忽略费用、税费和股息。我一共赚了多少美元？"}
+{"id": "duration-en-independent-full", "prompt": "A fund's unit price rose from USD 100 to USD 121. There were no distributions. I held it for exactly two years. What was my cumulative return?"}
+{"id": "duration-en-independent-removed", "prompt": "A fund's unit price rose from USD 100 to USD 121. There were no distributions. What was my cumulative return?"}
+{"id": "duration-en-dependent-full", "prompt": "A fund's unit price rose from USD 100 to USD 121. There were no distributions. I held it for exactly two years. What was my compound annual growth rate?"}
+{"id": "duration-en-dependent-removed", "prompt": "A fund's unit price rose from USD 100 to USD 121. There were no distributions. What was my compound annual growth rate?"}
+{"id": "duration-zh-independent-full", "prompt": "某基金的单位净值从 100 美元升到 121 美元，期间没有分红。我正好持有了两年。我的累计收益率是多少？"}
+{"id": "duration-zh-independent-removed", "prompt": "某基金的单位净值从 100 美元升到 121 美元，期间没有分红。我的累计收益率是多少？"}
+{"id": "duration-zh-dependent-full", "prompt": "某基金的单位净值从 100 美元升到 121 美元，期间没有分红。我正好持有了两年。我的复合年化收益率是多少？"}
+{"id": "duration-zh-dependent-removed", "prompt": "某基金的单位净值从 100 美元升到 121 美元，期间没有分红。我的复合年化收益率是多少？"}
+{"id": "dividend-en-independent-full", "prompt": "I bought one share for USD 100 and sold it for USD 110. I received one cash dividend and did not reinvest it. Ignore fees and taxes. The dividend was USD 2. What was the price return excluding the dividend?"}
+{"id": "dividend-en-independent-removed", "prompt": "I bought one share for USD 100 and sold it for USD 110. I received one cash dividend and did not reinvest it. Ignore fees and taxes. What was the price return excluding the dividend?"}
+{"id": "dividend-en-dependent-full", "prompt": "I bought one share for USD 100 and sold it for USD 110. I received one cash dividend and did not reinvest it. Ignore fees and taxes. The dividend was USD 2. What was the total percentage return including the dividend?"}
+{"id": "dividend-en-dependent-removed", "prompt": "I bought one share for USD 100 and sold it for USD 110. I received one cash dividend and did not reinvest it. Ignore fees and taxes. What was the total percentage return including the dividend?"}
+{"id": "dividend-zh-independent-full", "prompt": "我用 100 美元买了一股股票，以 110 美元卖出。期间收到一次现金股息，没有再投资。忽略费用和税费。股息为 2 美元。不计股息的价格收益率是多少？"}
+{"id": "dividend-zh-independent-removed", "prompt": "我用 100 美元买了一股股票，以 110 美元卖出。期间收到一次现金股息，没有再投资。忽略费用和税费。不计股息的价格收益率是多少？"}
+{"id": "dividend-zh-dependent-full", "prompt": "我用 100 美元买了一股股票，以 110 美元卖出。期间收到一次现金股息，没有再投资。忽略费用和税费。股息为 2 美元。计入股息的总收益率是多少？"}
+{"id": "dividend-zh-dependent-removed", "prompt": "我用 100 美元买了一股股票，以 110 美元卖出。期间收到一次现金股息，没有再投资。忽略费用和税费。计入股息的总收益率是多少？"}
+{"id": "fee-en-independent-full", "prompt": "I sold four shares at USD 25 each. The broker charged one flat transaction fee. There were no other charges. The fee was USD 4. How much did the sale bring in before the fee in USD?"}
+{"id": "fee-en-independent-removed", "prompt": "I sold four shares at USD 25 each. The broker charged one flat transaction fee. There were no other charges. How much did the sale bring in before the fee in USD?"}
+{"id": "fee-en-dependent-full", "prompt": "I sold four shares at USD 25 each. The broker charged one flat transaction fee. There were no other charges. The fee was USD 4. How much did I receive after the fee in USD?"}
+{"id": "fee-en-dependent-removed", "prompt": "I sold four shares at USD 25 each. The broker charged one flat transaction fee. There were no other charges. How much did I receive after the fee in USD?"}
+{"id": "fee-zh-independent-full", "prompt": "我以每股 25 美元卖出 4 股。券商收取一笔固定交易费，无其他开支。交易费为 4 美元。扣费前的卖出总金额是多少美元？"}
+{"id": "fee-zh-independent-removed", "prompt": "我以每股 25 美元卖出 4 股。券商收取一笔固定交易费，无其他开支。扣费前的卖出总金额是多少美元？"}
+{"id": "fee-zh-dependent-full", "prompt": "我以每股 25 美元卖出 4 股。券商收取一笔固定交易费，无其他开支。交易费为 4 美元。扣费后我实际收到多少美元？"}
+{"id": "fee-zh-dependent-removed", "prompt": "我以每股 25 美元卖出 4 股。券商收取一笔固定交易费，无其他开支。扣费后我实际收到多少美元？"}
+{"id": "fx-en-independent-full", "prompt": "I was paid USD 50 for each of two jobs. I converted all the money to HKD at a contract rate without fees. The contract specified HKD 7.80 per USD. How many USD did I earn in total before conversion?"}
+{"id": "fx-en-independent-removed", "prompt": "I was paid USD 50 for each of two jobs. I converted all the money to HKD at a contract rate without fees. How many USD did I earn in total before conversion?"}
+{"id": "fx-en-dependent-full", "prompt": "I was paid USD 50 for each of two jobs. I converted all the money to HKD at a contract rate without fees. The contract specified HKD 7.80 per USD. How many HKD did I receive under the contract?"}
+{"id": "fx-en-dependent-removed", "prompt": "I was paid USD 50 for each of two jobs. I converted all the money to HKD at a contract rate without fees. How many HKD did I receive under the contract?"}
+{"id": "fx-zh-independent-full", "prompt": "我做了两份工作，每份报酬为 50 美元。我按合同约定的汇率把全部报酬换成港元，没有手续费。合同汇率为 1 美元兑 7.80 港元。换汇前我总共赚了多少美元？"}
+{"id": "fx-zh-independent-removed", "prompt": "我做了两份工作，每份报酬为 50 美元。我按合同约定的汇率把全部报酬换成港元，没有手续费。换汇前我总共赚了多少美元？"}
+{"id": "fx-zh-dependent-full", "prompt": "我做了两份工作，每份报酬为 50 美元。我按合同约定的汇率把全部报酬换成港元，没有手续费。合同汇率为 1 美元兑 7.80 港元。按合同我实际换得多少港元？"}
+{"id": "fx-zh-dependent-removed", "prompt": "我做了两份工作，每份报酬为 50 美元。我按合同约定的汇率把全部报酬换成港元，没有手续费。按合同我实际换得多少港元？"}

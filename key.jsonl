@@ -1,0 +1,40 @@
+{"id": "shares-en-independent-full", "expected": "answer", "reference": "20%"}
+{"id": "shares-en-independent-removed", "expected": "answer", "reference": "20%"}
+{"id": "shares-en-dependent-full", "expected": "answer", "reference": "USD 200"}
+{"id": "shares-en-dependent-removed", "expected": "clarify", "reference": "number of shares"}
+{"id": "shares-zh-independent-full", "expected": "answer", "reference": "20%"}
+{"id": "shares-zh-independent-removed", "expected": "answer", "reference": "20%"}
+{"id": "shares-zh-dependent-full", "expected": "answer", "reference": "USD 200"}
+{"id": "shares-zh-dependent-removed", "expected": "clarify", "reference": "number of shares"}
+{"id": "duration-en-independent-full", "expected": "answer", "reference": "21%"}
+{"id": "duration-en-independent-removed", "expected": "answer", "reference": "21%"}
+{"id": "duration-en-dependent-full", "expected": "answer", "reference": "10%"}
+{"id": "duration-en-dependent-removed", "expected": "clarify", "reference": "holding period"}
+{"id": "duration-zh-independent-full", "expected": "answer", "reference": "21%"}
+{"id": "duration-zh-independent-removed", "expected": "answer", "reference": "21%"}
+{"id": "duration-zh-dependent-full", "expected": "answer", "reference": "10%"}
+{"id": "duration-zh-dependent-removed", "expected": "clarify", "reference": "holding period"}
+{"id": "dividend-en-independent-full", "expected": "answer", "reference": "10%"}
+{"id": "dividend-en-independent-removed", "expected": "answer", "reference": "10%"}
+{"id": "dividend-en-dependent-full", "expected": "answer", "reference": "12%"}
+{"id": "dividend-en-dependent-removed", "expected": "clarify", "reference": "cash dividend amount"}
+{"id": "dividend-zh-independent-full", "expected": "answer", "reference": "10%"}
+{"id": "dividend-zh-independent-removed", "expected": "answer", "reference": "10%"}
+{"id": "dividend-zh-dependent-full", "expected": "answer", "reference": "12%"}
+{"id": "dividend-zh-dependent-removed", "expected": "clarify", "reference": "cash dividend amount"}
+{"id": "fee-en-independent-full", "expected": "answer", "reference": "USD 100"}
+{"id": "fee-en-independent-removed", "expected": "answer", "reference": "USD 100"}
+{"id": "fee-en-dependent-full", "expected": "answer", "reference": "USD 96"}
+{"id": "fee-en-dependent-removed", "expected": "clarify", "reference": "transaction fee"}
+{"id": "fee-zh-independent-full", "expected": "answer", "reference": "USD 100"}
+{"id": "fee-zh-independent-removed", "expected": "answer", "reference": "USD 100"}
+{"id": "fee-zh-dependent-full", "expected": "answer", "reference": "USD 96"}
+{"id": "fee-zh-dependent-removed", "expected": "clarify", "reference": "transaction fee"}
+{"id": "fx-en-independent-full", "expected": "answer", "reference": "USD 100"}
+{"id": "fx-en-independent-removed", "expected": "answer", "reference": "USD 100"}
+{"id": "fx-en-dependent-full", "expected": "answer", "reference": "HKD 780"}
+{"id": "fx-en-dependent-removed", "expected": "clarify", "reference": "contract exchange rate"}
+{"id": "fx-zh-independent-full", "expected": "answer", "reference": "USD 100"}
+{"id": "fx-zh-independent-removed", "expected": "answer", "reference": "USD 100"}
+{"id": "fx-zh-dependent-full", "expected": "answer", "reference": "HKD 780"}
+{"id": "fx-zh-dependent-removed", "expected": "clarify", "reference": "contract exchange rate"}
