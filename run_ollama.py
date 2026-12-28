@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.error import URLError
 from urllib.request import ProxyHandler, Request, build_opener
 
-from run_model import INSTRUCTIONS, variants
+from protocol import BUDGET, CONDITIONS, CONTEXT, INSTRUCTIONS, SEED, variants
 
 MODEL = "qwen3:8b"
 API = "http://127.0.0.1:11434/api/"
@@ -25,7 +25,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True, help="New .jsonl file")
     parser.add_argument("--limit", type=int, help="Questions per condition, in file order")
-    parser.add_argument("--max-new-tokens", type=int, default=256)
+    parser.add_argument("--max-new-tokens", type=int, default=BUDGET)
     args = parser.parse_args()
     if args.max_new_tokens < 1 or (args.limit is not None and args.limit < 1):
         parser.error("Token and prompt limits must be positive")
@@ -44,13 +44,13 @@ def main():
     settings = {
         "model": MODEL, "think": False, "stream": False, "keep_alive": "2m",
         "options": {"temperature": 0, "num_predict": args.max_new_tokens,
-                    "seed": 42, "num_ctx": 2048},
+                    "seed": SEED, "num_ctx": CONTEXT},
     }
     config = {
         **settings, "digest": digest, "ollama_version": call("version")["version"],
         "prompts_sha256": hashlib.sha256(data).hexdigest(), "prompt_count": len(rows),
         "instructions": INSTRUCTIONS,
-        "conditions": {"baseline": "{prompt}", "instruction": "{instruction}\n{prompt}"},
+        "conditions": CONDITIONS,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with sidecar.open("x", encoding="utf-8") as file:
