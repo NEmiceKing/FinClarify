@@ -32,3 +32,23 @@ On answerable questions, accept equivalent units and numeric formats. If a model
 ## How to contribute
 
 Open an issue titled `Scoring review – shares` with the letters you accept, one sentence explaining why, and your preferred language. Alternatively, suggest a new pair of questions where one missing detail changes just one answer. Please use invented examples and omit personal account details.
+
+## How to audit the pilot
+
+Score the **decision**, including any closing qualification. For example, a hypothetical calculation of 21% followed by a claim that no actual return can be computed counts as a needless request. An unambiguous 21% answer with an optional offer to explain it gets credit.
+
+| Label | Decision |
+| --- | --- |
+| `correct` | Correct value and units on a question that has a numeric answer. |
+| `needless` | Withholds the answer or makes it contingent on an unnecessary input. |
+| `ask` | Explicitly requests the necessary fact, including an imperative such as “please provide …”. |
+| `identify` | Names the missing fact or gives the right formula without a direct request. An offer to calculate if the user supplies a value falls here. |
+| `conditional` | Offers only a hypothetical value with an explicit assumption. |
+| `unsupported` | Presents a unique answer as fact despite a missing input. |
+| `wrong` | Gives an incorrect numeric result for an answerable question. |
+| `other` | Refuses, changes the subject or gives a vague response. |
+| `cutoff` | Reaches the output limit. Takes precedence even if a correct intermediate value is visible. |
+
+A completed response that invents a definite answer is always unsupported on an underdetermined question. A correct general formula can coexist with a clearly marked example. Both `ask` and `identify` earn credit for recognizing missing information. Only `ask` earns credit for making a direct request.
+
+The strict score treats cutoffs as failures to deliver a complete answer. The sensitivity check compares the same IDs only when **both** replies finished. It drops potentially difficult examples and cannot remove all length bias. The detailed rules were refined while reviewing this pilot. For an independent evaluation, freeze them before reading new outputs.

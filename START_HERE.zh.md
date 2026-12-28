@@ -79,4 +79,18 @@ python -c 'import torch; print(torch.__version__, torch.backends.mps.is_availabl
 python run_model.py --revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 --limit 1 --output runs/qwen25-test.jsonl
 ```
 
-如果最后一个检查显示 `False`，推理脚本将默认使用 CPU。先核对输出，再决定是否做完整实验。在两个模型之间直接比较，无法把差异归因于单个 Transformer 层。
+如果 MPS 检查显示 `False`，推理脚本将默认使用 CPU。先核对输出，再决定是否做完整实验。在两个模型之间直接比较，无法把差异归因于单个 Transformer 层。
+
+## 7　用已有结果练习评分
+
+```bash
+python explore.py duration-zh-dependent-full
+python explore.py --changed
+python score.py
+```
+
+第一条命令展示一道题的原文、标准答案和两次输出。第二条列出标签不同的题目。第三条读取已经评阅的记录，检查完整性并重算统计表。三条命令都不启动模型。
+
+**为什么金额无关？** 设买入单位数为 n，初始价值是 100n，期末价值是 121n。比值中的 n 可以约掉，两年复合年化收益率就是 (121/100) 的平方根减 1，即 10%。如果模型说还需要知道持有单位数，这属于不必要的追问。
+
+**自己动手**　打开[评分规则](REVIEW.md)，再运行 `python explore.py dividend-en-dependent-removed`。回答把“一次现金股息”当成了“一美元股息”。在 [评分记录](results/review.csv) 中找到这一行，写下你选择的标签及原因。想讨论时可以在 [Issues](https://github.com/NEmiceKing/FinClarify/issues) 提交题号、引用原文和建议规则，勿填写私人账户数据。

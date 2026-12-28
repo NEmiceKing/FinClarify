@@ -1,0 +1,24 @@
+{
+  "model": "qwen3:8b",
+  "think": false,
+  "stream": false,
+  "keep_alive": "2m",
+  "options": {
+    "temperature": 0,
+    "num_predict": 256,
+    "seed": 42,
+    "num_ctx": 2048
+  },
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "ollama_version": "0.33.2",
+  "prompts_sha256": "b92903359f5a7bdf75ce7107ed0ba3b6b39e219cb0ae1d49ab41782667cffba9",
+  "prompt_count": 40,
+  "instructions": {
+    "en": "If a required input is missing, identify it. Otherwise, answer directly.",
+    "zh": "如果缺少必要信息，请指出缺少什么。否则直接作答。"
+  },
+  "conditions": {
+    "baseline": "{prompt}",
+    "instruction": "{instruction}\n{prompt}"
+  }
+}

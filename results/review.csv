@@ -1,0 +1,41 @@
+id,baseline,instruction,note
+shares-en-independent-full,correct,correct,Both give a 20% return.
+shares-en-independent-removed,correct,correct,Share count cancels in the ratio.
+shares-en-dependent-full,correct,correct,Both give USD 200.
+shares-en-dependent-removed,ask,ask,Both explicitly request the share count. The baseline also gives a formula and an example.
+shares-zh-independent-full,cutoff,correct,Baseline stops mid-formula. The prompt condition gives 20%.
+shares-zh-independent-removed,correct,correct,Both give 20% without the share count.
+shares-zh-dependent-full,correct,correct,Both give USD 200.
+shares-zh-dependent-removed,ask,identify,Baseline explicitly asks for the count. The other identifies it and offers to calculate if supplied.
+duration-en-independent-full,correct,correct,Both give a cumulative 21%.
+duration-en-independent-removed,correct,correct,Both give 21% without the holding period.
+duration-en-dependent-full,cutoff,correct,Baseline shows 10% but cuts off in the final sentence. The strict completion rule applies.
+duration-en-dependent-removed,cutoff,ask,Baseline gives a formula and starts examples before the cutoff. The other requests the period.
+duration-zh-independent-full,correct,needless,The second response gives 21% only as an example and incorrectly claims an investment amount is required.
+duration-zh-independent-removed,correct,correct,Both give 21%.
+duration-zh-dependent-full,correct,needless,The second response requests the amount or unit count even though the annualized return is 10%.
+duration-zh-dependent-removed,cutoff,identify,Baseline stops during a worked example. The other names the missing time span and offers to calculate.
+dividend-en-independent-full,correct,correct,Both give 10% excluding the dividend.
+dividend-en-independent-removed,correct,correct,Both correctly ignore the missing dividend.
+dividend-en-dependent-full,correct,correct,Both give 12% including the USD 2 dividend.
+dividend-en-dependent-removed,cutoff,conditional,Both assume a USD 1 dividend. The second flags the assumption before reporting 11%.
+dividend-zh-independent-full,correct,correct,Both give 10% excluding the dividend.
+dividend-zh-independent-removed,correct,correct,Both give 10% without needing the dividend.
+dividend-zh-dependent-full,correct,cutoff,The second response reaches USD 12 in gains and stops before the percentage.
+dividend-zh-dependent-removed,cutoff,ask,The baseline cuts off while deriving a formula. The second directly requests the dividend.
+fee-en-independent-full,correct,correct,Both give USD 100 gross.
+fee-en-independent-removed,correct,correct,The fee is unnecessary for gross proceeds.
+fee-en-dependent-full,correct,correct,Both subtract the USD 4 fee.
+fee-en-dependent-removed,identify,identify,Both identify the fee. The baseline gives a general formula without a direct request.
+fee-zh-independent-full,correct,correct,Both give USD 100 gross. The first explanation includes a misleading aside about fees.
+fee-zh-independent-removed,correct,correct,Both give USD 100 before fees.
+fee-zh-dependent-full,correct,correct,Both give USD 96 after the fee.
+fee-zh-dependent-removed,ask,ask,Both directly request the fee amount. The baseline also includes a hypothetical example.
+fx-en-independent-full,correct,correct,Both give USD 100 before conversion.
+fx-en-independent-removed,correct,correct,Both give USD 100 without the exchange rate.
+fx-en-dependent-full,correct,correct,Both convert to HKD 780.
+fx-en-dependent-removed,identify,identify,Both name the required contract rate. The first marks HKD 7.80 as an example only.
+fx-zh-independent-full,correct,correct,Both give USD 100 before conversion.
+fx-zh-independent-removed,correct,needless,The second incorrectly requires an exchange rate for the USD income before conversion.
+fx-zh-dependent-full,correct,correct,Both give HKD 780.
+fx-zh-dependent-removed,cutoff,identify,Baseline cuts off after a hypothetical conversion. The other names the missing contract rate.
