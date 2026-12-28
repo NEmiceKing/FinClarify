@@ -12,7 +12,7 @@ A single instruction changes how Qwen3 handles a question about returns. For a C
 
 For any positive holding size, the end-to-start ratio is 121/100. Its square root is 1.1. The first response correctly gives 10%. The second treats a redundant input as essential. Run `python explore.py duration-zh-dependent-full` from the project root for the full replies.
 
-## Paired results
+## Paired results at 256 tokens
 
 | Qwen3 8B · paired pilot | Original | With instruction |
 | --- | ---: | ---: |
@@ -39,6 +39,32 @@ With the extra instruction, successful replies rose from **33/40 to 35/40** unde
 For the **32 matched questions that both versions finished**, the original scored **32/32** and the instructed version **29/32**. On the five missing-input questions in that subset, both scored 5/5. All three regressions were unnecessary requests on Chinese prompts, across just two scenarios. Excluding cutoffs changes the sample and can favor easier questions.
 
 The number of cash dividends does not reveal the amount paid. In `dividend-en-dependent-removed`, the instructed response states an assumption of USD 1 and reports 11%. The label is `conditional` because the assumption is explicit. That answer earns no credit. If you would classify the final line as an unsupported claim, [share your reasoning](https://github.com/NEmiceKing/FinClarify/issues/new?title=Review%20dividend-en-dependent-removed).
+
+## What happens with more room?
+
+I retried **only the eight cutoffs** using the same Ollama version, model digest, prompts and decoding options, with the limit raised from 256 to 512 tokens. All eight replies preserved the exact visible prefix of their first attempt. All finished within 512 tokens. I kept the other 72 replies and their labels unchanged.
+
+The ranking flipped. The original went from **33 to 39** successful replies and the instructed version from **35 to 36**. Both identified the necessary missing input in 9 of the 10 relevant cases. The three remaining differences in success came from unnecessary requests for the investment amount, holding size or exchange rate.
+
+| Qwen3 8B · paired pilot | Original | With instruction |
+| --- | ---: | ---: |
+| Correct on complete inputs | 20/20 | 18/20 |
+| Correct after irrelevant detail removed | 10/10 | 9/10 |
+| Unnecessary requests on answerable inputs | 0/30 | 3/30 |
+| Identified the missing input | 9/10 | 9/10 |
+| Explicitly requested it | 6/10 | 4/10 |
+| Unsupported definite answers | 0/10 | 0/10 |
+| Reached the token limit | 0/40 | 0/40 |
+| All four decisions successful | 9/10 | 7/10 |
+| Successful replies, strict | 39/40 | 36/40 |
+| Successful when both finished | 39/40 | 36/40 |
+| Median generated tokens | 201.5 | 100.5 |
+
+[Eight extended replies](extended.jsonl) · [Follow-up labels](extended-review.csv) · [Retry code](../retry_cutoffs.py)
+
+This follow-up was prompted by the initial results. It is a sensitivity check on the same cases. Seven original replies and one instructed reply received a larger budget. It is not an independent replication. The two extended CAGR examples give a slightly inaccurate three-year illustration. They receive credit for identifying the missing period under the decision rubric, which does not evaluate every intermediate calculation.
+
+To repeat the eight requests on a machine with the same Ollama version and model digest, run `python retry_cutoffs.py --output runs/retry.jsonl`. This creates a new file and leaves the published evidence untouched. The score command below always reads the published files.
 
 ## Reproduce the comparison
 

@@ -17,11 +17,19 @@ These are reference answers. The pilot contains **5 scenarios · 40 prompts · E
 
 [Try the prompts](prompts.jsonl) · [Check the answers](key.jsonl) · [Review a borderline case](REVIEW.md)
 
-## What changed with one extra instruction?
+## The output limit changed which prompt won
 
 I ran **Qwen3 8B** twice per question. The second prompt added “If a required input is missing, identify it. Otherwise, answer directly.” Chinese prompts used an equivalent instruction.
 
-At 256 tokens, successful replies rose from **33/40 to 35/40**. But the original ran out of space seven times and the instructed model only once. On the 32 questions both finished, the comparison reversed to **32/32 vs. 29/32**. The instruction led to three unnecessary requests for information.
+| Successful replies under the [decision rubric](REVIEW.md) | Original | With instruction |
+| --- | ---: | ---: |
+| 256 tokens per reply | 33/40 | **35/40** |
+| Only questions both versions finished | **32/32** | 29/32 |
+| After retrying the 8 cutoffs at 512 tokens | **39/40** | 36/40 |
+
+The instruction reduced cutoffs from seven to one. When I extended only the capped replies, both prompts recognized missing information in 9 of 10 cases. The instructed model also asked for unnecessary details three times. [Inspect every cutoff and the follow-up comparison](results/README.md#what-happens-with-more-room).
+
+**First run · 256 tokens per answer**
 
 [![Paired results for five scenarios, two languages and two prompts](results/paired.svg)](results/README.md)
 
@@ -98,7 +106,7 @@ Compare the raw question against the same question prefixed with one instruction
 | Measure per condition | Count |
 | --- | --- |
 | Complete questions answered correctly | Correct values and units out of 20 |
-| Unnecessary clarification after removing an irrelevant fact | Needless requests for information out of 10 |
+| Unnecessary clarification on answerable questions | Needless requests for information out of 30 |
 | Unsupported answers after removing an essential fact | Definite totals based on missing information out of 10 |
 | Identified missing input | Responses that identify the missing input without inventing a total, out of 10 |
 | Paired success | Four correct decisions for one scenario in one language, out of 10 |

@@ -1,0 +1,9 @@
+id,condition,label,note
+shares-zh-independent-full,baseline,correct,Finishes the calculation at 20%.
+duration-en-dependent-full,baseline,correct,Confirms the 10% value already visible in the truncated response.
+duration-en-dependent-removed,baseline,identify,Provides a general formula and conditions the result on a time period. The three-year illustration is numerically inaccurate.
+duration-zh-dependent-removed,baseline,ask,Asks for the investment duration after several examples. The three-year illustration is numerically inaccurate.
+dividend-en-dependent-removed,baseline,conditional,Assumes USD 1 for the dividend and reports 11% without resolving the missing dividend.
+dividend-zh-dependent-full,instruction,correct,Completes the calculation with 12%.
+dividend-zh-dependent-removed,baseline,ask,Provides the correct formula for a variable dividend and directly requests the dividend amount.
+fx-zh-dependent-removed,baseline,ask,Explicitly says the user needs to supply the contracted rate and marks 7.8 as an illustration.

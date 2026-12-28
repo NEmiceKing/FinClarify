@@ -38,3 +38,13 @@ class ScoringTest(unittest.TestCase):
         source = render(load()[0])
         self.assertEqual(source, (ROOT / "results/paired.svg").read_text(encoding="utf-8"))
         self.assertEqual(len(ElementTree.fromstring(source).findall(".//{*}rect")), 81)
+
+    def test_cutoff_replay_keeps_completed_answers(self):
+        from score import extended_scores
+        before, original = load()
+        after, extended = extended_scores()
+        for (i, c), reply in original.items():
+            if not reply["truncated"]:
+                self.assertEqual(reply, extended[i, c])
+                self.assertEqual(before[i][c], after[i][c])
+        self.assertIn(table(after, extended), (ROOT / "results/README.md").read_text(encoding="utf-8"))

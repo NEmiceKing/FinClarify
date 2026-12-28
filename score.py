@@ -92,5 +92,31 @@ def table(rows, outputs):
     return "\n".join(lines)
 
 
+def extended_scores():
+    """Replace only the eight capped replies and verify their original text prefixes."""
+    rows, raw = load()
+    followups = read_jsonl(RESULTS / "extended.jsonl")
+    with (RESULTS / "extended-review.csv").open(encoding="utf-8", newline="") as file:
+        labels = list(csv.DictReader(file))
+    retry = {(r["id"], r["condition"]): r for r in followups}
+    reviewed = {(r["id"], r["condition"]): r["label"] for r in labels}
+    expected = {k for k, r in raw.items() if r["truncated"]}
+    if (set(retry) != expected or set(reviewed) != expected
+            or len(followups) != len(expected) or len(labels) != len(expected)):
+        raise ValueError("Expected exactly one follow-up and label per cutoff")
+    for (i, c), reply in retry.items():
+        first = raw[i, c]
+        if not reply["prefix_match"] or not reply["output"].startswith(first["output"]):
+            raise ValueError(f"Output changed before the original cutoff on {i}/{c}")
+        if not first["new_tokens"] < reply["new_tokens"] <= 512:
+            raise ValueError(f"Unexpected follow-up length on {i}/{c}")
+        rows[i][c] = reviewed[i, c]
+        raw[i, c] = reply
+    validate(read_jsonl(ROOT / "key.jsonl"), list(rows.values()), list(raw.values()))
+    return rows, raw
+
+
 if __name__ == "__main__":
     print(table(*load()))
+    print("\nWith only the cutoffs retried at 512 tokens\n")
+    print(table(*extended_scores()))
