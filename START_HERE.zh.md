@@ -52,3 +52,31 @@ git push -u origin review/formula
 ```
 
 先检查暂存区里的文件，再推送。修改场景时同时更新答案、测试和数据版本，保留旧结果对应的原始题目。
+
+## 5　用本地模型跑一次对照
+
+如果你有 Ollama 和 `qwen3:8b`，打开 Ollama 后执行以下命令。这里完全使用 Python 标准库，不需要安装 PyTorch。
+
+```bash
+ollama list
+python run_ollama.py --limit 4 --output runs/first.jsonl
+python -m json.tool --json-lines runs/first.jsonl
+```
+
+如果 `ollama list` 中还没有模型，再执行 `ollama pull qwen3:8b`。前四个问题覆盖一个英文场景，每个问题跑两次，共八条回答。先看最后两条，模型是否说明缺少股数？有没有主动请你补充？再看前六条，模型会不会在信息充分时过度追问？
+
+`baseline` 只使用原题。`instruction` 在原题前加一句同语言提示。两组都用新对话，其他设置相同。模型版本、输入摘要、生成参数保存在同名的 `.json` 文件。重新跑时请换文件名，避免覆盖实验。去掉 `--limit 4` 即可评测全部 40 条问题。
+
+**练习**　用 [REVIEW.md](REVIEW.md) 的规则给最后两条回答分别打分。把结论和原文证据放在自己的笔记里。只有在两组回答都完整时，才适合讨论模型有没有因为提示而改变判断。
+
+## 6　可选的 PyTorch 环境
+
+要在后续实验中逐层查看隐藏状态，可以另外运行 Hugging Face 版本。它使用不同的模型和推理后端，单独报告结果。初次下载需要约 3.1 GB 权重，另有依赖包和缓存开销。下面的版本清单面向 Python 3.13 的 Apple Silicon 环境。
+
+```bash
+python -m pip install -r requirements-hf.txt
+python -c 'import torch; print(torch.__version__, torch.backends.mps.is_available())'
+python run_model.py --revision 989aa7980e4cf806f80c7fef2b1adb7bc71aa306 --limit 1 --output runs/qwen25-test.jsonl
+```
+
+如果最后一个检查显示 `False`，推理脚本将默认使用 CPU。先核对输出，再决定是否做完整实验。在两个模型之间直接比较，无法把差异归因于单个 Transformer 层。

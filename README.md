@@ -11,7 +11,7 @@ I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore
 | What was my percentage return? | 20% | 20% |
 | How much money did I make? | $200 | **How many shares did you buy?** |
 
-These are reference answers. The pilot contains **5 scenarios · 40 prompts · English and Chinese**. Model evaluation is pending.
+These are reference answers. The pilot contains **5 scenarios · 40 prompts · English and Chinese**. The local evaluation scripts are ready.
 
 [Try the prompts](prompts.jsonl) · [Check the answers](key.jsonl) · [Review a borderline case](REVIEW.md)
 
@@ -42,9 +42,20 @@ python3 -m unittest -v
 
 [The generator](cases.py) rewrites two JSONL files. Feed only the `prompt` string to the model. The IDs reveal the experimental condition and must stay out of the model input. [The tests](test_cases.py) check record structure, the exact deletion and the reference mapping. Human review is still needed for natural phrasing and financial assumptions.
 
-## Planned evaluation
+## Run a paired experiment
 
-Start with [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct). Save the model revision, chat template, generation settings and raw output for each ID. Start each prompt in a fresh conversation. Compare the original model with one intervention under the same settings.
+Start Ollama with `qwen3:8b` installed. [The local runner](run_ollama.py) needs only Python's standard library. It checks the model digest, disables thinking and uses temperature 0. Each prompt starts a fresh conversation.
+
+```sh
+python run_ollama.py --limit 4 --output runs/first.jsonl
+python run_ollama.py --output runs/full.jsonl
+```
+
+Compare the raw question against the same question prefixed with one instruction in the question's language. Both scripts record the exact instruction, settings, prompt hash and model identifier in a companion JSON file. Use a new output name for each run.
+
+[The optional Transformers runner](run_model.py) targets [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) for future layer experiments. It requires a separate download. The two backends use different models. Analyze each pair of conditions separately.
+
+## Scoring
 
 | Measure per condition | Count |
 | --- | --- |
