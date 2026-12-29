@@ -2,7 +2,17 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.4 matched probes](results/v0.4/README.md) · [20 scenarios](data/v0.4/scenarios.json) · [v0.2 replies](results/v0.2/README.md) · [中文实验课](results/v0.4/GUIDE.zh.md)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.5 wording challenge](results/v0.5/README.md) · [v0.4 matched probes](results/v0.4/README.md) · [中文实验课](results/v0.5/GUIDE.zh.md)
+
+## v0.5 · Does a familiar keyword fool the probe?
+
+A cinema charges USD 12 for adults and USD 6 for children. **How much revenue came from adults?** Compare “The cinema admitted 25 adults” with “While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended.” Both imply USD 300.
+
+Across 12 new bilingual scenarios, a frozen layer 28 probe trained on v0.4 reached **91.7%** on direct wording, **74.0%** on synonyms and **53.1%** on keyword lures. In each style the two versions of a question are equally long. Refitting on 11 topics and testing on the twelfth yielded 54.2% on lures. These are original-prompt results.
+
+[![Linear probe generalization to direct, synonym and misleading wording](results/v0.5/probes.svg)](results/v0.5/README.md)
+
+[Study and replication](results/v0.5/README.md) · [Source scenarios](data/v0.5/scenarios.json) · [Inspect individual predictions](results/v0.5/predictions.csv)
 
 ## v0.4 · Same question, same token count, different answer
 
@@ -189,6 +199,6 @@ For the final row, both complete questions and the independent question after de
 
 ## Next experiment
 
-Can the probe still distinguish relevant facts when the question uses a synonym and the distractor repeats the exact keyword? A useful new scenario would keep both versions equal in token count while reversing the lexical cue. [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
+Does changing a hidden direction actually change how Qwen decides whether a necessary fact is missing? [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.

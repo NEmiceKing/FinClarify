@@ -1,0 +1,9 @@
+method,condition,layer,style,gains,losses,unchanged
+transfer,baseline,28,synonym,3,20,73
+transfer,baseline,28,lure,6,43,47
+refit,baseline,28,synonym,6,22,68
+refit,baseline,28,lure,6,40,50
+transfer,instruction,28,synonym,4,21,71
+transfer,instruction,28,lure,5,39,52
+refit,instruction,28,synonym,2,17,77
+refit,instruction,28,lure,5,39,52

@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 758" role="img">
+<title>Clarification probes across three wordings · FinClarify v0.5 · Qwen2.5 1.5B</title>
+<desc>Balanced accuracy across 28 layers for direct wording, synonyms and keyword lures. Rows compare transfer and refitting. Columns compare the original and instructed prompts.</desc>
+<rect width="1080" height="758" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28.00" y="40.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Clarification probes across three wordings</text>
+<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.5</text>
+<line x1="29.00" y1="72.00" x2="57.00" y2="72.00" stroke="#244cb4" stroke-width="2.4"/>
+<circle cx="43.00" cy="72.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="66.00" y="78.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Direct</text>
+<line x1="161.00" y1="72.00" x2="189.00" y2="72.00" stroke="#0a706a" stroke-width="2.4"/>
+<rect x="171.6" y="68.6" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<text x="198.00" y="78.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Synonym</text>
+<line x1="318.00" y1="72.00" x2="346.00" y2="72.00" stroke="#bb4910" stroke-width="2.4"/>
+<polygon points="332.00,66.83 337.17,72.00 332.00,77.17 326.83,72.00" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="355.00" y="78.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Keyword lure</text>
+<line x1="495.00" y1="72.00" x2="529.00" y2="72.00" stroke="#496079" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="542.00" y="78.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">50% reference</text>
+<text x="1052.00" y="78.00" text-anchor="end" font-size="16" font-weight="600" fill="#496079">Balanced accuracy</text>
+<line x1="28.00" y1="95.00" x2="1052.00" y2="95.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="76.00" y="132.00" text-anchor="start" font-size="19" font-weight="700" fill="#142c45">Transfer  /  Original prompt</text>
+<line x1="76.00" y1="334.00" x2="509.00" y2="334.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="339.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">20%</text>
+<line x1="76.00" y1="289.00" x2="509.00" y2="289.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="294.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">40%</text>
+<line x1="76.00" y1="266.50" x2="509.00" y2="266.50" stroke="#496079" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="64.00" y="271.50" text-anchor="end" font-size="14" font-weight="600" fill="#496079">50%</text>
+<line x1="76.00" y1="244.00" x2="509.00" y2="244.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="249.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">60%</text>
+<line x1="76.00" y1="199.00" x2="509.00" y2="199.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="204.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">80%</text>
+<line x1="76.00" y1="154.00" x2="509.00" y2="154.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="159.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">100%</text>
+<line x1="76.00" y1="334.00" x2="76.00" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="76.00" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">1</text>
+<line x1="140.15" y1="334.00" x2="140.15" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="140.15" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">5</text>
+<line x1="220.33" y1="334.00" x2="220.33" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="220.33" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">10</text>
+<line x1="300.52" y1="334.00" x2="300.52" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="300.52" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">15</text>
+<line x1="380.70" y1="334.00" x2="380.70" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="380.70" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">20</text>
+<line x1="460.89" y1="334.00" x2="460.89" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="460.89" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">25</text>
+<line x1="509.00" y1="334.00" x2="509.00" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="509.00" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">28</text>
+<rect x="69" y="369" width="447" height="34" fill="#eaf0f7" rx="7"/>
+<text x="81.00" y="392.00" text-anchor="start" font-size="15" font-weight="700" fill="#142c45">Layer 28</text>
+<polyline points="76.00,264.16 92.04,259.47 108.07,261.81 124.11,266.50 140.15,266.50 156.19,259.47 172.22,261.81 188.26,254.78 204.30,250.09 220.33,250.09 236.37,221.97 252.41,226.66 268.44,226.66 284.48,212.59 300.52,210.25 316.56,172.75 332.59,165.72 348.63,163.38 364.67,175.09 380.70,177.44 396.74,177.44 412.78,177.44 428.81,177.44 444.85,179.78 460.89,177.44 476.93,172.75 492.96,175.09 509.00,172.75" stroke="#244cb4" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="76.00" cy="264.16" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 1 · 51.0%</title></circle>
+<circle cx="124.11" cy="266.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 4 · 50.0%</title></circle>
+<circle cx="172.22" cy="261.81" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 7 · 52.1%</title></circle>
+<circle cx="220.33" cy="250.09" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 10 · 57.3%</title></circle>
+<circle cx="268.44" cy="226.66" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 13 · 67.7%</title></circle>
+<circle cx="316.56" cy="172.75" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 16 · 91.7%</title></circle>
+<circle cx="364.67" cy="175.09" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 19 · 90.6%</title></circle>
+<circle cx="412.78" cy="177.44" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 22 · 89.6%</title></circle>
+<circle cx="460.89" cy="177.44" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 25 · 89.6%</title></circle>
+<circle cx="509.00" cy="172.75" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 28 · 91.7%</title></circle>
+<circle cx="200.00" cy="386.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="213.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#244cb4">91.7%</text>
+<polyline points="76.00,264.16 92.04,261.81 108.07,257.12 124.11,280.56 140.15,266.50 156.19,266.50 172.22,268.84 188.26,261.81 204.30,261.81 220.33,259.47 236.37,247.75 252.41,264.16 268.44,252.44 284.48,247.75 300.52,250.09 316.56,214.94 332.59,200.87 348.63,196.19 364.67,200.87 380.70,210.25 396.74,219.63 412.78,210.25 428.81,210.25 444.85,207.91 460.89,210.25 476.93,207.91 492.96,207.91 509.00,212.59" stroke="#0a706a" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="72.6" y="260.756" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="120.711" y="277.163" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="168.822" y="265.444" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="216.933" y="256.069" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="265.044" y="249.037" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="313.156" y="211.537" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="361.267" y="197.475" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="409.378" y="206.85" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="457.489" y="206.85" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="505.6" y="209.194" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="314.6" y="382.6" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<text x="331.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#0a706a">74.0%</text>
+<polyline points="76.00,266.50 92.04,278.22 108.07,271.19 124.11,266.50 140.15,266.50 156.19,268.84 172.22,273.53 188.26,275.88 204.30,287.59 220.33,287.59 236.37,289.94 252.41,280.56 268.44,278.22 284.48,294.62 300.52,278.22 316.56,289.94 332.59,280.56 348.63,264.16 364.67,271.19 380.70,264.16 396.74,261.81 412.78,264.16 428.81,264.16 444.85,259.47 460.89,261.81 476.93,259.47 492.96,261.81 509.00,259.47" stroke="#bb4910" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="76.00,261.33 81.17,266.50 76.00,271.67 70.83,266.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 1 · 50.0%</title></polygon>
+<polygon points="124.11,261.33 129.28,266.50 124.11,271.67 118.95,266.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 4 · 50.0%</title></polygon>
+<polygon points="172.22,268.37 177.39,273.53 172.22,278.70 167.06,273.53" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 7 · 46.9%</title></polygon>
+<polygon points="220.33,282.43 225.50,287.59 220.33,292.76 215.17,287.59" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 10 · 40.6%</title></polygon>
+<polygon points="268.44,273.05 273.61,278.22 268.44,283.38 263.28,278.22" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 13 · 44.8%</title></polygon>
+<polygon points="316.56,284.77 321.72,289.94 316.56,295.10 311.39,289.94" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 16 · 39.6%</title></polygon>
+<polygon points="364.67,266.02 369.83,271.19 364.67,276.35 359.50,271.19" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 19 · 47.9%</title></polygon>
+<polygon points="412.78,258.99 417.94,264.16 412.78,269.32 407.61,264.16" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 22 · 51.0%</title></polygon>
+<polygon points="460.89,256.65 466.05,261.81 460.89,266.98 455.72,261.81" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 25 · 52.1%</title></polygon>
+<polygon points="509.00,254.30 514.17,259.47 509.00,264.63 503.83,259.47" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 28 · 53.1%</title></polygon>
+<polygon points="433.00,380.83 438.17,386.00 433.00,391.17 427.83,386.00" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="446.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#bb4910">53.1%</text>
+<text x="609.00" y="132.00" text-anchor="start" font-size="19" font-weight="700" fill="#142c45">Transfer  /  With instruction</text>
+<line x1="609.00" y1="334.00" x2="1042.00" y2="334.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="339.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">20%</text>
+<line x1="609.00" y1="289.00" x2="1042.00" y2="289.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="294.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">40%</text>
+<line x1="609.00" y1="266.50" x2="1042.00" y2="266.50" stroke="#496079" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="597.00" y="271.50" text-anchor="end" font-size="14" font-weight="600" fill="#496079">50%</text>
+<line x1="609.00" y1="244.00" x2="1042.00" y2="244.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="249.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">60%</text>
+<line x1="609.00" y1="199.00" x2="1042.00" y2="199.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="204.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">80%</text>
+<line x1="609.00" y1="154.00" x2="1042.00" y2="154.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="159.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">100%</text>
+<line x1="609.00" y1="334.00" x2="609.00" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="609.00" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">1</text>
+<line x1="673.15" y1="334.00" x2="673.15" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="673.15" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">5</text>
+<line x1="753.33" y1="334.00" x2="753.33" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="753.33" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">10</text>
+<line x1="833.52" y1="334.00" x2="833.52" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="833.52" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">15</text>
+<line x1="913.70" y1="334.00" x2="913.70" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="913.70" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">20</text>
+<line x1="993.89" y1="334.00" x2="993.89" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="993.89" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">25</text>
+<line x1="1042.00" y1="334.00" x2="1042.00" y2="339.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="1042.00" y="357.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">28</text>
+<rect x="602" y="369" width="447" height="34" fill="#eaf0f7" rx="7"/>
+<text x="614.00" y="392.00" text-anchor="start" font-size="15" font-weight="700" fill="#142c45">Layer 28</text>
+<polyline points="609.00,266.50 625.04,259.47 641.07,264.16 657.11,259.47 673.15,266.50 689.19,266.50 705.22,266.50 721.26,259.47 737.30,254.78 753.33,250.09 769.37,240.72 785.41,236.03 801.44,229.00 817.48,224.31 833.52,198.53 849.56,168.06 865.59,168.06 881.63,156.34 897.67,154.00 913.70,158.69 929.74,156.34 945.78,158.69 961.81,161.03 977.85,163.38 993.89,165.72 1009.93,168.06 1025.96,168.06 1042.00,168.06" stroke="#244cb4" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="609.00" cy="266.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 1 · 50.0%</title></circle>
+<circle cx="657.11" cy="259.47" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 4 · 53.1%</title></circle>
+<circle cx="705.22" cy="266.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 7 · 50.0%</title></circle>
+<circle cx="753.33" cy="250.09" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 10 · 57.3%</title></circle>
+<circle cx="801.44" cy="229.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 13 · 66.7%</title></circle>
+<circle cx="849.56" cy="168.06" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 16 · 93.8%</title></circle>
+<circle cx="897.67" cy="154.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 19 · 100.0%</title></circle>
+<circle cx="945.78" cy="158.69" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 22 · 97.9%</title></circle>
+<circle cx="993.89" cy="165.72" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 25 · 94.8%</title></circle>
+<circle cx="1042.00" cy="168.06" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 28 · 93.8%</title></circle>
+<circle cx="733.00" cy="386.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="746.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#244cb4">93.8%</text>
+<polyline points="609.00,264.16 625.04,264.16 641.07,266.50 657.11,261.81 673.15,266.50 689.19,264.16 705.22,266.50 721.26,259.47 737.30,259.47 753.33,257.12 769.37,252.44 785.41,245.41 801.44,254.78 817.48,250.09 833.52,231.34 849.56,205.56 865.59,217.28 881.63,191.50 897.67,198.53 913.70,200.87 929.74,203.22 945.78,198.53 961.81,205.56 977.85,203.22 993.89,207.91 1009.93,207.91 1025.96,207.91 1042.00,207.91" stroke="#0a706a" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="605.6" y="260.756" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="653.711" y="258.413" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="701.822" y="263.1" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="749.933" y="253.725" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="798.044" y="251.381" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="846.156" y="202.163" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="894.267" y="195.131" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="942.378" y="195.131" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="990.489" y="204.506" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="1038.6" y="204.506" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="847.6" y="382.6" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<text x="864.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#0a706a">76.0%</text>
+<polyline points="609.00,266.50 625.04,271.19 641.07,271.19 657.11,271.19 673.15,275.88 689.19,264.16 705.22,266.50 721.26,278.22 737.30,285.25 753.33,280.56 769.37,308.69 785.41,292.28 801.44,289.94 817.48,287.59 833.52,294.62 849.56,289.94 865.59,289.94 881.63,273.53 897.67,261.81 913.70,250.09 929.74,254.78 945.78,250.09 961.81,245.41 977.85,247.75 993.89,247.75 1009.93,247.75 1025.96,247.75 1042.00,247.75" stroke="#bb4910" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="609.00,261.33 614.17,266.50 609.00,271.67 603.83,266.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 1 · 50.0%</title></polygon>
+<polygon points="657.11,266.02 662.28,271.19 657.11,276.35 651.95,271.19" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 4 · 47.9%</title></polygon>
+<polygon points="705.22,261.33 710.39,266.50 705.22,271.67 700.06,266.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 7 · 50.0%</title></polygon>
+<polygon points="753.33,275.40 758.50,280.56 753.33,285.73 748.17,280.56" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 10 · 43.8%</title></polygon>
+<polygon points="801.44,284.77 806.61,289.94 801.44,295.10 796.28,289.94" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 13 · 39.6%</title></polygon>
+<polygon points="849.56,284.77 854.72,289.94 849.56,295.10 844.39,289.94" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 16 · 39.6%</title></polygon>
+<polygon points="897.67,256.65 902.83,261.81 897.67,266.98 892.50,261.81" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 19 · 52.1%</title></polygon>
+<polygon points="945.78,244.93 950.94,250.09 945.78,255.26 940.61,250.09" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 22 · 57.3%</title></polygon>
+<polygon points="993.89,242.58 999.05,247.75 993.89,252.92 988.72,247.75" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 25 · 58.3%</title></polygon>
+<polygon points="1042.00,242.58 1047.17,247.75 1042.00,252.92 1036.83,247.75" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 28 · 58.3%</title></polygon>
+<polygon points="966.00,380.83 971.17,386.00 966.00,391.17 960.83,386.00" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="979.00" y="392.00" text-anchor="start" font-size="16" font-weight="700" fill="#bb4910">58.3%</text>
+<text x="76.00" y="437.00" text-anchor="start" font-size="19" font-weight="700" fill="#142c45">Refit  /  Original prompt</text>
+<line x1="76.00" y1="639.00" x2="509.00" y2="639.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="644.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">20%</text>
+<line x1="76.00" y1="594.00" x2="509.00" y2="594.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="599.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">40%</text>
+<line x1="76.00" y1="571.50" x2="509.00" y2="571.50" stroke="#496079" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="64.00" y="576.50" text-anchor="end" font-size="14" font-weight="600" fill="#496079">50%</text>
+<line x1="76.00" y1="549.00" x2="509.00" y2="549.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="554.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">60%</text>
+<line x1="76.00" y1="504.00" x2="509.00" y2="504.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="509.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">80%</text>
+<line x1="76.00" y1="459.00" x2="509.00" y2="459.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="64.00" y="464.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">100%</text>
+<line x1="76.00" y1="639.00" x2="76.00" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="76.00" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">1</text>
+<line x1="140.15" y1="639.00" x2="140.15" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="140.15" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">5</text>
+<line x1="220.33" y1="639.00" x2="220.33" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="220.33" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">10</text>
+<line x1="300.52" y1="639.00" x2="300.52" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="300.52" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">15</text>
+<line x1="380.70" y1="639.00" x2="380.70" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="380.70" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">20</text>
+<line x1="460.89" y1="639.00" x2="460.89" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="460.89" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">25</text>
+<line x1="509.00" y1="639.00" x2="509.00" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="509.00" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">28</text>
+<rect x="69" y="674" width="447" height="34" fill="#eaf0f7" rx="7"/>
+<text x="81.00" y="697.00" text-anchor="start" font-size="15" font-weight="700" fill="#142c45">Layer 28</text>
+<polyline points="76.00,571.50 92.04,569.16 108.07,566.81 124.11,562.12 140.15,562.12 156.19,569.16 172.22,569.16 188.26,531.66 204.30,536.34 220.33,524.63 236.37,510.56 252.41,508.22 268.44,515.25 284.48,510.56 300.52,498.84 316.56,473.06 332.59,473.06 348.63,466.03 364.67,470.72 380.70,477.75 396.74,477.75 412.78,482.44 428.81,480.09 444.85,477.75 460.89,477.75 476.93,477.75 492.96,477.75 509.00,482.44" stroke="#244cb4" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="76.00" cy="571.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 1 · 50.0%</title></circle>
+<circle cx="124.11" cy="562.12" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 4 · 54.2%</title></circle>
+<circle cx="172.22" cy="569.16" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 7 · 51.0%</title></circle>
+<circle cx="220.33" cy="524.63" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 10 · 70.8%</title></circle>
+<circle cx="268.44" cy="515.25" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 13 · 75.0%</title></circle>
+<circle cx="316.56" cy="473.06" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 16 · 93.8%</title></circle>
+<circle cx="364.67" cy="470.72" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 19 · 94.8%</title></circle>
+<circle cx="412.78" cy="482.44" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 22 · 89.6%</title></circle>
+<circle cx="460.89" cy="477.75" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 25 · 91.7%</title></circle>
+<circle cx="509.00" cy="482.44" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 28 · 89.6%</title></circle>
+<circle cx="200.00" cy="691.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="213.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#244cb4">89.6%</text>
+<polyline points="76.00,569.16 92.04,571.50 108.07,576.19 124.11,573.84 140.15,571.50 156.19,580.88 172.22,576.19 188.26,557.44 204.30,550.41 220.33,566.81 236.37,545.72 252.41,557.44 268.44,555.09 284.48,545.72 300.52,538.69 316.56,519.94 332.59,512.91 348.63,510.56 364.67,508.22 380.70,512.91 396.74,512.91 412.78,515.25 428.81,517.59 444.85,515.25 460.89,517.59 476.93,515.25 492.96,515.25 509.00,519.94" stroke="#0a706a" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="72.6" y="565.756" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="120.711" y="570.444" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="168.822" y="572.787" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="216.933" y="563.413" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="265.044" y="551.694" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="313.156" y="516.537" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="361.267" y="504.819" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="409.378" y="511.85" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="457.489" y="514.194" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="505.6" y="516.537" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="314.6" y="687.6" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<text x="331.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#0a706a">72.9%</text>
+<polyline points="76.00,571.50 92.04,583.22 108.07,580.88 124.11,573.84 140.15,576.19 156.19,576.19 172.22,573.84 188.26,583.22 204.30,590.25 220.33,604.31 236.37,604.31 252.41,601.97 268.44,594.94 284.48,599.62 300.52,597.28 316.56,571.50 332.59,564.47 348.63,559.78 364.67,557.44 380.70,557.44 396.74,557.44 412.78,557.44 428.81,559.78 444.85,562.12 460.89,559.78 476.93,559.78 492.96,562.12 509.00,562.12" stroke="#bb4910" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="76.00,566.33 81.17,571.50 76.00,576.67 70.83,571.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 1 · 50.0%</title></polygon>
+<polygon points="124.11,568.68 129.28,573.84 124.11,579.01 118.95,573.84" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 4 · 49.0%</title></polygon>
+<polygon points="172.22,568.68 177.39,573.84 172.22,579.01 167.06,573.84" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 7 · 49.0%</title></polygon>
+<polygon points="220.33,599.15 225.50,604.31 220.33,609.48 215.17,604.31" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 10 · 35.4%</title></polygon>
+<polygon points="268.44,589.77 273.61,594.94 268.44,600.10 263.28,594.94" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 13 · 39.6%</title></polygon>
+<polygon points="316.56,566.33 321.72,571.50 316.56,576.67 311.39,571.50" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 16 · 50.0%</title></polygon>
+<polygon points="364.67,552.27 369.83,557.44 364.67,562.60 359.50,557.44" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 19 · 56.2%</title></polygon>
+<polygon points="412.78,552.27 417.94,557.44 412.78,562.60 407.61,557.44" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 22 · 56.2%</title></polygon>
+<polygon points="460.89,554.62 466.05,559.78 460.89,564.95 455.72,559.78" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 25 · 55.2%</title></polygon>
+<polygon points="509.00,556.96 514.17,562.12 509.00,567.29 503.83,562.12" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 28 · 54.2%</title></polygon>
+<polygon points="433.00,685.83 438.17,691.00 433.00,696.17 427.83,691.00" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="446.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#bb4910">54.2%</text>
+<text x="609.00" y="437.00" text-anchor="start" font-size="19" font-weight="700" fill="#142c45">Refit  /  With instruction</text>
+<line x1="609.00" y1="639.00" x2="1042.00" y2="639.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="644.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">20%</text>
+<line x1="609.00" y1="594.00" x2="1042.00" y2="594.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="599.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">40%</text>
+<line x1="609.00" y1="571.50" x2="1042.00" y2="571.50" stroke="#496079" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="597.00" y="576.50" text-anchor="end" font-size="14" font-weight="600" fill="#496079">50%</text>
+<line x1="609.00" y1="549.00" x2="1042.00" y2="549.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="554.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">60%</text>
+<line x1="609.00" y1="504.00" x2="1042.00" y2="504.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="509.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">80%</text>
+<line x1="609.00" y1="459.00" x2="1042.00" y2="459.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="597.00" y="464.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">100%</text>
+<line x1="609.00" y1="639.00" x2="609.00" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="609.00" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">1</text>
+<line x1="673.15" y1="639.00" x2="673.15" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="673.15" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">5</text>
+<line x1="753.33" y1="639.00" x2="753.33" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="753.33" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">10</text>
+<line x1="833.52" y1="639.00" x2="833.52" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="833.52" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">15</text>
+<line x1="913.70" y1="639.00" x2="913.70" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="913.70" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">20</text>
+<line x1="993.89" y1="639.00" x2="993.89" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="993.89" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">25</text>
+<line x1="1042.00" y1="639.00" x2="1042.00" y2="644.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="1042.00" y="662.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">28</text>
+<rect x="602" y="674" width="447" height="34" fill="#eaf0f7" rx="7"/>
+<text x="614.00" y="697.00" text-anchor="start" font-size="15" font-weight="700" fill="#142c45">Layer 28</text>
+<polyline points="609.00,571.50 625.04,566.81 641.07,569.16 657.11,557.44 673.15,571.50 689.19,566.81 705.22,571.50 721.26,534.00 737.30,529.31 753.33,510.56 769.37,524.63 785.41,515.25 801.44,522.28 817.48,512.91 833.52,489.47 849.56,470.72 865.59,468.38 881.63,459.00 897.67,459.00 913.70,463.69 929.74,463.69 945.78,468.38 961.81,468.38 977.85,473.06 993.89,473.06 1009.93,473.06 1025.96,470.72 1042.00,477.75" stroke="#244cb4" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="609.00" cy="571.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 1 · 50.0%</title></circle>
+<circle cx="657.11" cy="557.44" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 4 · 56.2%</title></circle>
+<circle cx="705.22" cy="571.50" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 7 · 50.0%</title></circle>
+<circle cx="753.33" cy="510.56" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 10 · 77.1%</title></circle>
+<circle cx="801.44" cy="522.28" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 13 · 71.9%</title></circle>
+<circle cx="849.56" cy="470.72" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 16 · 94.8%</title></circle>
+<circle cx="897.67" cy="459.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 19 · 100.0%</title></circle>
+<circle cx="945.78" cy="468.38" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 22 · 95.8%</title></circle>
+<circle cx="993.89" cy="473.06" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 25 · 93.8%</title></circle>
+<circle cx="1042.00" cy="477.75" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direct · layer 28 · 91.7%</title></circle>
+<circle cx="733.00" cy="691.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="746.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#244cb4">91.7%</text>
+<polyline points="609.00,571.50 625.04,569.16 641.07,571.50 657.11,573.84 673.15,571.50 689.19,569.16 705.22,571.50 721.26,559.78 737.30,555.09 753.33,566.81 769.37,541.03 785.41,548.06 801.44,555.09 817.48,550.41 833.52,531.66 849.56,517.59 865.59,510.56 881.63,498.84 897.67,501.19 913.70,503.53 929.74,503.53 945.78,503.53 961.81,505.87 977.85,508.22 993.89,510.56 1009.93,512.91 1025.96,510.56 1042.00,512.91" stroke="#0a706a" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="605.6" y="568.1" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="653.711" y="570.444" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="701.822" y="568.1" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="749.933" y="563.413" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="798.044" y="551.694" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="846.156" y="514.194" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="894.267" y="497.788" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="942.378" y="500.131" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="990.489" y="507.163" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="1038.6" y="509.506" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<rect x="847.6" y="687.6" width="6.8" height="6.8" fill="#0a706a" rx="1"/>
+<text x="864.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#0a706a">76.0%</text>
+<polyline points="609.00,569.16 625.04,585.56 641.07,569.16 657.11,576.19 673.15,580.88 689.19,576.19 705.22,576.19 721.26,587.91 737.30,590.25 753.33,585.56 769.37,599.62 785.41,604.31 801.44,604.31 817.48,606.66 833.52,594.94 849.56,573.84 865.59,571.50 881.63,564.47 897.67,550.41 913.70,552.75 929.74,557.44 945.78,557.44 961.81,557.44 977.85,557.44 993.89,555.09 1009.93,555.09 1025.96,555.09 1042.00,557.44" stroke="#bb4910" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="609.00,563.99 614.17,569.16 609.00,574.32 603.83,569.16" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 1 · 51.0%</title></polygon>
+<polygon points="657.11,571.02 662.28,576.19 657.11,581.35 651.95,576.19" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 4 · 47.9%</title></polygon>
+<polygon points="705.22,571.02 710.39,576.19 705.22,581.35 700.06,576.19" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 7 · 47.9%</title></polygon>
+<polygon points="753.33,580.40 758.50,585.56 753.33,590.73 748.17,585.56" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 10 · 43.8%</title></polygon>
+<polygon points="801.44,599.15 806.61,604.31 801.44,609.48 796.28,604.31" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 13 · 35.4%</title></polygon>
+<polygon points="849.56,568.68 854.72,573.84 849.56,579.01 844.39,573.84" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 16 · 49.0%</title></polygon>
+<polygon points="897.67,545.24 902.83,550.41 897.67,555.57 892.50,550.41" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 19 · 59.4%</title></polygon>
+<polygon points="945.78,552.27 950.94,557.44 945.78,562.60 940.61,557.44" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 22 · 56.2%</title></polygon>
+<polygon points="993.89,549.93 999.05,555.09 993.89,560.26 988.72,555.09" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 25 · 57.3%</title></polygon>
+<polygon points="1042.00,552.27 1047.17,557.44 1042.00,562.60 1036.83,557.44" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"><title>Keyword lure · layer 28 · 56.2%</title></polygon>
+<polygon points="966.00,685.83 971.17,691.00 966.00,696.17 960.83,691.00" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="979.00" y="697.00" text-anchor="start" font-size="16" font-weight="700" fill="#bb4910">56.2%</text>
+<text x="540.00" y="740.00" text-anchor="middle" font-size="16" font-weight="600" fill="#496079">Transformer layer</text>
+</g>
+</svg>

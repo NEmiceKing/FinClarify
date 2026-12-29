@@ -1,6 +1,8 @@
 # FinClarify 实验入门
 
-**最新实验是 [v0.4 · 扩充到 20 个场景，控制输入长度并重训线性探针](results/v0.4/GUIDE.zh.md)**。先运行 `python inspect_pair.py shares-zh-q1` 比较两条同为 95 个 token 的输入。已安装 NumPy 时，可运行 `python analyze_matched.py --output runs/matched-analysis` 复算。
+**先试 [v0.5 · 同义改写与关键词干扰](results/v0.5/GUIDE.zh.md)**。用 `python probe_challenge.py` 重算迁移和跨场景探针。
+
+**回顾 [v0.4 · 扩充到 20 个场景，控制输入长度并重训线性探针](results/v0.4/GUIDE.zh.md)**。先运行 `python inspect_pair.py shares-zh-q1` 比较两条同为 95 个 token 的输入。已安装 NumPy 时，可运行 `python analyze_matched.py --output runs/matched-analysis` 复算。
 
 想先学习如何提取隐藏状态和做 PCA，请从 [v0.3 · 28 层隐藏状态和线性探针](results/v0.3/GUIDE.zh.md) 开始。
 
