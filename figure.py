@@ -1,6 +1,9 @@
-"""Render the paired pilot matrix for GitHub using only the Python standard library."""
-from score import CONDITIONS, RESULTS, load
+"""Render a paired experiment matrix for GitHub with the Python standard library."""
+import argparse
+from score import CONDITIONS, load, result_dir
 
+HEADERS = {"v0.1": ("Qwen3 8B", "Paired pilot", 21),
+           "v0.2": ("Qwen2.5 1.5B", "v0.2 benchmark", 18)}
 SCENARIOS = {
     "shares": "Shares", "duration": "Duration", "dividend": "Dividend",
     "fee": "Fee", "fx": "FX rate",
@@ -23,10 +26,11 @@ PALETTE = {
 }
 
 
-def render(rows):
+def render(rows, version="v0.1"):
+    model, subtitle, font_size = HEADERS[version]
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 494" role="img">',
-        '<title>Qwen3 8B decisions in five scenarios, each in English and Chinese</title>',
+        f'<title>{model} decisions in five scenarios, each in English and Chinese</title>',
         '<rect width="960" height="494" rx="14" fill="#f8fafc"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
     ]
@@ -35,8 +39,8 @@ def render(rows):
         svg.append(f'<text x="{x}" y="{y}" text-anchor="{align}" font-size="{size}" '
                    f'fill="{color}" font-weight="{weight}">{content}</text>')
 
-    text(24, 36, "Qwen3 8B", 21, align="start", weight=700)
-    text(24, 60, "Paired pilot", 15, align="start")
+    text(24, 36, model, font_size, align="start", weight=700)
+    text(24, 60, subtitle, 15, align="start")
     for j, title in enumerate(("Original prompt", "With instruction")):
         cx = 363 + j * 389
         text(cx, 36, title, 19, weight=700)
@@ -61,4 +65,9 @@ def render(rows):
 
 
 if __name__ == "__main__":
-    (RESULTS / "paired.svg").write_text(render(load()[0]), encoding="utf-8")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version", choices=HEADERS, default="v0.1",
+                        help="v0.1 Qwen3 8B (default) or v0.2 Qwen2.5 1.5B")
+    version = parser.parse_args().version
+    rows, _ = load(version)
+    (result_dir(version) / "paired.svg").write_text(render(rows, version), encoding="utf-8")
