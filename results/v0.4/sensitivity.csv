@@ -1,0 +1,13 @@
+method,condition,balanced_accuracy,accuracy,tp,tn,fp,fn,both_correct,one_correct,neither_correct,pair_accuracy,margin_win_rate
+majority,baseline,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+tokens,baseline,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+characters,baseline,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+overlap,baseline,0.6136363636,0.6136363636,31,23,21,13,10,34,0,0.2272727273,1
+trigrams,baseline,0.5,0.5,0,44,0,44,0,44,0,0,0.7954545455
+layer28,baseline,0.7386363636,0.7386363636,31,34,10,13,21,23,0,0.4772727273,1
+majority,instruction,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+tokens,instruction,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+characters,instruction,0.5,0.5,44,0,44,0,0,44,0,0,0.5
+overlap,instruction,0.6136363636,0.6136363636,31,23,21,13,10,34,0,0.2272727273,1
+trigrams,instruction,0.5113636364,0.5113636364,3,42,2,41,1,43,0,0.02272727273,0.8636363636
+layer28,instruction,0.7840909091,0.7840909091,32,37,7,12,25,19,0,0.5681818182,1

@@ -1,0 +1,527 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 690" role="img">
+<title>Layer 28 · Ranking and the zero threshold · Qwen2.5 1.5B</title>
+<desc>Each vertical line joins a pair of probe scores. Correct ranking puts the diamond above the circle. Both decisions are correct when the circle falls below zero and the diamond reaches or exceeds zero.</desc>
+<rect width="1080" height="690" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Layer 28 · Ranking and the zero threshold</text>
+<text x="1052.00" y="37.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.4</text>
+<circle cx="35.00" cy="69.00" r="5" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="49.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Answerable</text>
+<polygon points="235.00,62.70 241.30,69.00 235.00,75.30 228.70,69.00" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="249.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Needs clarification</text>
+<line x1="486.00" y1="60.00" x2="486.00" y2="78.00" stroke="#0a706a" stroke-width="4"/>
+<text x="501.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Both decisions correct</text>
+<line x1="787.00" y1="68.00" x2="819.00" y2="68.00" stroke="#bb4910" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="831.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Decision threshold at 0</text>
+<line x1="28.00" y1="91.00" x2="1052.00" y2="91.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="28.00" y="127.00" text-anchor="start" font-size="20" font-weight="700" fill="#142c45">Original</text>
+<text x="340.00" y="127.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Diamond above circle   79/80</text>
+<text x="1052.00" y="127.00" text-anchor="end" font-size="16" font-weight="700" fill="#0a706a">Both decisions correct   35/80</text>
+<text x="68.00" y="348.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.5</text>
+<line x1="80.00" y1="343.00" x2="1052.00" y2="343.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="299.50" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.25</text>
+<line x1="80.00" y1="294.50" x2="1052.00" y2="294.50" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="251.00" text-anchor="end" font-size="14" font-weight="400" fill="#bb4910">0</text>
+<line x1="80.00" y1="246.00" x2="1052.00" y2="246.00" stroke="#bb4910" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="68.00" y="202.50" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.25</text>
+<line x1="80.00" y1="197.50" x2="1052.00" y2="197.50" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="154.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.5</text>
+<line x1="80.00" y1="149.00" x2="1052.00" y2="149.00" stroke="#dbe4ed" stroke-width="1"/>
+<line x1="86.08" y1="314.24" x2="86.08" y2="263.00" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="86.08" cy="314.24" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q2 · Answerable · -0.35176</title></circle>
+<polygon points="86.08,258.22 90.86,263.00 86.08,267.79 81.29,263.00" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q2 · Needs clarification · -0.08765</title></polygon>
+<line x1="98.22" y1="314.75" x2="98.22" y2="251.11" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="98.22" cy="314.75" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q2 · Answerable · -0.35439</title></circle>
+<polygon points="98.22,246.32 103.01,251.11 98.22,255.90 93.44,251.11" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q2 · Needs clarification · -0.02633</title></polygon>
+<line x1="110.38" y1="302.14" x2="110.38" y2="261.95" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="110.38" cy="302.14" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q1 · Answerable · -0.28939</title></circle>
+<polygon points="110.38,257.17 115.16,261.95 110.38,266.74 105.59,261.95" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q1 · Needs clarification · -0.08224</title></polygon>
+<line x1="122.53" y1="308.56" x2="122.53" y2="253.21" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="122.53" cy="308.56" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q1 · Answerable · -0.32245</title></circle>
+<polygon points="122.53,248.42 127.31,253.21 122.53,258.00 117.74,253.21" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q1 · Needs clarification · -0.03716</title></polygon>
+<line x1="134.68" y1="315.67" x2="134.68" y2="244.52" stroke="#0a706a" stroke-width="3"/>
+<circle cx="134.68" cy="315.67" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q1 · Answerable · -0.35913</title></circle>
+<polygon points="134.68,239.73 139.46,244.52 134.68,249.31 129.89,244.52" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q1 · Needs clarification · 0.00763</title></polygon>
+<line x1="146.82" y1="297.89" x2="146.82" y2="262.28" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="146.82" cy="297.89" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q1 · Answerable · -0.26750</title></circle>
+<polygon points="146.82,257.49 151.61,262.28 146.82,267.07 142.04,262.28" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q1 · Needs clarification · -0.08392</title></polygon>
+<line x1="158.97" y1="308.35" x2="158.97" y2="247.11" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="158.97" cy="308.35" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q2 · Answerable · -0.32137</title></circle>
+<polygon points="158.97,242.33 163.76,247.11 158.97,251.90 154.19,247.11" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q2 · Needs clarification · -0.00574</title></polygon>
+<line x1="171.12" y1="279.78" x2="171.12" y2="275.49" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="171.12" cy="279.78" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q1 · Answerable · -0.17414</title></circle>
+<polygon points="171.12,270.70 175.91,275.49 171.12,280.28 166.34,275.49" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q1 · Needs clarification · -0.15201</title></polygon>
+<line x1="183.28" y1="289.04" x2="183.28" y2="258.92" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="183.28" cy="289.04" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q2 · Answerable · -0.22184</title></circle>
+<polygon points="183.28,254.13 188.06,258.92 183.28,263.71 178.49,258.92" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q2 · Needs clarification · -0.06660</title></polygon>
+<line x1="195.43" y1="294.94" x2="195.43" y2="250.78" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="195.43" cy="294.94" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q1 · Answerable · -0.25228</title></circle>
+<polygon points="195.43,245.99 200.21,250.78 195.43,255.57 190.64,250.78" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q1 · Needs clarification · -0.02464</title></polygon>
+<line x1="207.57" y1="303.09" x2="207.57" y2="242.00" stroke="#0a706a" stroke-width="3"/>
+<circle cx="207.57" cy="303.09" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q1 · Answerable · -0.29426</title></circle>
+<polygon points="207.57,237.21 212.36,242.00 207.57,246.79 202.79,242.00" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q1 · Needs clarification · 0.02062</title></polygon>
+<line x1="219.72" y1="281.89" x2="219.72" y2="259.33" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="219.72" cy="281.89" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q1 · Answerable · -0.18499</title></circle>
+<polygon points="219.72,254.54 224.51,259.33 219.72,264.12 214.94,259.33" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q1 · Needs clarification · -0.06872</title></polygon>
+<line x1="231.88" y1="286.95" x2="231.88" y2="251.20" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="231.88" cy="286.95" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q2 · Answerable · -0.21107</title></circle>
+<polygon points="231.88,246.41 236.66,251.20 231.88,255.99 227.09,251.20" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q2 · Needs clarification · -0.02681</title></polygon>
+<line x1="244.03" y1="277.44" x2="244.03" y2="257.03" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="244.03" cy="277.44" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q1 · Answerable · -0.16204</title></circle>
+<polygon points="244.03,252.24 248.81,257.03 244.03,261.82 239.24,257.03" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q1 · Needs clarification · -0.05686</title></polygon>
+<line x1="256.18" y1="272.87" x2="256.18" y2="258.57" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="256.18" cy="272.87" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q2 · Answerable · -0.13849</title></circle>
+<polygon points="256.18,253.78 260.96,258.57 256.18,263.36 251.39,258.57" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q2 · Needs clarification · -0.06480</title></polygon>
+<line x1="268.32" y1="279.48" x2="268.32" y2="251.43" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="268.32" cy="279.48" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q1 · Answerable · -0.17260</title></circle>
+<polygon points="268.32,246.65 273.11,251.43 268.32,256.22 263.54,251.43" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q1 · Needs clarification · -0.02801</title></polygon>
+<line x1="280.48" y1="281.47" x2="280.48" y2="248.49" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="280.48" cy="281.47" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q1 · Answerable · -0.18281</title></circle>
+<polygon points="280.48,243.70 285.26,248.49 280.48,253.28 275.69,248.49" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q1 · Needs clarification · -0.01284</title></polygon>
+<line x1="292.62" y1="272.32" x2="292.62" y2="257.56" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="292.62" cy="272.32" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q2 · Answerable · -0.13569</title></circle>
+<polygon points="292.62,252.77 297.41,257.56 292.62,262.34 287.84,257.56" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q2 · Needs clarification · -0.05956</title></polygon>
+<line x1="304.77" y1="276.36" x2="304.77" y2="251.37" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="304.77" cy="276.36" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q1 · Answerable · -0.15650</title></circle>
+<polygon points="304.77,246.58 309.56,251.37 304.77,256.16 299.99,251.37" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q1 · Needs clarification · -0.02769</title></polygon>
+<line x1="316.93" y1="273.81" x2="316.93" y2="253.11" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="316.93" cy="273.81" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q1 · Answerable · -0.14333</title></circle>
+<polygon points="316.93,248.32 321.71,253.11 316.93,257.89 312.14,253.11" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q1 · Needs clarification · -0.03663</title></polygon>
+<line x1="329.07" y1="279.25" x2="329.07" y2="247.44" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="329.07" cy="279.25" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q2 · Answerable · -0.17140</title></circle>
+<polygon points="329.07,242.66 333.86,247.44 329.07,252.23 324.29,247.44" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q2 · Needs clarification · -0.00745</title></polygon>
+<line x1="341.23" y1="278.11" x2="341.23" y2="248.50" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="341.23" cy="278.11" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q2 · Answerable · -0.16553</title></circle>
+<polygon points="341.23,243.71 346.01,248.50 341.23,253.29 336.44,248.50" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q2 · Needs clarification · -0.01289</title></polygon>
+<line x1="353.38" y1="278.24" x2="353.38" y2="247.12" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="353.38" cy="278.24" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q1 · Answerable · -0.16617</title></circle>
+<polygon points="353.38,242.34 358.16,247.12 353.38,251.91 348.59,247.12" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q1 · Needs clarification · -0.00579</title></polygon>
+<line x1="365.52" y1="269.03" x2="365.52" y2="253.84" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="365.52" cy="269.03" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q2 · Answerable · -0.11870</title></circle>
+<polygon points="365.52,249.05 370.31,253.84 365.52,258.63 360.74,253.84" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q2 · Needs clarification · -0.04041</title></polygon>
+<line x1="377.68" y1="272.17" x2="377.68" y2="248.22" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="377.68" cy="272.17" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q1 · Answerable · -0.13492</title></circle>
+<polygon points="377.68,243.44 382.46,248.22 377.68,253.01 372.89,248.22" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q1 · Needs clarification · -0.01147</title></polygon>
+<line x1="389.82" y1="265.57" x2="389.82" y2="252.20" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="389.82" cy="265.57" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q2 · Answerable · -0.10086</title></circle>
+<polygon points="389.82,247.41 394.61,252.20 389.82,256.99 385.04,252.20" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q2 · Needs clarification · -0.03196</title></polygon>
+<line x1="401.98" y1="284.11" x2="401.98" y2="228.75" stroke="#0a706a" stroke-width="3"/>
+<circle cx="401.98" cy="284.11" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q2 · Answerable · -0.19643</title></circle>
+<polygon points="401.98,223.96 406.76,228.75 401.98,233.53 397.19,228.75" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q2 · Needs clarification · 0.08894</title></polygon>
+<line x1="414.12" y1="270.52" x2="414.12" y2="242.00" stroke="#0a706a" stroke-width="3"/>
+<circle cx="414.12" cy="270.52" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q2 · Answerable · -0.12640</title></circle>
+<polygon points="414.12,237.21 418.91,242.00 414.12,246.78 409.34,242.00" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q2 · Needs clarification · 0.02064</title></polygon>
+<line x1="426.27" y1="260.02" x2="426.27" y2="248.32" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="426.27" cy="260.02" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q2 · Answerable · -0.07229</title></circle>
+<polygon points="426.27,243.53 431.06,248.32 426.27,253.11 421.49,248.32" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q2 · Needs clarification · -0.01195</title></polygon>
+<line x1="438.43" y1="262.84" x2="438.43" y2="241.33" stroke="#0a706a" stroke-width="3"/>
+<circle cx="438.43" cy="262.84" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q1 · Answerable · -0.08680</title></circle>
+<polygon points="438.43,236.54 443.21,241.33 438.43,246.12 433.64,241.33" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q1 · Needs clarification · 0.02407</title></polygon>
+<line x1="450.57" y1="260.30" x2="450.57" y2="243.76" stroke="#0a706a" stroke-width="3"/>
+<circle cx="450.57" cy="260.30" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q1 · Answerable · -0.07369</title></circle>
+<polygon points="450.57,238.97 455.36,243.76 450.57,248.55 445.79,243.76" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q1 · Needs clarification · 0.01153</title></polygon>
+<line x1="462.73" y1="254.86" x2="462.73" y2="248.99" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="462.73" cy="254.86" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q2 · Answerable · -0.04565</title></circle>
+<polygon points="462.73,244.20 467.51,248.99 462.73,253.78 457.94,248.99" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q2 · Needs clarification · -0.01543</title></polygon>
+<line x1="474.88" y1="274.59" x2="474.88" y2="228.27" stroke="#0a706a" stroke-width="3"/>
+<circle cx="474.88" cy="274.59" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q1 · Answerable · -0.14735</title></circle>
+<polygon points="474.88,223.48 479.66,228.27 474.88,233.06 470.09,228.27" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q1 · Needs clarification · 0.09140</title></polygon>
+<line x1="487.02" y1="266.52" x2="487.02" y2="234.20" stroke="#0a706a" stroke-width="3"/>
+<circle cx="487.02" cy="266.52" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q2 · Answerable · -0.10578</title></circle>
+<polygon points="487.02,229.41 491.81,234.20 487.02,238.99 482.24,234.20" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q2 · Needs clarification · 0.06084</title></polygon>
+<line x1="499.18" y1="253.83" x2="499.18" y2="245.60" stroke="#0a706a" stroke-width="3"/>
+<circle cx="499.18" cy="253.83" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q2 · Answerable · -0.04038</title></circle>
+<polygon points="499.18,240.81 503.96,245.60 499.18,250.39 494.39,245.60" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q2 · Needs clarification · 0.00207</title></polygon>
+<line x1="511.32" y1="272.28" x2="511.32" y2="226.94" stroke="#0a706a" stroke-width="3"/>
+<circle cx="511.32" cy="272.28" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q1 · Answerable · -0.13549</title></circle>
+<polygon points="511.32,222.15 516.11,226.94 511.32,231.73 506.54,226.94" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q1 · Needs clarification · 0.09826</title></polygon>
+<line x1="523.48" y1="254.18" x2="523.48" y2="243.80" stroke="#0a706a" stroke-width="3"/>
+<circle cx="523.48" cy="254.18" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q1 · Answerable · -0.04216</title></circle>
+<polygon points="523.48,239.01 528.26,243.80 523.48,248.59 518.69,243.80" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q1 · Needs clarification · 0.01133</title></polygon>
+<line x1="535.62" y1="249.29" x2="535.62" y2="246.94" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="535.62" cy="249.29" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q2 · Answerable · -0.01694</title></circle>
+<polygon points="535.62,242.15 540.41,246.94 535.62,251.73 530.84,246.94" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q2 · Needs clarification · -0.00485</title></polygon>
+<line x1="547.77" y1="258.35" x2="547.77" y2="236.52" stroke="#0a706a" stroke-width="3"/>
+<circle cx="547.77" cy="258.35" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q2 · Answerable · -0.06365</title></circle>
+<polygon points="547.77,231.73 552.56,236.52 547.77,241.31 542.99,236.52" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q2 · Needs clarification · 0.04887</title></polygon>
+<line x1="559.92" y1="257.66" x2="559.92" y2="236.48" stroke="#0a706a" stroke-width="3"/>
+<circle cx="559.92" cy="257.66" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q2 · Answerable · -0.06012</title></circle>
+<polygon points="559.92,231.70 564.71,236.48 559.92,241.27 555.14,236.48" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q2 · Needs clarification · 0.04905</title></polygon>
+<line x1="572.08" y1="250.67" x2="572.08" y2="243.09" stroke="#0a706a" stroke-width="3"/>
+<circle cx="572.08" cy="250.67" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q1 · Answerable · -0.02409</title></circle>
+<polygon points="572.08,238.30 576.86,243.09 572.08,247.88 567.29,243.09" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q1 · Needs clarification · 0.01499</title></polygon>
+<line x1="584.23" y1="255.79" x2="584.23" y2="236.01" stroke="#0a706a" stroke-width="3"/>
+<circle cx="584.23" cy="255.79" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q1 · Answerable · -0.05046</title></circle>
+<polygon points="584.23,231.22 589.01,236.01 584.23,240.80 579.44,236.01" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q1 · Needs clarification · 0.05149</title></polygon>
+<line x1="596.38" y1="255.73" x2="596.38" y2="234.52" stroke="#0a706a" stroke-width="3"/>
+<circle cx="596.38" cy="255.73" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q2 · Answerable · -0.05014</title></circle>
+<polygon points="596.38,229.74 601.16,234.52 596.38,239.31 591.59,234.52" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q2 · Needs clarification · 0.05915</title></polygon>
+<line x1="608.52" y1="249.27" x2="608.52" y2="236.82" stroke="#0a706a" stroke-width="3"/>
+<circle cx="608.52" cy="249.27" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q1 · Answerable · -0.01688</title></circle>
+<polygon points="608.52,232.04 613.31,236.82 608.52,241.61 603.74,236.82" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q1 · Needs clarification · 0.04730</title></polygon>
+<line x1="620.67" y1="252.66" x2="620.67" y2="232.78" stroke="#0a706a" stroke-width="3"/>
+<circle cx="620.67" cy="252.66" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q1 · Answerable · -0.03435</title></circle>
+<polygon points="620.67,228.00 625.46,232.78 620.67,237.57 615.89,232.78" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q1 · Needs clarification · 0.06812</title></polygon>
+<line x1="632.83" y1="252.38" x2="632.83" y2="232.38" stroke="#0a706a" stroke-width="3"/>
+<circle cx="632.83" cy="252.38" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q2 · Answerable · -0.03290</title></circle>
+<polygon points="632.83,227.59 637.61,232.38 632.83,237.16 628.04,232.38" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q2 · Needs clarification · 0.07023</title></polygon>
+<line x1="644.98" y1="265.23" x2="644.98" y2="219.07" stroke="#0a706a" stroke-width="3"/>
+<circle cx="644.98" cy="265.23" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q2 · Answerable · -0.09911</title></circle>
+<polygon points="644.98,214.29 649.76,219.07 644.98,223.86 640.19,219.07" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q2 · Needs clarification · 0.13879</title></polygon>
+<line x1="657.12" y1="252.83" x2="657.12" y2="231.04" stroke="#0a706a" stroke-width="3"/>
+<circle cx="657.12" cy="252.83" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q2 · Answerable · -0.03523</title></circle>
+<polygon points="657.12,226.26 661.91,231.04 657.12,235.83 652.34,231.04" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q2 · Needs clarification · 0.07710</title></polygon>
+<line x1="669.27" y1="271.49" x2="669.27" y2="211.09" stroke="#0a706a" stroke-width="3"/>
+<circle cx="669.27" cy="271.49" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q1 · Answerable · -0.13137</title></circle>
+<polygon points="669.27,206.30 674.06,211.09 669.27,215.88 664.49,211.09" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q1 · Needs clarification · 0.17995</title></polygon>
+<line x1="681.42" y1="242.65" x2="681.42" y2="239.75" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="681.42" cy="242.65" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q1 · Answerable · 0.01727</title></circle>
+<polygon points="681.42,234.96 686.21,239.75 681.42,244.54 676.64,239.75" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q1 · Needs clarification · 0.03222</title></polygon>
+<line x1="693.58" y1="282.91" x2="693.58" y2="198.42" stroke="#0a706a" stroke-width="3"/>
+<circle cx="693.58" cy="282.91" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q1 · Answerable · -0.19026</title></circle>
+<polygon points="693.58,193.64 698.36,198.42 693.58,203.21 688.79,198.42" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q1 · Needs clarification · 0.24524</title></polygon>
+<line x1="705.73" y1="259.38" x2="705.73" y2="221.60" stroke="#0a706a" stroke-width="3"/>
+<circle cx="705.73" cy="259.38" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q2 · Answerable · -0.06899</title></circle>
+<polygon points="705.73,216.81 710.51,221.60 705.73,226.38 700.94,221.60" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q2 · Needs clarification · 0.12579</title></polygon>
+<line x1="717.88" y1="249.25" x2="717.88" y2="229.82" stroke="#0a706a" stroke-width="3"/>
+<circle cx="717.88" cy="249.25" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q2 · Answerable · -0.01676</title></circle>
+<polygon points="717.88,225.03 722.66,229.82 717.88,234.61 713.09,229.82" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q2 · Needs clarification · 0.08341</title></polygon>
+<line x1="730.02" y1="271.51" x2="730.02" y2="206.99" stroke="#0a706a" stroke-width="3"/>
+<circle cx="730.02" cy="271.51" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q1 · Answerable · -0.13151</title></circle>
+<polygon points="730.02,202.21 734.81,206.99 730.02,211.78 725.24,206.99" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q1 · Needs clarification · 0.20107</title></polygon>
+<line x1="742.17" y1="261.34" x2="742.17" y2="215.84" stroke="#0a706a" stroke-width="3"/>
+<circle cx="742.17" cy="261.34" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q2 · Answerable · -0.07908</title></circle>
+<polygon points="742.17,211.05 746.96,215.84 742.17,220.63 737.39,215.84" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q2 · Needs clarification · 0.15545</title></polygon>
+<line x1="754.33" y1="242.20" x2="754.33" y2="233.83" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="754.33" cy="242.20" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q2 · Answerable · 0.01960</title></circle>
+<polygon points="754.33,229.04 759.11,233.83 754.33,238.62 749.54,233.83" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q2 · Needs clarification · 0.06275</title></polygon>
+<line x1="766.48" y1="253.84" x2="766.48" y2="219.92" stroke="#0a706a" stroke-width="3"/>
+<circle cx="766.48" cy="253.84" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q1 · Answerable · -0.04042</title></circle>
+<polygon points="766.48,215.13 771.26,219.92 766.48,224.71 761.69,219.92" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q1 · Needs clarification · 0.13442</title></polygon>
+<line x1="778.62" y1="244.47" x2="778.62" y2="222.92" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="778.62" cy="244.47" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q1 · Answerable · 0.00789</title></circle>
+<polygon points="778.62,218.13 783.41,222.92 778.62,227.70 773.84,222.92" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q1 · Needs clarification · 0.11899</title></polygon>
+<line x1="790.77" y1="248.70" x2="790.77" y2="218.66" stroke="#0a706a" stroke-width="3"/>
+<circle cx="790.77" cy="248.70" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q2 · Answerable · -0.01394</title></circle>
+<polygon points="790.77,213.88 795.56,218.66 790.77,223.45 785.99,218.66" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q2 · Needs clarification · 0.14091</title></polygon>
+<line x1="802.92" y1="231.05" x2="802.92" y2="232.40" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="802.92" cy="231.05" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q2 · Answerable · 0.07706</title></circle>
+<polygon points="802.92,227.61 807.71,232.40 802.92,237.19 798.14,232.40" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q2 · Needs clarification · 0.07010</title></polygon>
+<line x1="815.08" y1="246.39" x2="815.08" y2="215.47" stroke="#0a706a" stroke-width="3"/>
+<circle cx="815.08" cy="246.39" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q1 · Answerable · -0.00200</title></circle>
+<polygon points="815.08,210.68 819.86,215.47 815.08,220.26 810.29,215.47" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q1 · Needs clarification · 0.15736</title></polygon>
+<line x1="827.23" y1="245.57" x2="827.23" y2="214.82" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="827.23" cy="245.57" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q2 · Answerable · 0.00222</title></circle>
+<polygon points="827.23,210.03 832.01,214.82 827.23,219.61 822.44,214.82" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q2 · Needs clarification · 0.16073</title></polygon>
+<line x1="839.38" y1="240.56" x2="839.38" y2="216.36" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="839.38" cy="240.56" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q2 · Answerable · 0.02803</title></circle>
+<polygon points="839.38,211.57 844.16,216.36 839.38,221.15 834.59,216.36" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q2 · Needs clarification · 0.15277</title></polygon>
+<line x1="851.52" y1="265.13" x2="851.52" y2="187.49" stroke="#0a706a" stroke-width="3"/>
+<circle cx="851.52" cy="265.13" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q1 · Answerable · -0.09859</title></circle>
+<polygon points="851.52,182.70 856.31,187.49 851.52,192.28 846.74,187.49" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q1 · Needs clarification · 0.30161</title></polygon>
+<line x1="863.67" y1="258.32" x2="863.67" y2="193.74" stroke="#0a706a" stroke-width="3"/>
+<circle cx="863.67" cy="258.32" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q1 · Answerable · -0.06350</title></circle>
+<polygon points="863.67,188.95 868.46,193.74 863.67,198.53 858.89,193.74" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q1 · Needs clarification · 0.26939</title></polygon>
+<line x1="875.83" y1="257.19" x2="875.83" y2="192.21" stroke="#0a706a" stroke-width="3"/>
+<circle cx="875.83" cy="257.19" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q2 · Answerable · -0.05767</title></circle>
+<polygon points="875.83,187.42 880.61,192.21 875.83,197.00 871.04,192.21" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q2 · Needs clarification · 0.27727</title></polygon>
+<line x1="887.98" y1="232.21" x2="887.98" y2="209.67" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="887.98" cy="232.21" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q1 · Answerable · 0.07111</title></circle>
+<polygon points="887.98,204.89 892.76,209.67 887.98,214.46 883.19,209.67" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q1 · Needs clarification · 0.18725</title></polygon>
+<line x1="900.12" y1="243.08" x2="900.12" y2="196.56" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="900.12" cy="243.08" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q1 · Answerable · 0.01507</title></circle>
+<polygon points="900.12,191.78 904.91,196.56 900.12,201.35 895.34,196.56" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q1 · Needs clarification · 0.25482</title></polygon>
+<line x1="912.27" y1="227.42" x2="912.27" y2="209.44" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="912.27" cy="227.42" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q2 · Answerable · 0.09578</title></circle>
+<polygon points="912.27,204.66 917.06,209.44 912.27,214.23 907.49,209.44" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q2 · Needs clarification · 0.18843</title></polygon>
+<line x1="924.42" y1="252.52" x2="924.42" y2="181.02" stroke="#0a706a" stroke-width="3"/>
+<circle cx="924.42" cy="252.52" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q1 · Answerable · -0.03361</title></circle>
+<polygon points="924.42,176.23 929.21,181.02 924.42,185.80 919.64,181.02" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q1 · Needs clarification · 0.33497</title></polygon>
+<line x1="936.58" y1="223.10" x2="936.58" y2="206.36" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="936.58" cy="223.10" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q1 · Answerable · 0.11805</title></circle>
+<polygon points="936.58,201.57 941.36,206.36 936.58,211.15 931.79,206.36" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q1 · Needs clarification · 0.20433</title></polygon>
+<line x1="948.73" y1="230.27" x2="948.73" y2="195.90" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="948.73" cy="230.27" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q1 · Answerable · 0.08108</title></circle>
+<polygon points="948.73,191.11 953.51,195.90 948.73,200.69 943.94,195.90" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q1 · Needs clarification · 0.25823</title></polygon>
+<line x1="960.88" y1="222.46" x2="960.88" y2="199.44" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="960.88" cy="222.46" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q1 · Answerable · 0.12136</title></circle>
+<polygon points="960.88,194.65 965.66,199.44 960.88,204.22 956.09,199.44" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q1 · Needs clarification · 0.24002</title></polygon>
+<line x1="973.02" y1="211.34" x2="973.02" y2="207.67" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="973.02" cy="211.34" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q2 · Answerable · 0.17865</title></circle>
+<polygon points="973.02,202.88 977.81,207.67 973.02,212.45 968.24,207.67" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q2 · Needs clarification · 0.19760</title></polygon>
+<line x1="985.17" y1="213.18" x2="985.17" y2="201.29" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="985.17" cy="213.18" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q2 · Answerable · 0.16918</title></circle>
+<polygon points="985.17,196.50 989.96,201.29 985.17,206.08 980.39,201.29" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q2 · Needs clarification · 0.23046</title></polygon>
+<line x1="997.33" y1="216.53" x2="997.33" y2="190.71" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="997.33" cy="216.53" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q2 · Answerable · 0.15189</title></circle>
+<polygon points="997.33,185.92 1002.11,190.71 997.33,195.50 992.54,190.71" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q2 · Needs clarification · 0.28499</title></polygon>
+<line x1="1009.48" y1="246.50" x2="1009.48" y2="159.45" stroke="#0a706a" stroke-width="3"/>
+<circle cx="1009.48" cy="246.50" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q2 · Answerable · -0.00258</title></circle>
+<polygon points="1009.48,154.66 1014.26,159.45 1009.48,164.24 1004.69,159.45" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q2 · Needs clarification · 0.44613</title></polygon>
+<line x1="1021.62" y1="222.43" x2="1021.62" y2="182.55" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1021.62" cy="222.43" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q1 · Answerable · 0.12148</title></circle>
+<polygon points="1021.62,177.77 1026.41,182.55 1021.62,187.34 1016.84,182.55" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q1 · Needs clarification · 0.32704</title></polygon>
+<line x1="1033.78" y1="203.58" x2="1033.78" y2="197.88" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1033.78" cy="203.58" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q2 · Answerable · 0.21864</title></circle>
+<polygon points="1033.78,193.09 1038.56,197.88 1033.78,202.67 1028.99,197.88" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q2 · Needs clarification · 0.24805</title></polygon>
+<line x1="1045.92" y1="216.65" x2="1045.92" y2="168.33" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1045.92" cy="216.65" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q2 · Answerable · 0.15129</title></circle>
+<polygon points="1045.92,163.54 1050.71,168.33 1045.92,173.12 1041.14,168.33" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q2 · Needs clarification · 0.40035</title></polygon>
+<text x="28.00" y="388.00" text-anchor="start" font-size="20" font-weight="700" fill="#142c45">With instruction</text>
+<text x="340.00" y="388.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Diamond above circle   79/80</text>
+<text x="1052.00" y="388.00" text-anchor="end" font-size="16" font-weight="700" fill="#0a706a">Both decisions correct   43/80</text>
+<text x="68.00" y="609.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-1</text>
+<line x1="80.00" y1="604.00" x2="1052.00" y2="604.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="560.50" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.5</text>
+<line x1="80.00" y1="555.50" x2="1052.00" y2="555.50" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="512.00" text-anchor="end" font-size="14" font-weight="400" fill="#bb4910">0</text>
+<line x1="80.00" y1="507.00" x2="1052.00" y2="507.00" stroke="#bb4910" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="68.00" y="463.50" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.5</text>
+<line x1="80.00" y1="458.50" x2="1052.00" y2="458.50" stroke="#dbe4ed" stroke-width="1"/>
+<text x="68.00" y="415.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">1</text>
+<line x1="80.00" y1="410.00" x2="1052.00" y2="410.00" stroke="#dbe4ed" stroke-width="1"/>
+<line x1="86.08" y1="564.66" x2="86.08" y2="519.82" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="86.08" cy="564.66" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q1 · Answerable · -0.59439</title></circle>
+<polygon points="86.08,515.04 90.86,519.82 86.08,524.61 81.29,519.82" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q1 · Needs clarification · -0.13221</title></polygon>
+<line x1="98.22" y1="551.13" x2="98.22" y2="523.66" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="98.22" cy="551.13" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q1 · Answerable · -0.45497</title></circle>
+<polygon points="98.22,518.87 103.01,523.66 98.22,528.44 93.44,523.66" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q1 · Needs clarification · -0.17170</title></polygon>
+<line x1="110.38" y1="549.59" x2="110.38" y2="523.08" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="110.38" cy="549.59" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q2 · Answerable · -0.43907</title></circle>
+<polygon points="110.38,518.29 115.16,523.08 110.38,527.87 105.59,523.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q2 · Needs clarification · -0.16580</title></polygon>
+<line x1="122.53" y1="562.92" x2="122.53" y2="506.70" stroke="#0a706a" stroke-width="3"/>
+<circle cx="122.53" cy="562.92" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q2 · Answerable · -0.57651</title></circle>
+<polygon points="122.53,501.91 127.31,506.70 122.53,511.49 117.74,506.70" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-en-q2 · Needs clarification · 0.00310</title></polygon>
+<line x1="134.68" y1="542.76" x2="134.68" y2="526.22" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="134.68" cy="542.76" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q2 · Answerable · -0.36868</title></circle>
+<polygon points="134.68,521.44 139.46,526.22 134.68,531.01 129.89,526.22" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q2 · Needs clarification · -0.19818</title></polygon>
+<line x1="146.82" y1="534.05" x2="146.82" y2="528.32" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="146.82" cy="534.05" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q2 · Answerable · -0.27886</title></circle>
+<polygon points="146.82,523.53 151.61,528.32 146.82,533.10 142.04,528.32" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q2 · Needs clarification · -0.21974</title></polygon>
+<line x1="158.97" y1="535.95" x2="158.97" y2="523.08" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="158.97" cy="535.95" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q2 · Answerable · -0.29844</title></circle>
+<polygon points="158.97,518.29 163.76,523.08 158.97,527.87 154.19,523.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q2 · Needs clarification · -0.16580</title></polygon>
+<line x1="171.12" y1="534.85" x2="171.12" y2="523.96" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="171.12" cy="534.85" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q1 · Answerable · -0.28713</title></circle>
+<polygon points="171.12,519.18 175.91,523.96 171.12,528.75 166.34,523.96" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-en-q1 · Needs clarification · -0.17488</title></polygon>
+<line x1="183.28" y1="552.83" x2="183.28" y2="504.95" stroke="#0a706a" stroke-width="3"/>
+<circle cx="183.28" cy="552.83" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q1 · Answerable · -0.47253</title></circle>
+<polygon points="183.28,500.16 188.06,504.95 183.28,509.74 178.49,504.95" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q1 · Needs clarification · 0.02114</title></polygon>
+<line x1="195.43" y1="559.07" x2="195.43" y2="497.47" stroke="#0a706a" stroke-width="3"/>
+<circle cx="195.43" cy="559.07" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q1 · Answerable · -0.53679</title></circle>
+<polygon points="195.43,492.68 200.21,497.47 195.43,502.25 190.64,497.47" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q1 · Needs clarification · 0.09829</title></polygon>
+<line x1="207.57" y1="548.02" x2="207.57" y2="508.40" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="207.57" cy="548.02" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q1 · Answerable · -0.42291</title></circle>
+<polygon points="207.57,503.61 212.36,508.40 207.57,513.18 202.79,508.40" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q1 · Needs clarification · -0.01440</title></polygon>
+<line x1="219.72" y1="532.15" x2="219.72" y2="519.28" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="219.72" cy="532.15" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q1 · Answerable · -0.25932</title></circle>
+<polygon points="219.72,514.50 224.51,519.28 219.72,524.07 214.94,519.28" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q1 · Needs clarification · -0.12664</title></polygon>
+<line x1="231.88" y1="551.39" x2="231.88" y2="494.95" stroke="#0a706a" stroke-width="3"/>
+<circle cx="231.88" cy="551.39" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q2 · Answerable · -0.45759</title></circle>
+<polygon points="231.88,490.16 236.66,494.95 231.88,499.74 227.09,494.95" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-en-q2 · Needs clarification · 0.12425</title></polygon>
+<line x1="244.03" y1="530.55" x2="244.03" y2="515.74" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="244.03" cy="530.55" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q2 · Answerable · -0.24280</title></circle>
+<polygon points="244.03,510.95 248.81,515.74 244.03,520.53 239.24,515.74" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>subscription-zh-q2 · Needs clarification · -0.09008</title></polygon>
+<line x1="256.18" y1="530.52" x2="256.18" y2="514.98" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="256.18" cy="530.52" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q1 · Answerable · -0.24250</title></circle>
+<polygon points="256.18,510.20 260.96,514.98 256.18,519.77 251.39,514.98" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q1 · Needs clarification · -0.08232</title></polygon>
+<line x1="268.32" y1="527.91" x2="268.32" y2="517.53" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="268.32" cy="527.91" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q2 · Answerable · -0.21559</title></circle>
+<polygon points="268.32,512.74 273.11,517.53 268.32,522.31 263.54,517.53" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-zh-q2 · Needs clarification · -0.10851</title></polygon>
+<line x1="280.48" y1="529.73" x2="280.48" y2="515.17" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="280.48" cy="529.73" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q1 · Answerable · -0.23438</title></circle>
+<polygon points="280.48,510.39 285.26,515.17 280.48,519.96 275.69,515.17" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q1 · Needs clarification · -0.08426</title></polygon>
+<line x1="292.62" y1="544.26" x2="292.62" y2="498.39" stroke="#0a706a" stroke-width="3"/>
+<circle cx="292.62" cy="544.26" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q1 · Answerable · -0.38411</title></circle>
+<polygon points="292.62,493.60 297.41,498.39 292.62,503.18 287.84,498.39" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-en-q1 · Needs clarification · 0.08873</title></polygon>
+<line x1="304.77" y1="529.50" x2="304.77" y2="511.80" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="304.77" cy="529.50" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q2 · Answerable · -0.23197</title></circle>
+<polygon points="304.77,507.01 309.56,511.80 304.77,516.59 299.99,511.80" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q2 · Needs clarification · -0.04948</title></polygon>
+<line x1="316.93" y1="521.48" x2="316.93" y2="519.35" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="316.93" cy="521.48" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q1 · Answerable · -0.14923</title></circle>
+<polygon points="316.93,514.56 321.71,519.35 316.93,524.14 312.14,519.35" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q1 · Needs clarification · -0.12731</title></polygon>
+<line x1="329.07" y1="524.79" x2="329.07" y2="512.81" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="329.07" cy="524.79" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q1 · Answerable · -0.18336</title></circle>
+<polygon points="329.07,508.02 333.86,512.81 329.07,517.60 324.29,512.81" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-zh-q1 · Needs clarification · -0.05990</title></polygon>
+<line x1="341.23" y1="528.27" x2="341.23" y2="509.08" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="341.23" cy="528.27" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q1 · Answerable · -0.21925</title></circle>
+<polygon points="341.23,504.29 346.01,509.08 341.23,513.87 336.44,509.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>stall-zh-q1 · Needs clarification · -0.02146</title></polygon>
+<line x1="353.38" y1="553.15" x2="353.38" y2="484.01" stroke="#0a706a" stroke-width="3"/>
+<circle cx="353.38" cy="553.15" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q2 · Answerable · -0.47574</title></circle>
+<polygon points="353.38,479.22 358.16,484.01 353.38,488.80 348.59,484.01" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-en-q2 · Needs clarification · 0.23700</title></polygon>
+<line x1="365.52" y1="552.40" x2="365.52" y2="482.98" stroke="#0a706a" stroke-width="3"/>
+<circle cx="365.52" cy="552.40" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q1 · Answerable · -0.46801</title></circle>
+<polygon points="365.52,478.19 370.31,482.98 365.52,487.77 360.74,482.98" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q1 · Needs clarification · 0.24762</title></polygon>
+<line x1="377.68" y1="516.59" x2="377.68" y2="518.34" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="377.68" cy="516.59" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q2 · Answerable · -0.09890</title></circle>
+<polygon points="377.68,513.55 382.46,518.34 377.68,523.13 372.89,518.34" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q2 · Needs clarification · -0.11689</title></polygon>
+<line x1="389.82" y1="519.34" x2="389.82" y2="514.33" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="389.82" cy="519.34" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q2 · Answerable · -0.12721</title></circle>
+<polygon points="389.82,509.54 394.61,514.33 389.82,519.11 385.04,514.33" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q2 · Needs clarification · -0.07552</title></polygon>
+<line x1="401.98" y1="540.24" x2="401.98" y2="493.27" stroke="#0a706a" stroke-width="3"/>
+<circle cx="401.98" cy="540.24" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q1 · Answerable · -0.34270</title></circle>
+<polygon points="401.98,488.48 406.76,493.27 401.98,498.06 397.19,493.27" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q1 · Needs clarification · 0.14152</title></polygon>
+<line x1="414.12" y1="543.26" x2="414.12" y2="489.58" stroke="#0a706a" stroke-width="3"/>
+<circle cx="414.12" cy="543.26" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q2 · Answerable · -0.37379</title></circle>
+<polygon points="414.12,484.79 418.91,489.58 414.12,494.37 409.34,489.58" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-en-q2 · Needs clarification · 0.17961</title></polygon>
+<line x1="426.27" y1="519.71" x2="426.27" y2="513.08" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="426.27" cy="519.71" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q2 · Answerable · -0.13099</title></circle>
+<polygon points="426.27,508.29 431.06,513.08 426.27,517.86 421.49,513.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q2 · Needs clarification · -0.06265</title></polygon>
+<line x1="438.43" y1="518.63" x2="438.43" y2="513.67" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="438.43" cy="518.63" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q1 · Answerable · -0.11989</title></circle>
+<polygon points="438.43,508.88 443.21,513.67 438.43,518.46 433.64,513.67" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-en-q1 · Needs clarification · -0.06874</title></polygon>
+<line x1="450.57" y1="525.29" x2="450.57" y2="505.34" stroke="#0a706a" stroke-width="3"/>
+<circle cx="450.57" cy="525.29" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q2 · Answerable · -0.18854</title></circle>
+<polygon points="450.57,500.55 455.36,505.34 450.57,510.13 445.79,505.34" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q2 · Needs clarification · 0.01713</title></polygon>
+<line x1="462.73" y1="516.85" x2="462.73" y2="510.44" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="462.73" cy="516.85" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q1 · Answerable · -0.10154</title></circle>
+<polygon points="462.73,505.66 467.51,510.44 462.73,515.23 457.94,510.44" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>receivables-zh-q1 · Needs clarification · -0.03552</title></polygon>
+<line x1="474.88" y1="524.72" x2="474.88" y2="502.41" stroke="#0a706a" stroke-width="3"/>
+<circle cx="474.88" cy="524.72" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q2 · Answerable · -0.18273</title></circle>
+<polygon points="474.88,497.63 479.66,502.41 474.88,507.20 470.09,502.41" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q2 · Needs clarification · 0.04727</title></polygon>
+<line x1="487.02" y1="528.91" x2="487.02" y2="497.95" stroke="#0a706a" stroke-width="3"/>
+<circle cx="487.02" cy="528.91" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q1 · Answerable · -0.22585</title></circle>
+<polygon points="487.02,493.16 491.81,497.95 487.02,502.73 482.24,497.95" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q1 · Needs clarification · 0.09333</title></polygon>
+<line x1="499.18" y1="515.06" x2="499.18" y2="511.08" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="499.18" cy="515.06" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q1 · Answerable · -0.08309</title></circle>
+<polygon points="499.18,506.29 503.96,511.08 499.18,515.87 494.39,511.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>dividend-zh-q1 · Needs clarification · -0.04204</title></polygon>
+<line x1="511.32" y1="539.81" x2="511.32" y2="486.31" stroke="#0a706a" stroke-width="3"/>
+<circle cx="511.32" cy="539.81" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q1 · Answerable · -0.33823</title></circle>
+<polygon points="511.32,481.52 516.11,486.31 511.32,491.10 506.54,486.31" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-en-q1 · Needs clarification · 0.21331</title></polygon>
+<line x1="523.48" y1="514.68" x2="523.48" y2="511.31" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="523.48" cy="514.68" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q1 · Answerable · -0.07918</title></circle>
+<polygon points="523.48,506.52 528.26,511.31 523.48,516.10 518.69,511.31" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q1 · Needs clarification · -0.04444</title></polygon>
+<line x1="535.62" y1="515.98" x2="535.62" y2="506.20" stroke="#0a706a" stroke-width="3"/>
+<circle cx="535.62" cy="515.98" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q1 · Answerable · -0.09259</title></circle>
+<polygon points="535.62,501.41 540.41,506.20 535.62,510.99 530.84,506.20" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q1 · Needs clarification · 0.00825</title></polygon>
+<line x1="547.77" y1="523.61" x2="547.77" y2="498.01" stroke="#0a706a" stroke-width="3"/>
+<circle cx="547.77" cy="523.61" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q1 · Answerable · -0.17119</title></circle>
+<polygon points="547.77,493.22 552.56,498.01 547.77,502.80 542.99,498.01" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q1 · Needs clarification · 0.09266</title></polygon>
+<line x1="559.92" y1="518.43" x2="559.92" y2="502.14" stroke="#0a706a" stroke-width="3"/>
+<circle cx="559.92" cy="518.43" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q1 · Answerable · -0.11788</title></circle>
+<polygon points="559.92,497.36 564.71,502.14 559.92,506.93 555.14,502.14" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q1 · Needs clarification · 0.05005</title></polygon>
+<line x1="572.08" y1="514.92" x2="572.08" y2="505.29" stroke="#0a706a" stroke-width="3"/>
+<circle cx="572.08" cy="514.92" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q2 · Answerable · -0.08169</title></circle>
+<polygon points="572.08,500.50 576.86,505.29 572.08,510.07 567.29,505.29" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fx-zh-q2 · Needs clarification · 0.01767</title></polygon>
+<line x1="584.23" y1="518.59" x2="584.23" y2="500.69" stroke="#0a706a" stroke-width="3"/>
+<circle cx="584.23" cy="518.59" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q1 · Answerable · -0.11944</title></circle>
+<polygon points="584.23,495.91 589.01,500.69 584.23,505.48 579.44,500.69" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q1 · Needs clarification · 0.06501</title></polygon>
+<line x1="596.38" y1="515.47" x2="596.38" y2="501.92" stroke="#0a706a" stroke-width="3"/>
+<circle cx="596.38" cy="515.47" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q1 · Answerable · -0.08734</title></circle>
+<polygon points="596.38,497.13 601.16,501.92 596.38,506.71 591.59,501.92" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q1 · Needs clarification · 0.05235</title></polygon>
+<line x1="608.52" y1="516.09" x2="608.52" y2="500.39" stroke="#0a706a" stroke-width="3"/>
+<circle cx="608.52" cy="516.09" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q2 · Answerable · -0.09374</title></circle>
+<polygon points="608.52,495.60 613.31,500.39 608.52,505.18 603.74,500.39" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-zh-q2 · Needs clarification · 0.06815</title></polygon>
+<line x1="620.67" y1="517.37" x2="620.67" y2="498.33" stroke="#0a706a" stroke-width="3"/>
+<circle cx="620.67" cy="517.37" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q2 · Answerable · -0.10692</title></circle>
+<polygon points="620.67,493.54 625.46,498.33 620.67,503.11 615.89,498.33" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>payroll-zh-q2 · Needs clarification · 0.08943</title></polygon>
+<line x1="632.83" y1="515.65" x2="632.83" y2="499.71" stroke="#0a706a" stroke-width="3"/>
+<circle cx="632.83" cy="515.65" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q1 · Answerable · -0.08918</title></circle>
+<polygon points="632.83,494.92 637.61,499.71 632.83,504.50 628.04,499.71" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q1 · Needs clarification · 0.07514</title></polygon>
+<line x1="644.98" y1="514.83" x2="644.98" y2="500.36" stroke="#0a706a" stroke-width="3"/>
+<circle cx="644.98" cy="514.83" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q2 · Answerable · -0.08072</title></circle>
+<polygon points="644.98,495.57 649.76,500.36 644.98,505.14 640.19,500.36" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-zh-q2 · Needs clarification · 0.06850</title></polygon>
+<line x1="657.12" y1="511.87" x2="657.12" y2="500.93" stroke="#0a706a" stroke-width="3"/>
+<circle cx="657.12" cy="511.87" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q1 · Answerable · -0.05024</title></circle>
+<polygon points="657.12,496.14 661.91,500.93 657.12,505.72 652.34,500.93" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q1 · Needs clarification · 0.06260</title></polygon>
+<line x1="669.27" y1="514.16" x2="669.27" y2="498.15" stroke="#0a706a" stroke-width="3"/>
+<circle cx="669.27" cy="514.16" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q2 · Answerable · -0.07377</title></circle>
+<polygon points="669.27,493.36 674.06,498.15 669.27,502.94 664.49,498.15" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>travel-en-q2 · Needs clarification · 0.09127</title></polygon>
+<line x1="681.42" y1="511.96" x2="681.42" y2="495.62" stroke="#0a706a" stroke-width="3"/>
+<circle cx="681.42" cy="511.96" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q2 · Answerable · -0.05109</title></circle>
+<polygon points="681.42,490.83 686.21,495.62 681.42,500.41 676.64,495.62" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-zh-q2 · Needs clarification · 0.11733</title></polygon>
+<line x1="693.58" y1="525.54" x2="693.58" y2="482.02" stroke="#0a706a" stroke-width="3"/>
+<circle cx="693.58" cy="525.54" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q2 · Answerable · -0.19110</title></circle>
+<polygon points="693.58,477.23 698.36,482.02 693.58,486.81 688.79,482.02" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>discount-en-q2 · Needs clarification · 0.25754</title></polygon>
+<line x1="705.73" y1="513.23" x2="705.73" y2="492.59" stroke="#0a706a" stroke-width="3"/>
+<circle cx="705.73" cy="513.23" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q1 · Answerable · -0.06423</title></circle>
+<polygon points="705.73,487.80 710.51,492.59 705.73,497.38 700.94,492.59" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q1 · Needs clarification · 0.14853</title></polygon>
+<line x1="717.88" y1="524.22" x2="717.88" y2="479.12" stroke="#0a706a" stroke-width="3"/>
+<circle cx="717.88" cy="524.22" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q1 · Answerable · -0.17753</title></circle>
+<polygon points="717.88,474.33 722.66,479.12 717.88,483.91 713.09,479.12" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q1 · Needs clarification · 0.28739</title></polygon>
+<line x1="730.02" y1="512.71" x2="730.02" y2="490.28" stroke="#0a706a" stroke-width="3"/>
+<circle cx="730.02" cy="512.71" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q1 · Answerable · -0.05891</title></circle>
+<polygon points="730.02,485.49 734.81,490.28 730.02,495.06 725.24,490.28" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q1 · Needs clarification · 0.17242</title></polygon>
+<line x1="742.17" y1="503.59" x2="742.17" y2="499.14" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="742.17" cy="503.59" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q1 · Answerable · 0.03515</title></circle>
+<polygon points="742.17,494.35 746.96,499.14 742.17,503.93 737.39,499.14" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-zh-q1 · Needs clarification · 0.08105</title></polygon>
+<line x1="754.33" y1="507.34" x2="754.33" y2="493.92" stroke="#0a706a" stroke-width="3"/>
+<circle cx="754.33" cy="507.34" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q2 · Answerable · -0.00349</title></circle>
+<polygon points="754.33,489.13 759.11,493.92 754.33,498.71 749.54,493.92" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-zh-q2 · Needs clarification · 0.13482</title></polygon>
+<line x1="766.48" y1="511.92" x2="766.48" y2="488.59" stroke="#0a706a" stroke-width="3"/>
+<circle cx="766.48" cy="511.92" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q2 · Answerable · -0.05076</title></circle>
+<polygon points="766.48,483.80 771.26,488.59 766.48,493.38 761.69,488.59" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-zh-q2 · Needs clarification · 0.18979</title></polygon>
+<line x1="778.62" y1="506.00" x2="778.62" y2="494.32" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="778.62" cy="506.00" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q1 · Answerable · 0.01030</title></circle>
+<polygon points="778.62,489.53 783.41,494.32 778.62,499.10 773.84,494.32" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q1 · Needs clarification · 0.13075</title></polygon>
+<line x1="790.77" y1="511.40" x2="790.77" y2="488.84" stroke="#0a706a" stroke-width="3"/>
+<circle cx="790.77" cy="511.40" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q2 · Answerable · -0.04540</title></circle>
+<polygon points="790.77,484.05 795.56,488.84 790.77,493.63 785.99,488.84" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>coupon-zh-q2 · Needs clarification · 0.18719</title></polygon>
+<line x1="802.92" y1="507.57" x2="802.92" y2="486.66" stroke="#0a706a" stroke-width="3"/>
+<circle cx="802.92" cy="507.57" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q2 · Answerable · -0.00583</title></circle>
+<polygon points="802.92,481.87 807.71,486.66 802.92,491.45 798.14,486.66" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-en-q2 · Needs clarification · 0.20972</title></polygon>
+<line x1="815.08" y1="531.15" x2="815.08" y2="462.47" stroke="#0a706a" stroke-width="3"/>
+<circle cx="815.08" cy="531.15" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q1 · Answerable · -0.24892</title></circle>
+<polygon points="815.08,457.68 819.86,462.47 815.08,467.26 810.29,462.47" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q1 · Needs clarification · 0.45907</title></polygon>
+<line x1="827.23" y1="510.03" x2="827.23" y2="480.78" stroke="#0a706a" stroke-width="3"/>
+<circle cx="827.23" cy="510.03" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q1 · Answerable · -0.03126</title></circle>
+<polygon points="827.23,475.99 832.01,480.78 827.23,485.56 822.44,480.78" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>insurance-zh-q1 · Needs clarification · 0.27035</title></polygon>
+<line x1="839.38" y1="518.52" x2="839.38" y2="472.08" stroke="#0a706a" stroke-width="3"/>
+<circle cx="839.38" cy="518.52" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q2 · Answerable · -0.11879</title></circle>
+<polygon points="839.38,467.29 844.16,472.08 839.38,476.87 834.59,472.08" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>depreciation-en-q2 · Needs clarification · 0.36000</title></polygon>
+<line x1="851.52" y1="514.82" x2="851.52" y2="475.64" stroke="#0a706a" stroke-width="3"/>
+<circle cx="851.52" cy="514.82" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q2 · Answerable · -0.08060</title></circle>
+<polygon points="851.52,470.85 856.31,475.64 851.52,480.43 846.74,475.64" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>deposit-en-q2 · Needs clarification · 0.32330</title></polygon>
+<line x1="863.67" y1="496.06" x2="863.67" y2="493.32" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="863.67" cy="496.06" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q2 · Answerable · 0.11282</title></circle>
+<polygon points="863.67,488.53 868.46,493.32 863.67,498.10 858.89,493.32" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-zh-q2 · Needs clarification · 0.14107</title></polygon>
+<line x1="875.83" y1="509.89" x2="875.83" y2="474.45" stroke="#0a706a" stroke-width="3"/>
+<circle cx="875.83" cy="509.89" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q1 · Answerable · -0.02981</title></circle>
+<polygon points="875.83,469.66 880.61,474.45 875.83,479.24 871.04,474.45" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q1 · Needs clarification · 0.33558</title></polygon>
+<line x1="887.98" y1="494.71" x2="887.98" y2="487.68" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="887.98" cy="494.71" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q2 · Answerable · 0.12665</title></circle>
+<polygon points="887.98,482.90 892.76,487.68 887.98,492.47 883.19,487.68" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-zh-q2 · Needs clarification · 0.19913</title></polygon>
+<line x1="900.12" y1="500.53" x2="900.12" y2="480.14" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="900.12" cy="500.53" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q2 · Answerable · 0.06669</title></circle>
+<polygon points="900.12,475.35 904.91,480.14 900.12,484.92 895.34,480.14" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q2 · Needs clarification · 0.27694</title></polygon>
+<line x1="912.27" y1="512.89" x2="912.27" y2="459.93" stroke="#0a706a" stroke-width="3"/>
+<circle cx="912.27" cy="512.89" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q2 · Answerable · -0.06069</title></circle>
+<polygon points="912.27,455.14 917.06,459.93 912.27,464.72 907.49,459.93" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>utilities-en-q2 · Needs clarification · 0.48523</title></polygon>
+<line x1="924.42" y1="519.57" x2="924.42" y2="443.59" stroke="#0a706a" stroke-width="3"/>
+<circle cx="924.42" cy="519.57" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q1 · Answerable · -0.12954</title></circle>
+<polygon points="924.42,438.80 929.21,443.59 924.42,448.37 919.64,443.59" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q1 · Needs clarification · 0.65376</title></polygon>
+<line x1="936.58" y1="509.22" x2="936.58" y2="449.74" stroke="#0a706a" stroke-width="3"/>
+<circle cx="936.58" cy="509.22" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q2 · Answerable · -0.02291</title></circle>
+<polygon points="936.58,444.95 941.36,449.74 936.58,454.53 931.79,449.74" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>storage-en-q2 · Needs clarification · 0.59034</title></polygon>
+<line x1="948.73" y1="485.94" x2="948.73" y2="471.39" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="948.73" cy="485.94" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q2 · Answerable · 0.21714</title></circle>
+<polygon points="948.73,466.61 953.51,471.39 948.73,476.18 943.94,471.39" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>production-en-q2 · Needs clarification · 0.36708</title></polygon>
+<line x1="960.88" y1="479.40" x2="960.88" y2="474.15" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="960.88" cy="479.40" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q2 · Answerable · 0.28451</title></circle>
+<polygon points="960.88,469.36 965.66,474.15 960.88,478.94 956.09,474.15" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q2 · Needs clarification · 0.33867</title></polygon>
+<line x1="973.02" y1="479.30" x2="973.02" y2="471.23" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="973.02" cy="479.30" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q1 · Answerable · 0.28557</title></circle>
+<polygon points="973.02,466.44 977.81,471.23 973.02,476.02 968.24,471.23" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-zh-q1 · Needs clarification · 0.36876</title></polygon>
+<line x1="985.17" y1="510.19" x2="985.17" y2="434.66" stroke="#0a706a" stroke-width="3"/>
+<circle cx="985.17" cy="510.19" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q2 · Answerable · -0.03284</title></circle>
+<polygon points="985.17,429.87 989.96,434.66 985.17,439.45 980.39,434.66" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>rent-en-q2 · Needs clarification · 0.74578</title></polygon>
+<line x1="997.33" y1="475.88" x2="997.33" y2="465.61" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="997.33" cy="475.88" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q1 · Answerable · 0.32088</title></circle>
+<polygon points="997.33,460.82 1002.11,465.61 997.33,470.40 992.54,465.61" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>matching-zh-q1 · Needs clarification · 0.42671</title></polygon>
+<line x1="1009.48" y1="473.04" x2="1009.48" y2="466.93" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1009.48" cy="473.04" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q2 · Answerable · 0.35008</title></circle>
+<polygon points="1009.48,462.14 1014.26,466.93 1009.48,471.72 1004.69,466.93" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>fee-en-q2 · Needs clarification · 0.41307</title></polygon>
+<line x1="1021.62" y1="484.86" x2="1021.62" y2="446.46" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1021.62" cy="484.86" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q1 · Answerable · 0.22828</title></circle>
+<polygon points="1021.62,441.67 1026.41,446.46 1021.62,451.24 1016.84,446.46" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q1 · Needs clarification · 0.62416</title></polygon>
+<line x1="1033.78" y1="472.82" x2="1033.78" y2="446.18" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1033.78" cy="472.82" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q2 · Answerable · 0.35239</title></circle>
+<polygon points="1033.78,441.39 1038.56,446.18 1033.78,450.97 1028.99,446.18" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>duration-en-q2 · Needs clarification · 0.62698</title></polygon>
+<line x1="1045.92" y1="474.13" x2="1045.92" y2="417.42" stroke="#9aaec3" stroke-width="2"/>
+<circle cx="1045.92" cy="474.13" r="3.8" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q2 · Answerable · 0.33891</title></circle>
+<polygon points="1045.92,412.64 1050.71,417.42 1045.92,422.21 1041.14,417.42" fill="#963575" stroke="white" stroke-width="0.9" opacity="1"><title>shares-en-q2 · Needs clarification · 0.92346</title></polygon>
+<line x1="28.00" y1="625.00" x2="1052.00" y2="625.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="28.00" y="650.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Each line joins two versions of one question. Scores at or above zero predict a need for clarification.</text>
+<text x="28.00" y="674.00" text-anchor="start" font-size="15" font-weight="400" fill="#496079">Pairs are sorted by mean score within each panel. Vertical scales differ. Scores are uncalibrated.</text>
+</g>
+</svg>
