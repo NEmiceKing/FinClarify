@@ -66,3 +66,6 @@ python check_margins.py --local-dir .models/qwen --output runs/margin_checks.csv
 ```
 
 [Intervention code](../../intervene.py) · [Scoring](../../score_interventions.py) · [Precision check](../../check_margins.py) · [Tests](../../test_interventions.py) · [v0.5 probe study](../v0.5/README.md)
+## Verification (2026-12-29)
+
+A local recheck passed all 41 unit tests. Rescoring the archived logits reproduced breakdown.csv, interventions.csv, interventions.svg, orders.csv and predictions.csv byte-for-byte. A fresh no-prefix-cache rerun of the seven close-decision and ablation checks matched margin_checks.csv exactly, including the one tie-to-error flip. This is a targeted numerical recheck and rescore of the existing run, not a fresh full 288-input intervention run or an independent dataset.
