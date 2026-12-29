@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 522" role="img">
+<title>Principal components of prompt representations</title>
+<desc>Each panel contains both prompt conditions. Color indicates the reference decision. Circles are original prompts and diamonds have an added instruction.</desc>
+<rect width="1080" height="522" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Principal components of prompt representations</text>
+<text x="1052.00" y="37.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.3</text>
+<rect x="30" y="61" width="14" height="14" rx="3" fill="#0a706a"/>
+<text x="52.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Answerable</text>
+<rect x="180" y="61" width="14" height="14" rx="3" fill="#bb4910"/>
+<text x="202.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Needs clarification</text>
+<circle cx="437.00" cy="68.00" r="6" fill="#142c45" stroke="white" stroke-width="0.9" opacity="1"></circle>
+<text x="453.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Original</text>
+<polygon points="571.00,60.44 578.56,68.00 571.00,75.56 563.44,68.00" fill="#142c45" stroke="white" stroke-width="0.9" opacity="1"></polygon>
+<text x="587.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">With instruction</text>
+<text x="1052.00" y="74.00" text-anchor="end" font-size="15" font-weight="400" fill="#496079">80 points per layer</text>
+<line x1="28.00" y1="91.00" x2="1052.00" y2="91.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="61.00" y="123.00" text-anchor="start" font-size="20" font-weight="700" fill="#142c45">Layer 1</text>
+<text x="333.00" y="123.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">PC2  ·  2.9%</text>
+<line x1="94.92" y1="147.00" x2="94.92" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="94.92" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">-0.1</text>
+<line x1="145.79" y1="147.00" x2="145.79" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="145.79" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">-0.05</text>
+<line x1="196.66" y1="147.00" x2="196.66" y2="419.00" stroke="#a2b6cb" stroke-width="1"/>
+<text x="196.66" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="247.54" y1="147.00" x2="247.54" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="247.54" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0.05</text>
+<line x1="298.41" y1="147.00" x2="298.41" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="298.41" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0.1</text>
+<line x1="61.00" y1="386.06" x2="333.00" y2="386.06" stroke="#dbe4ed" stroke-width="1"/>
+<text x="52.00" y="391.06" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.1</text>
+<line x1="61.00" y1="335.19" x2="333.00" y2="335.19" stroke="#dbe4ed" stroke-width="1"/>
+<text x="52.00" y="340.19" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.05</text>
+<line x1="61.00" y1="284.32" x2="333.00" y2="284.32" stroke="#a2b6cb" stroke-width="1"/>
+<text x="52.00" y="289.32" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="61.00" y1="233.45" x2="333.00" y2="233.45" stroke="#dbe4ed" stroke-width="1"/>
+<text x="52.00" y="238.45" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.05</text>
+<line x1="61.00" y1="182.57" x2="333.00" y2="182.57" stroke="#dbe4ed" stroke-width="1"/>
+<text x="52.00" y="187.57" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.1</text>
+<line x1="61.00" y1="147.00" x2="61.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<line x1="61.00" y1="419.00" x2="333.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="197.00" y="466.00" text-anchor="middle" font-size="15" font-weight="600" fill="#496079">PC1  ·  83.7%</text>
+<text x="61.00" y="466.00" text-anchor="start" font-size="14" font-weight="400" fill="#142c45">Chinese</text>
+<text x="333.00" y="466.00" text-anchor="end" font-size="14" font-weight="400" fill="#142c45">English</text>
+<circle cx="305.14" cy="262.59" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · baseline · PC1 0.1066, PC2 0.02135</title></circle>
+<polygon points="304.21,246.13 309.25,251.17 304.21,256.21 299.17,251.17" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · instruction · PC1 0.1057, PC2 0.03258</title></polygon>
+<circle cx="306.68" cy="264.86" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · baseline · PC1 0.1081, PC2 0.01913</title></circle>
+<polygon points="304.27,247.38 309.31,252.42 304.27,257.46 299.23,252.42" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · instruction · PC1 0.1058, PC2 0.03135</title></polygon>
+<circle cx="306.39" cy="301.26" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · baseline · PC1 0.1078, PC2 -0.01666</title></circle>
+<polygon points="305.95,283.92 310.99,288.96 305.95,294.00 300.91,288.96" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · instruction · PC1 0.1074, PC2 -0.004563</title></polygon>
+<circle cx="78.93" cy="273.63" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · baseline · PC1 -0.1157, PC2 0.0105</title></circle>
+<polygon points="75.57,259.95 80.61,264.99 75.57,270.03 70.53,264.99" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · instruction · PC1 -0.119, PC2 0.019</title></polygon>
+<circle cx="84.45" cy="276.92" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · baseline · PC1 -0.1103, PC2 0.007268</title></circle>
+<polygon points="82.14,260.63 87.18,265.67 82.14,270.71 77.10,265.67" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · instruction · PC1 -0.1126, PC2 0.01833</title></polygon>
+<circle cx="78.92" cy="283.81" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · baseline · PC1 -0.1157, PC2 0.000504</title></circle>
+<polygon points="76.40,267.86 81.44,272.90 76.40,277.94 71.36,272.90" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · instruction · PC1 -0.1182, PC2 0.01123</title></polygon>
+<circle cx="311.70" cy="273.02" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · baseline · PC1 0.1131, PC2 0.01111</title></circle>
+<polygon points="308.08,253.96 313.12,259.00 308.08,264.04 303.04,259.00" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · instruction · PC1 0.1095, PC2 0.02488</title></polygon>
+<circle cx="311.48" cy="280.85" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · baseline · PC1 0.1128, PC2 0.003411</title></circle>
+<polygon points="306.15,255.49 311.19,260.53 306.15,265.57 301.11,260.53" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · instruction · PC1 0.1076, PC2 0.02338</title></polygon>
+<circle cx="317.85" cy="311.33" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · baseline · PC1 0.1191, PC2 -0.02655</title></circle>
+<polygon points="314.31,286.53 319.35,291.57 314.31,296.61 309.27,291.57" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · instruction · PC1 0.1156, PC2 -0.007126</title></polygon>
+<circle cx="84.59" cy="285.92" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · baseline · PC1 -0.1102, PC2 -0.001572</title></circle>
+<polygon points="81.91,269.02 86.95,274.06 81.91,279.10 76.87,274.06" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · instruction · PC1 -0.1128, PC2 0.01008</title></polygon>
+<circle cx="92.85" cy="296.34" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · baseline · PC1 -0.102, PC2 -0.01181</title></circle>
+<polygon points="91.10,275.38 96.14,280.42 91.10,285.46 86.06,280.42" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · instruction · PC1 -0.1038, PC2 0.003835</title></polygon>
+<circle cx="86.90" cy="287.52" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · baseline · PC1 -0.1079, PC2 -0.00315</title></circle>
+<polygon points="79.82,271.27 84.86,276.31 79.82,281.35 74.78,276.31" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · instruction · PC1 -0.1148, PC2 0.007869</title></polygon>
+<circle cx="308.40" cy="253.66" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · baseline · PC1 0.1098, PC2 0.03013</title></circle>
+<polygon points="306.40,238.70 311.44,243.74 306.40,248.78 301.36,243.74" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · instruction · PC1 0.1079, PC2 0.03989</title></polygon>
+<circle cx="307.37" cy="256.77" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · baseline · PC1 0.1088, PC2 0.02707</title></circle>
+<polygon points="306.55,242.16 311.59,247.20 306.55,252.24 301.51,247.20" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · instruction · PC1 0.108, PC2 0.03648</title></polygon>
+<circle cx="308.56" cy="251.11" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · baseline · PC1 0.11, PC2 0.03264</title></circle>
+<polygon points="306.41,236.97 311.45,242.01 306.41,247.05 301.37,242.01" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · instruction · PC1 0.1079, PC2 0.04159</title></polygon>
+<circle cx="79.07" cy="271.03" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · baseline · PC1 -0.1156, PC2 0.01306</title></circle>
+<polygon points="78.67,253.24 83.71,258.28 78.67,263.32 73.63,258.28" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · instruction · PC1 -0.116, PC2 0.02559</title></polygon>
+<circle cx="82.22" cy="267.70" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · baseline · PC1 -0.1125, PC2 0.01633</title></circle>
+<polygon points="77.85,253.72 82.89,258.76 77.85,263.80 72.81,258.76" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · instruction · PC1 -0.1168, PC2 0.02512</title></polygon>
+<circle cx="79.62" cy="270.35" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · baseline · PC1 -0.115, PC2 0.01373</title></circle>
+<polygon points="79.79,252.54 84.83,257.58 79.79,262.62 74.75,257.58" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · instruction · PC1 -0.1149, PC2 0.02628</title></polygon>
+<circle cx="306.43" cy="300.26" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · baseline · PC1 0.1079, PC2 -0.01567</title></circle>
+<polygon points="305.43,281.28 310.47,286.32 305.43,291.36 300.39,286.32" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · instruction · PC1 0.1069, PC2 -0.001965</title></polygon>
+<circle cx="310.86" cy="307.76" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · baseline · PC1 0.1122, PC2 -0.02304</title></circle>
+<polygon points="306.92,284.35 311.96,289.39 306.92,294.43 301.88,289.39" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · instruction · PC1 0.1084, PC2 -0.004989</title></polygon>
+<circle cx="310.76" cy="307.98" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · baseline · PC1 0.1121, PC2 -0.02326</title></circle>
+<polygon points="307.54,286.61 312.58,291.65 307.54,296.69 302.50,291.65" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · instruction · PC1 0.109, PC2 -0.007207</title></polygon>
+<circle cx="86.22" cy="295.53" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · baseline · PC1 -0.1086, PC2 -0.01102</title></circle>
+<polygon points="83.84,280.08 88.88,285.12 83.84,290.16 78.80,285.12" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · instruction · PC1 -0.1109, PC2 -0.0007865</title></polygon>
+<circle cx="96.12" cy="297.92" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · baseline · PC1 -0.09882, PC2 -0.01337</title></circle>
+<polygon points="90.98,282.14 96.02,287.18 90.98,292.22 85.94,287.18" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · instruction · PC1 -0.1039, PC2 -0.002815</title></polygon>
+<circle cx="84.34" cy="302.48" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · baseline · PC1 -0.1104, PC2 -0.01785</title></circle>
+<polygon points="80.52,286.50 85.56,291.54 80.52,296.58 75.48,291.54" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · instruction · PC1 -0.1142, PC2 -0.007101</title></polygon>
+<circle cx="315.31" cy="321.95" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · baseline · PC1 0.1166, PC2 -0.03699</title></circle>
+<polygon points="312.90,301.08 317.94,306.12 312.90,311.16 307.86,306.12" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · instruction · PC1 0.1142, PC2 -0.02143</title></polygon>
+<circle cx="318.43" cy="323.99" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · baseline · PC1 0.1197, PC2 -0.039</title></circle>
+<polygon points="313.91,298.70 318.95,303.74 313.91,308.78 308.87,303.74" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · instruction · PC1 0.1152, PC2 -0.01909</title></polygon>
+<circle cx="312.32" cy="309.88" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · baseline · PC1 0.1137, PC2 -0.02513</title></circle>
+<polygon points="310.09,289.60 315.13,294.64 310.09,299.68 305.05,294.64" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · instruction · PC1 0.1115, PC2 -0.01015</title></polygon>
+<circle cx="84.13" cy="308.76" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · baseline · PC1 -0.1106, PC2 -0.02403</title></circle>
+<polygon points="82.69,291.90 87.73,296.94 82.69,301.98 77.65,296.94" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · instruction · PC1 -0.112, PC2 -0.01241</title></polygon>
+<circle cx="89.45" cy="302.74" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · baseline · PC1 -0.1054, PC2 -0.0181</title></circle>
+<polygon points="80.93,286.60 85.97,291.64 80.93,296.68 75.89,291.64" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · instruction · PC1 -0.1138, PC2 -0.007197</title></polygon>
+<circle cx="82.60" cy="320.79" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · baseline · PC1 -0.1121, PC2 -0.03585</title></circle>
+<polygon points="80.41,305.65 85.45,310.69 80.41,315.73 75.37,310.69" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · instruction · PC1 -0.1143, PC2 -0.02592</title></polygon>
+<circle cx="307.54" cy="306.56" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · baseline · PC1 0.109, PC2 -0.02186</title></circle>
+<polygon points="305.49,283.11 310.53,288.15 305.49,293.19 300.45,288.15" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · instruction · PC1 0.107, PC2 -0.003768</title></polygon>
+<circle cx="85.18" cy="286.12" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · baseline · PC1 -0.1096, PC2 -0.001769</title></circle>
+<polygon points="81.13,269.18 86.17,274.22 81.13,279.26 76.09,274.22" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · instruction · PC1 -0.1136, PC2 0.009923</title></polygon>
+<circle cx="316.63" cy="317.54" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · baseline · PC1 0.1179, PC2 -0.03266</title></circle>
+<polygon points="313.51,290.76 318.55,295.80 313.51,300.84 308.47,295.80" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · instruction · PC1 0.1148, PC2 -0.01128</title></polygon>
+<circle cx="92.70" cy="298.23" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · baseline · PC1 -0.1022, PC2 -0.01367</title></circle>
+<polygon points="87.24,281.53 92.28,286.57 87.24,291.61 82.20,286.57" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · instruction · PC1 -0.1076, PC2 -0.002214</title></polygon>
+<circle cx="308.53" cy="253.70" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · baseline · PC1 0.1099, PC2 0.03009</title></circle>
+<polygon points="306.97,239.63 312.01,244.67 306.97,249.71 301.93,244.67" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · instruction · PC1 0.1084, PC2 0.03897</title></polygon>
+<circle cx="80.77" cy="268.11" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · baseline · PC1 -0.1139, PC2 0.01593</title></circle>
+<polygon points="77.66,253.97 82.70,259.01 77.66,264.05 72.62,259.01" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · instruction · PC1 -0.117, PC2 0.02487</title></polygon>
+<circle cx="312.74" cy="310.62" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · baseline · PC1 0.1141, PC2 -0.02585</title></circle>
+<polygon points="309.62,289.44 314.66,294.48 309.62,299.52 304.58,294.48" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · instruction · PC1 0.111, PC2 -0.009993</title></polygon>
+<circle cx="95.15" cy="303.81" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · baseline · PC1 -0.09977, PC2 -0.01916</title></circle>
+<polygon points="89.55,287.13 94.59,292.17 89.55,297.21 84.51,292.17" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · instruction · PC1 -0.1053, PC2 -0.007713</title></polygon>
+<circle cx="315.46" cy="312.42" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · baseline · PC1 0.1168, PC2 -0.02762</title></circle>
+<polygon points="311.25,288.17 316.29,293.21 311.25,298.25 306.21,293.21" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · instruction · PC1 0.1126, PC2 -0.008735</title></polygon>
+<circle cx="87.53" cy="310.89" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · baseline · PC1 -0.1073, PC2 -0.02612</title></circle>
+<polygon points="78.77,294.84 83.81,299.88 78.77,304.92 73.73,299.88" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · instruction · PC1 -0.1159, PC2 -0.0153</title></polygon>
+<text x="421.00" y="123.00" text-anchor="start" font-size="20" font-weight="700" fill="#142c45">Layer 14</text>
+<text x="693.00" y="123.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">PC2  ·  33.7%</text>
+<line x1="465.03" y1="147.00" x2="465.03" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="465.03" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">-0.1</text>
+<line x1="552.16" y1="147.00" x2="552.16" y2="419.00" stroke="#a2b6cb" stroke-width="1"/>
+<text x="552.16" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="639.30" y1="147.00" x2="639.30" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="639.30" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0.1</text>
+<line x1="421.00" y1="372.54" x2="693.00" y2="372.54" stroke="#dbe4ed" stroke-width="1"/>
+<text x="412.00" y="377.54" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.1</text>
+<line x1="421.00" y1="285.40" x2="693.00" y2="285.40" stroke="#a2b6cb" stroke-width="1"/>
+<text x="412.00" y="290.40" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="421.00" y1="198.27" x2="693.00" y2="198.27" stroke="#dbe4ed" stroke-width="1"/>
+<text x="412.00" y="203.27" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.1</text>
+<line x1="421.00" y1="147.00" x2="421.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<line x1="421.00" y1="419.00" x2="693.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="557.00" y="466.00" text-anchor="middle" font-size="15" font-weight="600" fill="#496079">PC1  ·  40.8%</text>
+<text x="421.00" y="466.00" text-anchor="start" font-size="14" font-weight="400" fill="#142c45">Chinese</text>
+<text x="693.00" y="466.00" text-anchor="end" font-size="14" font-weight="400" fill="#142c45">English</text>
+<circle cx="634.04" cy="386.77" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · baseline · PC1 0.09396, PC2 -0.1163</title></circle>
+<polygon points="665.28,195.67 670.32,200.71 665.28,205.75 660.24,200.71" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · instruction · PC1 0.1298, PC2 0.09721</title></polygon>
+<circle cx="629.01" cy="385.47" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · baseline · PC1 0.08819, PC2 -0.1148</title></circle>
+<polygon points="657.70,194.16 662.74,199.20 657.70,204.24 652.66,199.20" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · instruction · PC1 0.1211, PC2 0.09893</title></polygon>
+<circle cx="630.03" cy="385.54" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · baseline · PC1 0.08936, PC2 -0.1149</title></circle>
+<polygon points="662.78,201.06 667.82,206.10 662.78,211.14 657.74,206.10" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · instruction · PC1 0.127, PC2 0.09101</title></polygon>
+<circle cx="446.45" cy="363.17" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · baseline · PC1 -0.1213, PC2 -0.08925</title></circle>
+<polygon points="462.08,176.59 467.12,181.63 462.08,186.67 457.04,181.63" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · instruction · PC1 -0.1034, PC2 0.1191</title></polygon>
+<circle cx="444.88" cy="364.53" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · baseline · PC1 -0.1231, PC2 -0.09081</title></circle>
+<polygon points="457.71,177.37 462.75,182.41 457.71,187.45 452.67,182.41" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · instruction · PC1 -0.1084, PC2 0.1182</title></polygon>
+<circle cx="444.18" cy="356.53" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · baseline · PC1 -0.1239, PC2 -0.08163</title></circle>
+<polygon points="457.86,175.64 462.90,180.68 457.86,185.72 452.82,180.68" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · instruction · PC1 -0.1082, PC2 0.1202</title></polygon>
+<circle cx="631.74" cy="386.14" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · baseline · PC1 0.09133, PC2 -0.1156</title></circle>
+<polygon points="665.57,210.24 670.61,215.28 665.57,220.32 660.53,215.28" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · instruction · PC1 0.1302, PC2 0.08047</title></polygon>
+<circle cx="625.30" cy="384.43" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · baseline · PC1 0.08394, PC2 -0.1136</title></circle>
+<polygon points="660.29,207.12 665.33,212.16 660.29,217.20 655.25,212.16" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · instruction · PC1 0.1241, PC2 0.08406</title></polygon>
+<circle cx="637.53" cy="388.92" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · baseline · PC1 0.09797, PC2 -0.1188</title></circle>
+<polygon points="669.03,215.80 674.07,220.84 669.03,225.88 663.99,220.84" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · instruction · PC1 0.1341, PC2 0.0741</title></polygon>
+<circle cx="436.14" cy="378.02" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · baseline · PC1 -0.1332, PC2 -0.1063</title></circle>
+<polygon points="460.97,177.96 466.01,183.00 460.97,188.04 455.93,183.00" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · instruction · PC1 -0.1047, PC2 0.1175</title></polygon>
+<circle cx="436.52" cy="376.30" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · baseline · PC1 -0.1327, PC2 -0.1043</title></circle>
+<polygon points="458.19,172.74 463.23,177.78 458.19,182.82 453.15,177.78" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · instruction · PC1 -0.1079, PC2 0.1235</title></polygon>
+<circle cx="437.62" cy="385.41" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · baseline · PC1 -0.1315, PC2 -0.1148</title></circle>
+<polygon points="464.28,180.18 469.32,185.22 464.28,190.26 459.24,185.22" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · instruction · PC1 -0.1009, PC2 0.115</title></polygon>
+<circle cx="637.64" cy="385.93" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · baseline · PC1 0.0981, PC2 -0.1154</title></circle>
+<polygon points="671.79,203.30 676.83,208.34 671.79,213.38 666.75,208.34" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · instruction · PC1 0.1373, PC2 0.08845</title></polygon>
+<circle cx="631.12" cy="386.16" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · baseline · PC1 0.09061, PC2 -0.1156</title></circle>
+<polygon points="664.82,200.05 669.86,205.09 664.82,210.13 659.78,205.09" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · instruction · PC1 0.1293, PC2 0.09218</title></polygon>
+<circle cx="638.93" cy="386.90" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · baseline · PC1 0.09958, PC2 -0.1165</title></circle>
+<polygon points="672.29,206.07 677.33,211.11 672.29,216.15 667.25,211.11" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · instruction · PC1 0.1379, PC2 0.08526</title></polygon>
+<circle cx="457.54" cy="370.79" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · baseline · PC1 -0.1086, PC2 -0.09799</title></circle>
+<polygon points="463.73,186.65 468.77,191.69 463.73,196.73 458.69,191.69" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · instruction · PC1 -0.1015, PC2 0.1075</title></polygon>
+<circle cx="451.56" cy="369.28" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · baseline · PC1 -0.1155, PC2 -0.09626</title></circle>
+<polygon points="463.63,179.12 468.67,184.16 463.63,189.20 458.59,184.16" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · instruction · PC1 -0.1016, PC2 0.1162</title></polygon>
+<circle cx="453.59" cy="372.83" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · baseline · PC1 -0.1131, PC2 -0.1003</title></circle>
+<polygon points="462.02,187.73 467.06,192.77 462.02,197.81 456.98,192.77" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · instruction · PC1 -0.1035, PC2 0.1063</title></polygon>
+<circle cx="640.93" cy="382.41" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · baseline · PC1 0.1019, PC2 -0.1113</title></circle>
+<polygon points="673.05,205.35 678.09,210.39 673.05,215.43 668.01,210.39" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · instruction · PC1 0.1387, PC2 0.08609</title></polygon>
+<circle cx="640.87" cy="378.99" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · baseline · PC1 0.1018, PC2 -0.1074</title></circle>
+<polygon points="672.92,201.03 677.96,206.07 672.92,211.11 667.88,206.07" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · instruction · PC1 0.1386, PC2 0.09105</title></polygon>
+<circle cx="640.40" cy="378.16" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · baseline · PC1 0.1013, PC2 -0.1065</title></circle>
+<polygon points="672.60,200.82 677.64,205.86 672.60,210.90 667.56,205.86" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · instruction · PC1 0.1382, PC2 0.09129</title></polygon>
+<circle cx="445.14" cy="360.00" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · baseline · PC1 -0.1228, PC2 -0.08561</title></circle>
+<polygon points="461.04,171.68 466.08,176.72 461.04,181.76 456.00,176.72" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · instruction · PC1 -0.1046, PC2 0.1247</title></polygon>
+<circle cx="440.61" cy="361.38" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · baseline · PC1 -0.128, PC2 -0.08719</title></circle>
+<polygon points="454.82,171.97 459.86,177.01 454.82,182.05 449.78,177.01" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · instruction · PC1 -0.1117, PC2 0.1244</title></polygon>
+<circle cx="447.75" cy="360.40" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · baseline · PC1 -0.1198, PC2 -0.08607</title></circle>
+<polygon points="461.21,169.54 466.25,174.58 461.21,179.62 456.17,174.58" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · instruction · PC1 -0.1044, PC2 0.1272</title></polygon>
+<circle cx="648.11" cy="387.00" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · baseline · PC1 0.1101, PC2 -0.1166</title></circle>
+<polygon points="678.43,198.47 683.47,203.51 678.43,208.55 673.39,203.51" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · instruction · PC1 0.1449, PC2 0.09398</title></polygon>
+<circle cx="646.25" cy="383.98" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · baseline · PC1 0.108, PC2 -0.1131</title></circle>
+<polygon points="676.68,193.15 681.72,198.19 676.68,203.23 671.64,198.19" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · instruction · PC1 0.1429, PC2 0.1001</title></polygon>
+<circle cx="646.08" cy="386.84" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · baseline · PC1 0.1078, PC2 -0.1164</title></circle>
+<polygon points="675.77,196.61 680.81,201.65 675.77,206.69 670.73,201.65" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · instruction · PC1 0.1419, PC2 0.09613</title></polygon>
+<circle cx="444.30" cy="365.81" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · baseline · PC1 -0.1238, PC2 -0.09228</title></circle>
+<polygon points="454.41,179.18 459.45,184.22 454.41,189.26 449.37,184.22" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · instruction · PC1 -0.1122, PC2 0.1161</title></polygon>
+<circle cx="444.07" cy="365.13" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · baseline · PC1 -0.1241, PC2 -0.0915</title></circle>
+<polygon points="457.10,169.67 462.14,174.71 457.10,179.75 452.06,174.71" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · instruction · PC1 -0.1091, PC2 0.127</title></polygon>
+<circle cx="445.37" cy="368.10" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · baseline · PC1 -0.1226, PC2 -0.09491</title></circle>
+<polygon points="452.81,184.17 457.85,189.21 452.81,194.25 447.77,189.21" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · instruction · PC1 -0.114, PC2 0.1104</title></polygon>
+<circle cx="627.29" cy="382.53" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · baseline · PC1 0.08622, PC2 -0.1115</title></circle>
+<polygon points="660.36,202.92 665.40,207.96 660.36,213.00 655.32,207.96" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · instruction · PC1 0.1242, PC2 0.08888</title></polygon>
+<circle cx="445.78" cy="357.21" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · baseline · PC1 -0.1221, PC2 -0.08241</title></circle>
+<polygon points="454.93,176.84 459.97,181.88 454.93,186.92 449.89,181.88" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · instruction · PC1 -0.1116, PC2 0.1188</title></polygon>
+<circle cx="630.11" cy="391.42" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · baseline · PC1 0.08946, PC2 -0.1217</title></circle>
+<polygon points="661.65,210.34 666.69,215.38 661.65,220.42 656.61,215.38" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · instruction · PC1 0.1256, PC2 0.08036</title></polygon>
+<circle cx="435.57" cy="384.37" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · baseline · PC1 -0.1338, PC2 -0.1136</title></circle>
+<polygon points="461.94,176.85 466.98,181.89 461.94,186.93 456.90,181.89" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · instruction · PC1 -0.1036, PC2 0.1188</title></polygon>
+<circle cx="631.93" cy="388.04" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · baseline · PC1 0.09155, PC2 -0.1178</title></circle>
+<polygon points="665.43,203.58 670.47,208.62 665.43,213.66 660.39,208.62" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · instruction · PC1 0.13, PC2 0.08813</title></polygon>
+<circle cx="449.94" cy="371.30" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · baseline · PC1 -0.1173, PC2 -0.09858</title></circle>
+<polygon points="462.12,179.34 467.16,184.38 462.12,189.42 457.08,184.38" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · instruction · PC1 -0.1033, PC2 0.1159</title></polygon>
+<circle cx="637.34" cy="377.81" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · baseline · PC1 0.09775, PC2 -0.106</title></circle>
+<polygon points="665.16,198.77 670.20,203.81 665.16,208.85 660.12,203.81" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · instruction · PC1 0.1297, PC2 0.09365</title></polygon>
+<circle cx="442.44" cy="361.90" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · baseline · PC1 -0.1259, PC2 -0.08779</title></circle>
+<polygon points="453.86,170.08 458.90,175.12 453.86,180.16 448.82,175.12" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · instruction · PC1 -0.1128, PC2 0.1266</title></polygon>
+<circle cx="643.59" cy="384.97" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · baseline · PC1 0.1049, PC2 -0.1143</title></circle>
+<polygon points="674.81,191.47 679.85,196.51 674.81,201.55 669.77,196.51" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · instruction · PC1 0.1408, PC2 0.102</title></polygon>
+<circle cx="446.57" cy="368.28" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · baseline · PC1 -0.1212, PC2 -0.09512</title></circle>
+<polygon points="457.80,172.33 462.84,177.37 457.80,182.41 452.76,177.37" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · instruction · PC1 -0.1083, PC2 0.124</title></polygon>
+<text x="781.00" y="123.00" text-anchor="start" font-size="20" font-weight="700" fill="#142c45">Layer 28</text>
+<text x="1053.00" y="123.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">PC2  ·  9.5%</text>
+<line x1="843.04" y1="147.00" x2="843.04" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="843.04" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">-0.25</text>
+<line x1="912.46" y1="147.00" x2="912.46" y2="419.00" stroke="#a2b6cb" stroke-width="1"/>
+<text x="912.46" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="981.89" y1="147.00" x2="981.89" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="981.89" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0.25</text>
+<line x1="1051.31" y1="147.00" x2="1051.31" y2="419.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="1051.31" y="440.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">0.5</text>
+<line x1="781.00" y1="353.42" x2="1053.00" y2="353.42" stroke="#dbe4ed" stroke-width="1"/>
+<text x="772.00" y="358.42" text-anchor="end" font-size="14" font-weight="400" fill="#496079">-0.25</text>
+<line x1="781.00" y1="284.00" x2="1053.00" y2="284.00" stroke="#a2b6cb" stroke-width="1"/>
+<text x="772.00" y="289.00" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0</text>
+<line x1="781.00" y1="214.58" x2="1053.00" y2="214.58" stroke="#dbe4ed" stroke-width="1"/>
+<text x="772.00" y="219.58" text-anchor="end" font-size="14" font-weight="400" fill="#496079">0.25</text>
+<line x1="781.00" y1="147.00" x2="781.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<line x1="781.00" y1="419.00" x2="1053.00" y2="419.00" stroke="#b1c2d3" stroke-width="1"/>
+<text x="917.00" y="466.00" text-anchor="middle" font-size="15" font-weight="600" fill="#496079">PC1  ·  58.2%</text>
+<text x="781.00" y="466.00" text-anchor="start" font-size="14" font-weight="400" fill="#142c45">Chinese</text>
+<text x="1053.00" y="466.00" text-anchor="end" font-size="14" font-weight="400" fill="#142c45">English</text>
+<circle cx="1011.82" cy="337.31" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · baseline · PC1 0.3578, PC2 -0.192</title></circle>
+<polygon points="1031.49,292.20 1036.53,297.24 1031.49,302.28 1026.45,297.24" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-full · instruction · PC1 0.4286, PC2 -0.04767</title></polygon>
+<circle cx="1010.10" cy="338.77" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · baseline · PC1 0.3516, PC2 -0.1972</title></circle>
+<polygon points="1031.10,293.78 1036.14,298.82 1031.10,303.86 1026.06,298.82" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-independent-removed · instruction · PC1 0.4272, PC2 -0.05335</title></polygon>
+<circle cx="1014.92" cy="308.93" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · baseline · PC1 0.369, PC2 -0.08977</title></circle>
+<polygon points="1031.77,261.57 1036.81,266.61 1031.77,271.65 1026.73,266.61" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-full · instruction · PC1 0.4297, PC2 0.06264</title></polygon>
+<circle cx="797.80" cy="307.87" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · baseline · PC1 -0.4129, PC2 -0.08595</title></circle>
+<polygon points="803.39,290.46 808.43,295.50 803.39,300.54 798.35,295.50" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-full · instruction · PC1 -0.3928, PC2 -0.04139</title></polygon>
+<circle cx="795.57" cy="310.32" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · baseline · PC1 -0.4209, PC2 -0.09478</title></circle>
+<polygon points="806.20,293.10 811.24,298.14 806.20,303.18 801.16,298.14" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-independent-removed · instruction · PC1 -0.3827, PC2 -0.05091</title></polygon>
+<circle cx="808.72" cy="269.24" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · baseline · PC1 -0.3736, PC2 0.05317</title></circle>
+<polygon points="820.72,243.33 825.76,248.37 820.72,253.41 815.68,248.37" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-full · instruction · PC1 -0.3304, PC2 0.1283</title></polygon>
+<circle cx="990.12" cy="355.03" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · baseline · PC1 0.2796, PC2 -0.2558</title></circle>
+<polygon points="1019.21,320.26 1024.25,325.30 1019.21,330.34 1014.17,325.30" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-full · instruction · PC1 0.3844, PC2 -0.1487</title></polygon>
+<circle cx="985.51" cy="355.69" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · baseline · PC1 0.2631, PC2 -0.2582</title></circle>
+<polygon points="1013.11,319.88 1018.15,324.92 1013.11,329.96 1008.07,324.92" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-independent-removed · instruction · PC1 0.3625, PC2 -0.1473</title></polygon>
+<circle cx="979.27" cy="349.76" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · baseline · PC1 0.2406, PC2 -0.2368</title></circle>
+<polygon points="1030.27,306.90 1035.31,311.94 1030.27,316.98 1025.23,311.94" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-full · instruction · PC1 0.4243, PC2 -0.1006</title></polygon>
+<circle cx="800.52" cy="339.48" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · baseline · PC1 -0.4031, PC2 -0.1998</title></circle>
+<polygon points="804.30,314.02 809.34,319.06 804.30,324.10 799.26,319.06" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-full · instruction · PC1 -0.3895, PC2 -0.1263</title></polygon>
+<circle cx="797.35" cy="339.00" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · baseline · PC1 -0.4145, PC2 -0.198</title></circle>
+<polygon points="802.40,314.03 807.44,319.07 802.40,324.11 797.36,319.07" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-independent-removed · instruction · PC1 -0.3964, PC2 -0.1263</title></polygon>
+<circle cx="806.05" cy="331.99" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · baseline · PC1 -0.3832, PC2 -0.1728</title></circle>
+<polygon points="809.13,302.10 814.17,307.14 809.13,312.18 804.09,307.14" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-full · instruction · PC1 -0.3721, PC2 -0.08332</title></polygon>
+<circle cx="1001.74" cy="343.02" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · baseline · PC1 0.3215, PC2 -0.2125</title></circle>
+<polygon points="1025.71,291.48 1030.75,296.52 1025.71,301.56 1020.67,296.52" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-full · instruction · PC1 0.4078, PC2 -0.04507</title></polygon>
+<circle cx="1003.48" cy="341.98" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · baseline · PC1 0.3278, PC2 -0.2088</title></circle>
+<polygon points="1026.87,289.61 1031.91,294.65 1026.87,299.69 1021.83,294.65" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-independent-removed · instruction · PC1 0.412, PC2 -0.03835</title></polygon>
+<circle cx="1010.01" cy="337.92" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · baseline · PC1 0.3513, PC2 -0.1942</title></circle>
+<polygon points="1037.61,287.11 1042.65,292.15 1037.61,297.19 1032.57,292.15" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-full · instruction · PC1 0.4507, PC2 -0.02933</title></polygon>
+<circle cx="798.43" cy="321.18" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · baseline · PC1 -0.4107, PC2 -0.1339</title></circle>
+<polygon points="804.65,305.23 809.69,310.27 804.65,315.31 799.61,310.27" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-full · instruction · PC1 -0.3882, PC2 -0.09459</title></polygon>
+<circle cx="799.76" cy="320.78" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · baseline · PC1 -0.4059, PC2 -0.1324</title></circle>
+<polygon points="807.19,304.98 812.23,310.02 807.19,315.06 802.15,310.02" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-independent-removed · instruction · PC1 -0.3791, PC2 -0.09371</title></polygon>
+<circle cx="795.62" cy="320.99" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · baseline · PC1 -0.4208, PC2 -0.1332</title></circle>
+<polygon points="800.55,301.04 805.59,306.08 800.55,311.12 795.51,306.08" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-full · instruction · PC1 -0.403, PC2 -0.0795</title></polygon>
+<circle cx="1021.54" cy="270.42" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · baseline · PC1 0.3928, PC2 0.04892</title></circle>
+<polygon points="1032.48,218.26 1037.52,223.30 1032.48,228.34 1027.44,223.30" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-full · instruction · PC1 0.4322, PC2 0.2186</title></polygon>
+<circle cx="1022.45" cy="263.12" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · baseline · PC1 0.3961, PC2 0.07519</title></circle>
+<polygon points="1030.71,210.41 1035.75,215.45 1030.71,220.49 1025.67,215.45" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-independent-removed · instruction · PC1 0.4258, PC2 0.2469</title></polygon>
+<circle cx="1019.99" cy="262.75" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · baseline · PC1 0.3872, PC2 0.07655</title></circle>
+<polygon points="1037.37,207.81 1042.41,212.85 1037.37,217.89 1032.33,212.85" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-full · instruction · PC1 0.4498, PC2 0.2562</title></polygon>
+<circle cx="805.60" cy="260.52" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · baseline · PC1 -0.3848, PC2 0.08455</title></circle>
+<polygon points="812.86,240.54 817.90,245.58 812.86,250.62 807.82,245.58" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-full · instruction · PC1 -0.3587, PC2 0.1384</title></polygon>
+<circle cx="804.84" cy="261.62" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · baseline · PC1 -0.3876, PC2 0.08061</title></circle>
+<polygon points="810.68,240.49 815.72,245.53 810.68,250.57 805.64,245.53" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-independent-removed · instruction · PC1 -0.3665, PC2 0.1386</title></polygon>
+<circle cx="805.34" cy="258.58" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · baseline · PC1 -0.3858, PC2 0.09153</title></circle>
+<polygon points="815.88,230.21 820.92,235.25 815.88,240.29 810.84,235.25" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-full · instruction · PC1 -0.3478, PC2 0.1756</title></polygon>
+<circle cx="1011.06" cy="270.64" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · baseline · PC1 0.355, PC2 0.0481</title></circle>
+<polygon points="1028.42,214.68 1033.46,219.72 1028.42,224.76 1023.38,219.72" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-full · instruction · PC1 0.4176, PC2 0.2315</title></polygon>
+<circle cx="1010.94" cy="259.66" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · baseline · PC1 0.3546, PC2 0.08765</title></circle>
+<polygon points="1022.81,210.71 1027.85,215.75 1022.81,220.79 1017.77,215.75" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-independent-removed · instruction · PC1 0.3974, PC2 0.2458</title></polygon>
+<circle cx="1013.32" cy="269.48" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · baseline · PC1 0.3632, PC2 0.05229</title></circle>
+<polygon points="1026.56,210.27 1031.60,215.31 1026.56,220.35 1021.52,215.31" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-full · instruction · PC1 0.4109, PC2 0.2474</title></polygon>
+<circle cx="812.82" cy="241.33" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · baseline · PC1 -0.3588, PC2 0.1537</title></circle>
+<polygon points="821.39,215.17 826.43,220.21 821.39,225.25 816.35,220.21" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-full · instruction · PC1 -0.328, PC2 0.2297</title></polygon>
+<circle cx="811.08" cy="239.54" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · baseline · PC1 -0.3651, PC2 0.1601</title></circle>
+<polygon points="822.13,212.69 827.17,217.73 822.13,222.77 817.09,217.73" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-independent-removed · instruction · PC1 -0.3253, PC2 0.2386</title></polygon>
+<circle cx="814.22" cy="242.19" r="4" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · baseline · PC1 -0.3538, PC2 0.1506</title></circle>
+<polygon points="820.13,210.58 825.17,215.62 820.13,220.66 815.09,215.62" fill="#0a706a" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-full · instruction · PC1 -0.3325, PC2 0.2462</title></polygon>
+<circle cx="1011.66" cy="308.86" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · baseline · PC1 0.3572, PC2 -0.08951</title></circle>
+<polygon points="1030.55,259.55 1035.59,264.59 1030.55,269.63 1025.51,264.59" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-en-dependent-removed · instruction · PC1 0.4252, PC2 0.0699</title></polygon>
+<circle cx="805.26" cy="269.01" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · baseline · PC1 -0.386, PC2 0.054</title></circle>
+<polygon points="818.50,243.66 823.54,248.70 818.50,253.74 813.46,248.70" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>shares-zh-dependent-removed · instruction · PC1 -0.3384, PC2 0.1271</title></polygon>
+<circle cx="971.87" cy="353.45" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · baseline · PC1 0.2139, PC2 -0.2501</title></circle>
+<polygon points="1023.39,310.01 1028.43,315.05 1023.39,320.09 1018.35,315.05" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-en-dependent-removed · instruction · PC1 0.3995, PC2 -0.1118</title></polygon>
+<circle cx="803.45" cy="333.48" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · baseline · PC1 -0.3926, PC2 -0.1782</title></circle>
+<polygon points="807.41,307.06 812.45,312.10 807.41,317.14 802.37,312.10" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>duration-zh-dependent-removed · instruction · PC1 -0.3783, PC2 -0.1012</title></polygon>
+<circle cx="1011.23" cy="338.48" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · baseline · PC1 0.3557, PC2 -0.1962</title></circle>
+<polygon points="1038.43,290.19 1043.47,295.23 1038.43,300.27 1033.39,295.23" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-en-dependent-removed · instruction · PC1 0.4536, PC2 -0.04045</title></polygon>
+<circle cx="795.88" cy="320.23" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · baseline · PC1 -0.4198, PC2 -0.1305</title></circle>
+<polygon points="801.73,301.79 806.77,306.83 801.73,311.87 796.69,306.83" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>dividend-zh-dependent-removed · instruction · PC1 -0.3988, PC2 -0.0822</title></polygon>
+<circle cx="1020.76" cy="260.11" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · baseline · PC1 0.39, PC2 0.08603</title></circle>
+<polygon points="1035.75,205.27 1040.79,210.31 1035.75,215.35 1030.71,210.31" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-en-dependent-removed · instruction · PC1 0.444, PC2 0.2654</title></polygon>
+<circle cx="802.66" cy="265.73" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · baseline · PC1 -0.3954, PC2 0.06581</title></circle>
+<polygon points="812.48,237.08 817.52,242.12 812.48,247.16 807.44,242.12" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fee-zh-dependent-removed · instruction · PC1 -0.3601, PC2 0.1508</title></polygon>
+<circle cx="1013.03" cy="260.42" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · baseline · PC1 0.3622, PC2 0.08493</title></circle>
+<polygon points="1020.75,208.09 1025.79,213.13 1020.75,218.17 1015.71,213.13" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-en-dependent-removed · instruction · PC1 0.39, PC2 0.2552</title></polygon>
+<circle cx="807.66" cy="246.51" r="4" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · baseline · PC1 -0.3774, PC2 0.135</title></circle>
+<polygon points="817.54,217.58 822.58,222.62 817.54,227.66 812.50,222.62" fill="#bb4910" stroke="white" stroke-width="0.9" opacity="0.83"><title>fx-zh-dependent-removed · instruction · PC1 -0.3418, PC2 0.221</title></polygon>
+<text x="28.00" y="502.00" text-anchor="start" font-size="15" font-weight="400" fill="#496079">Horizontal axis = PC1. Vertical axis = PC2. Percentages show variance explained. Each layer has its own PCA fit.</text>
+</g>
+</svg>

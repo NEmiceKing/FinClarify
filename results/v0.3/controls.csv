@@ -1,0 +1,13 @@
+method,condition,target,balanced_accuracy,accuracy,tp,tn,fp,fn
+majority,baseline,clarify,0.5,0.75,0,30,0,10
+tokens,baseline,clarify,0.65,0.625,7,18,12,3
+trigrams,baseline,clarify,0.4333333333,0.65,0,26,4,10
+majority,baseline,success,0.5,0.6,24,0,16,0
+tokens,baseline,success,0.375,0.4,12,4,12,12
+trigrams,baseline,success,0.4479166667,0.475,14,5,11,10
+majority,instruction,clarify,0.5,0.75,0,30,0,10
+tokens,instruction,clarify,0.65,0.625,7,18,12,3
+trigrams,instruction,clarify,0.6,0.7,4,24,6,6
+majority,instruction,success,0.5,0.6,24,0,16,0
+tokens,instruction,success,0.6354166667,0.625,14,11,5,10
+trigrams,instruction,success,0.3854166667,0.425,14,3,13,10
