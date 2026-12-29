@@ -2,7 +2,39 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.5 wording challenge](results/v0.5/README.md) · [v0.4 matched probes](results/v0.4/README.md) · [中文实验课](results/v0.5/GUIDE.zh.md)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.6 intervention](results/v0.6/README.md) · [v0.5 generalization](results/v0.5/README.md) · [中文实验课](START_HERE.zh.md)
+
+FinClarify studies how **Qwen2.5-1.5B-Instruct** handles incomplete financial questions in English and Chinese. The experiments compare actual replies, linear classifiers on hidden states and reversible changes to the model’s internal activations.
+
+## v0.6 · What happens when the model is nudged to ask?
+
+I learned a direction from 20 earlier scenarios and changed the final prompt activation at block 18 on 12 held-out topics. **Removing the direction changed just 1 of 288 decisions, and that change was an error.** Adding the direction fixed 25 errors and introduced 13 new ones. All 13 appeared on prompts containing misleading keywords.
+
+[![Accuracy and regressions from steering and ablation at block 18](results/v0.6/interventions.svg)](results/v0.6/README.md)
+
+This test measured Qwen’s A/B decision about information sufficiency. With positive steering, swapping the letter assignments changed 170 of 288 decisions. [Read the order and precision checks](results/v0.6/README.md) · [Inspect the raw logits](results/v0.6/logits.csv)
+
+### Reproduce without downloading Qwen
+
+The first example reproduces an unnecessary clarification. The second shows the only ablation flip. Both commands use Python’s standard library.
+
+```sh
+git clone https://github.com/NEmiceKing/FinClarify.git
+cd FinClarify
+python3 inspect_decision.py parking-zh-lure-q1-f1
+python3 inspect_decision.py courier-zh-synonym-q2-f1
+```
+
+To refit the v0.5 probes and rescore the v0.6 logits, use NumPy in a Python 3.13 environment.
+
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install "numpy>=2.1,<3"
+python probe_challenge.py
+python score_interventions.py
+python -m unittest -v
+```
 
 ## v0.5 · Does a familiar keyword fool the probe?
 
@@ -13,6 +45,11 @@ Across 12 new bilingual scenarios, a frozen layer 28 probe trained on v0.4 reach
 [![Linear probe generalization to direct, synonym and misleading wording](results/v0.5/probes.svg)](results/v0.5/README.md)
 
 [Study and replication](results/v0.5/README.md) · [Source scenarios](data/v0.5/scenarios.json) · [Inspect individual predictions](results/v0.5/predictions.csv)
+
+## Earlier studies
+
+<details>
+<summary>v0.4 · Equal-token controls across 20 scenarios</summary>
 
 ## v0.4 · Same question, same token count, different answer
 
@@ -61,7 +98,7 @@ python analyze_matched.py --output runs/matched-analysis
 python -m unittest -v
 ```
 
-## Earlier studies
+</details>
 
 <details>
 <summary>v0.2–v0.3 · What happened when I removed a fact?</summary>
@@ -199,6 +236,6 @@ For the final row, both complete questions and the independent question after de
 
 ## Next experiment
 
-Does changing a hidden direction actually change how Qwen decides whether a necessary fact is missing? [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
+Does the same intervention help when Qwen can answer freely? The next test should measure both correct clarifications and unnecessary questions, with blind scoring and fresh prompts. [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.

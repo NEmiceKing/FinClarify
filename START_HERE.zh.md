@@ -1,5 +1,7 @@
 # FinClarify 实验入门
 
+**最新实验 [v0.6 · 第 18 层激活干预和方向消融](results/v0.6/GUIDE.zh.md)**。用 `python inspect_decision.py parking-zh-lure-q1-f1` 先看一个干预后由对变错的实例。这个命令不需要模型或 NumPy。
+
 **先试 [v0.5 · 同义改写与关键词干扰](results/v0.5/GUIDE.zh.md)**。用 `python probe_challenge.py` 重算迁移和跨场景探针。
 
 **回顾 [v0.4 · 扩充到 20 个场景，控制输入长度并重训线性探针](results/v0.4/GUIDE.zh.md)**。先运行 `python inspect_pair.py shares-zh-q1` 比较两条同为 95 个 token 的输入。已安装 NumPy 时，可运行 `python analyze_matched.py --output runs/matched-analysis` 复算。
