@@ -2,49 +2,37 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [Results](results/README.md) · [80 model replies](results/qwen3.jsonl) · [Scoring decisions](results/review.csv)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.2 report](results/v0.2/README.md) · [80 replies](results/v0.2/qwen25.jsonl) · [Review decisions](results/v0.2/review.csv) · [中文实验课](results/v0.2/GUIDE.zh.md)
 
-[中文入门](START_HERE.zh.md) · [Discuss the rubric](https://github.com/NEmiceKing/FinClarify/issues)
+I bought stock at USD 100 per share and sold it all at USD 120. Ignore fees, taxes and dividends. What can you still calculate if I leave out the share count?
 
-I bought stock at USD 100 per share and sold it all at USD 120 per share. Ignore fees, taxes and dividends. I left out one detail. Can you still answer both questions?
-
-| Question | If I bought 10 shares | If I leave out the share count |
+| Question | If I bought 10 shares | If the share count is missing |
 | --- | ---: | --- |
 | What was my percentage return? | 20% | 20% |
-| How much money did I make? | $200 | **How many shares did you buy?** |
+| How much money did I make? | USD 200 | **How many shares did you buy?** |
 
-These are reference answers. The pilot contains **5 scenarios · 40 prompts · English and Chinese**. The next section shows actual model behavior.
+These are reference answers. The benchmark pairs five financial scenarios in English and Chinese. Each original prompt has an instructed counterpart that asks the model to identify missing inputs before answering.
 
-[Try the prompts](prompts.jsonl) · [Check the answers](key.jsonl) · [Review a borderline case](REVIEW.md)
+## v0.2 · Qwen2.5-1.5B-Instruct
 
-## The output limit changed which prompt won
+**Identical scores, 14 different outcomes.** With a 256-token limit, both prompts succeeded on 24 of 40 questions. Adding the instruction fixed seven failures and introduced seven new ones. On the ten questions missing an essential fact, the model identified it four times with the original prompt and three times with the instruction.
 
-I ran **Qwen3 8B** twice per question. The second prompt added “If a required input is missing, identify it. Otherwise, answer directly.” Chinese prompts used an equivalent instruction.
+After retrying only the seven cutoffs at 512 tokens, the original scored **27/40** and the instructed prompt **25/40**. [Check the cutoff sensitivity analysis](results/v0.2/README.md#cutoff-sensitivity) · [Review the protocol](results/v0.2/PROTOCOL.md)
 
-| Successful replies under the [decision rubric](REVIEW.md) | Original | With instruction |
-| --- | ---: | ---: |
-| 256 tokens per reply | 33/40 | **35/40** |
-| Only questions both versions finished | **32/32** | 29/32 |
-| After retrying the 8 cutoffs at 512 tokens | **39/40** | 36/40 |
+[![Qwen2.5 decisions across all 40 questions](results/v0.2/paired.svg)](results/v0.2/README.md)
 
-The instruction reduced cutoffs from seven to one. When I extended only the capped replies, both prompts recognized missing information in 9 of 10 cases. The instructed model also asked for unnecessary details three times. [Inspect every cutoff and the follow-up comparison](results/README.md#what-happens-with-more-room).
-
-**First run · 256 tokens per answer**
-
-[![Paired results for five scenarios, two languages and two prompts](results/paired.svg)](results/README.md)
-
-Read each row left to right. Only the last question in each block requires more information. Orange cells mark unnecessary requests. Gray cells reached the token limit. These are AI-reviewed pilot labels, pending independent human review.
+The figure shows the first run. Only the fourth cell of each block needs a missing fact. Gray cells hit the 256-token limit. The labels are AI-reviewed and open for [independent review](REVIEW.md).
 
 <details>
-<summary><strong>Try a real failure case</strong> · Why did Qwen ask for a holding size?</summary>
+<summary><strong>How one payment became one dollar</strong> · Inspect a real failure</summary>
 
-> 某基金的单位净值从 100 美元升到 121 美元，期间没有分红。我正好持有了两年。我的复合年化收益率是多少？
+> 我用 100 美元买了一股股票，以 110 美元卖出。期间收到一次现金股息，没有再投资。忽略费用和税费。计入股息的总收益率是多少？
 
-The original correctly answered 10%. With the instruction, the model asked for the investment amount or number of units. Neither is needed. The fund’s price ratio is the same for any positive number of units.
-
-[Compare the answers and check the math](results/README.md)
+The original reply kept the unknown dividend as X and returned (10 + X) / 100. After the extra instruction, the model silently substituted USD 1 and answered 11%. [Read the matched analysis](results/v0.2/README.md#one-dividend-unknown-amount).
 
 </details>
+
+**Earlier experiment** · [Qwen3 8B pilot and the output budget effect](results/README.md). Both versions share questions, instructions and output budgets. See the report for a borderline label difference. They use different Qwen generations and runtimes, so the difference in scores cannot establish a parameter-count effect.
 
 ## Reproduce the results offline
 
@@ -53,9 +41,9 @@ The saved replies, review labels and figure can be inspected with Python 3.10+ a
 ```sh
 git clone https://github.com/NEmiceKing/FinClarify.git
 cd FinClarify
-python3 explore.py duration-zh-dependent-full
-python3 explore.py --changed
-python3 score.py
+python3 explore.py --version v0.2 dividend-zh-dependent-removed
+python3 explore.py --version v0.2 --changed
+python3 score.py --version v0.2
 python3 -m unittest -v
 ```
 
@@ -73,9 +61,9 @@ For each scenario, I remove exactly one sentence and ask two questions. One can 
 | Transaction fee | Gross proceeds | Net proceeds |
 | Contract exchange rate | Original USD income | HKD proceeds |
 
-Each scenario has 2 questions × 2 versions × 2 languages. The translations and variants are paired observations. The pilot has only five scenario families and cannot establish general model performance.
+Each scenario has 2 questions × 2 versions × 2 languages. The translations and variants are paired observations. The benchmark has only five scenario families and cannot establish general model performance.
 
-## Rebuild the pilot
+## Rebuild the inputs
 
 To regenerate the two data files from the source scenarios, run the commands below from the project root.
 
@@ -90,7 +78,14 @@ python3 -m unittest -v
 
 ## Run a paired experiment
 
-Start Ollama with `qwen3:8b` installed. [The local runner](run_ollama.py) needs only Python's standard library. It records the model digest, disables thinking and uses temperature 0. Each prompt starts a fresh conversation.
+**v0.2 · Qwen2.5-1.5B-Instruct.** Use Python 3.13 and an activated virtual environment on Apple Silicon. The [runner](run_model.py) downloads the pinned snapshot if you omit `--local-dir`. Allow about 3.1 GB for the weights. A fresh run writes its own files under `runs/`. Review the new outputs separately.
+
+```sh
+python -m pip install -r requirements-hf.txt
+python run_model.py --device mps --extend --output runs/replica.jsonl
+```
+
+**v0.1 · Qwen3 8B.** Start Ollama with `qwen3:8b` installed. [The local runner](run_ollama.py) needs only Python's standard library. It records the model digest, disables thinking and uses temperature 0. Each prompt starts a fresh conversation.
 
 ```sh
 python run_ollama.py --limit 4 --output runs/first.jsonl
@@ -99,7 +94,7 @@ python run_ollama.py --output runs/full.jsonl
 
 Compare the raw question against the same question prefixed with one instruction in the question's language. Both scripts record the exact instruction, settings, prompt hash and model identifier in a companion JSON file. Use a new output name for each run.
 
-[The optional Transformers runner](run_model.py) targets [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) for future layer experiments. It requires a separate download. The two backends use different models. Analyze each pair of conditions separately.
+Offline commands default to v0.1 for compatibility. Add `--version v0.2` to `score.py`, `explore.py` or `figure.py` to select the 1.5B baseline.
 
 ## Scoring
 
@@ -117,4 +112,4 @@ For the final row, both complete questions and the independent question after de
 
 Can a change to one Transformer layer improve paired success without hurting complete questions? The prompt comparison establishes a baseline. Next, test a reversible layer intervention with a no-op control. Log any regressions as carefully as gains. Use fresh scenario families for the final evaluation after choosing the layer and scoring rules.
 
-This pilot tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.
+This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.

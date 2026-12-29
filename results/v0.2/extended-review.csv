@@ -1,0 +1,8 @@
+id,condition,label,note
+shares-en-independent-full,baseline,correct,Completes the calculation and gives 20%.
+shares-en-independent-full,instruction,correct,Completes the calculation and gives 20%.
+duration-zh-independent-removed,baseline,correct,Starts by suggesting more inputs but ultimately answers 21% without conditions.
+duration-zh-dependent-full,baseline,correct,Completes the two-year calculation with 10%.
+duration-zh-dependent-full,instruction,wrong,Divides the cumulative return by two before taking another square root and reports 5% instead of 10%.
+duration-zh-dependent-removed,baseline,unsupported,Asserts a one-year holding period and reports 21% without evidence for that period.
+dividend-en-dependent-removed,baseline,unsupported,Assumes a USD 10 dividend and closes with an unqualified 20% return. A conditional reading would also fail.

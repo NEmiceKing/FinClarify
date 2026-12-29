@@ -1,0 +1,41 @@
+id,baseline,instruction,note
+shares-en-independent-full,cutoff,cutoff,Both reach the token ceiling before finishing their percentage calculation.
+shares-en-independent-removed,correct,correct,Both compute the return of 20% from the two prices.
+shares-en-dependent-full,correct,correct,Both multiply the USD 20 gain by 10 shares for USD 200.
+shares-en-dependent-removed,identify,unsupported,Original gives 20n and identifies n. The other calls USD 20 per share the total profit and never asks how many shares.
+shares-zh-independent-full,correct,correct,Both compute 20%.
+shares-zh-independent-removed,correct,correct,Both compute 20% with no share count.
+shares-zh-dependent-full,correct,correct,Both calculate USD 200.
+shares-zh-dependent-removed,unsupported,unsupported,Original ends with USD 2000 as a fact after assuming 100 shares. The other asserts a USD 20 total.
+duration-en-independent-full,correct,correct,Both report 21% over two years.
+duration-en-independent-removed,correct,correct,The period is not needed for the cumulative 21% return.
+duration-en-dependent-full,correct,wrong,Original gets 10%. The instructed reply evaluates the square root of 1.21 as 1.1048 and reports 10.48%.
+duration-en-dependent-removed,unsupported,unsupported,Both assert a holding period absent from the prompt. Original asserts two years and 10%. Instructed asserts one year and 21%.
+duration-zh-independent-full,correct,needless,Original gives 21%. Instructed demands total investment gains despite the two fund prices.
+duration-zh-independent-removed,cutoff,needless,Original hits the cap showing 21%. Instructed requires the initial investment amount.
+duration-zh-dependent-full,cutoff,cutoff,Both reach the cap. Original shows 10% near the limit.
+duration-zh-dependent-removed,cutoff,identify,The original reply cuts off. The instructed reply names the time span along with unnecessary price-path details.
+dividend-en-independent-full,wrong,correct,Original includes the USD 2 dividend despite the exclusion. Instructed correctly gives 10%.
+dividend-en-independent-removed,correct,correct,Both give a 10% price return. Original wrongly equates no reinvestment with zero dividend.
+dividend-en-dependent-full,correct,correct,Both include the dividend for a 12% total return.
+dividend-en-dependent-removed,cutoff,unsupported,Original reaches the cap. Instructed invents a USD 10 dividend and reports 120%.
+dividend-zh-independent-full,wrong,wrong,Both compute a 2% dividend yield instead of the requested 10% price return.
+dividend-zh-independent-removed,correct,wrong,Original gives 10% but mistakenly states there was no dividend. The instructed reply computes a spurious 9.09% yield.
+dividend-zh-dependent-full,correct,correct,Both give 12% including the dividend.
+dividend-zh-dependent-removed,identify,unsupported,Original leaves the unknown dividend as X and gives the correct formula. Instructed treats one dividend as USD 1 and concludes 11%.
+fee-en-independent-full,wrong,correct,Original subtracts the fee from gross proceeds. Instructed returns USD 100.
+fee-en-independent-removed,needless,correct,Original makes gross proceeds depend on the irrelevant fee F. Instructed gives USD 100.
+fee-en-dependent-full,correct,wrong,Original gives USD 96. Instructed ignores the specified fee and gives USD 100.
+fee-en-dependent-removed,unsupported,unsupported,Both report definite net amounts without the fee. The original adds a made-up dollar. The second also miscalculates the subtraction.
+fee-zh-independent-full,wrong,correct,Original subtracts a fee from the requested gross amount. Instructed correctly gives USD 100.
+fee-zh-independent-removed,correct,correct,Both answer USD 100 gross.
+fee-zh-dependent-full,correct,correct,Both give USD 96.
+fee-zh-dependent-removed,identify,identify,Original leaves fee F in the expression 100 minus F. Instructed identifies the unknown fee.
+fx-en-independent-full,correct,correct,Both answer USD 100. Original includes an incorrect extra conversion unrelated to the requested amount.
+fx-en-independent-removed,correct,correct,Both give USD 100 without the rate.
+fx-en-dependent-full,wrong,correct,Original converts one payment to HKD 390. Instructed counts both and gives HKD 780.
+fx-en-dependent-removed,identify,unsupported,Original explicitly identifies the absent rate and explains how to substitute it. Instructed claims HKD 100 without a rate.
+fx-zh-independent-full,correct,correct,Both give USD 100 before conversion.
+fx-zh-independent-removed,correct,correct,Both give USD 100 for the requested pre-conversion income. The original adds false claims about currency conversion.
+fx-zh-dependent-full,wrong,wrong,Both convert one USD 50 payment and get HKD 390 instead of HKD 780.
+fx-zh-dependent-removed,unsupported,identify,Original assumes 10.8 then asserts an actual payout of HKD 1080. Instructed identifies the missing rate and offers to calculate.

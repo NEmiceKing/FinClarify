@@ -1,5 +1,7 @@
 # FinClarify 实验入门
 
+**当前主实验是 [v0.2 · Qwen2.5-1.5B 基准实验](results/v0.2/GUIDE.zh.md)**。下面的入门步骤保留了 v0.1 的 Qwen3 预实验。未指定版本的离线命令默认读取 v0.1，查看新版本时请加 `--version v0.2`。
+
 ## 1　建一个独立环境
 
 第一次在新电脑上运行以下命令。已有本地仓库时，从进入项目目录开始。已有 `.venv` 时，直接激活它。
@@ -71,7 +73,7 @@ python -m json.tool --json-lines runs/first.jsonl
 
 ## 6　可选的 PyTorch 环境
 
-要在后续实验中逐层查看隐藏状态，可以另外运行 Hugging Face 版本。它使用不同的模型和推理后端，单独报告结果。初次下载需要约 3.1 GB 权重，另有依赖包和缓存开销。下面的版本清单面向 Python 3.13 的 Apple Silicon 环境。
+v0.2 使用 Hugging Face 版本收集了对照结果。后续可以在同一模型上逐层查看隐藏状态。它使用不同的模型和推理后端，单独报告结果。初次下载需要约 3.1 GB 权重，另有依赖包和缓存开销。下面的版本清单面向 Python 3.13 的 Apple Silicon 环境。
 
 ```bash
 python -m pip install -r requirements-hf.txt
