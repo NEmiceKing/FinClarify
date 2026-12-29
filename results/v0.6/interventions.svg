@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 565" role="img">
+<title>Layer 18 · Steering and ablation · FinClarify v0.6 · Qwen2.5 1.5B</title>
+<desc>Balanced accuracy and counts of corrected and newly incorrect decisions, relative to the unmodified model. The three styles are pooled.</desc>
+<rect width="1080" height="565" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28.00" y="40.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Layer 18 · Steering and ablation</text>
+<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.6</text>
+<line x1="30.00" y1="71.00" x2="64.00" y2="71.00" stroke="#496079" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="77.00" y="77.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">No intervention  51.0%</text>
+<text x="1052.00" y="77.00" text-anchor="end" font-size="16" font-weight="600" fill="#496079">All wordings combined</text>
+<line x1="28.00" y1="94.00" x2="1052.00" y2="94.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="28.00" y="125.00" text-anchor="start" font-size="17" font-weight="700" fill="#142c45">Condition</text>
+<text x="250.00" y="125.00" text-anchor="start" font-size="17" font-weight="700" fill="#142c45">Balanced accuracy</text>
+<text x="697.00" y="125.00" text-anchor="start" font-size="17" font-weight="700" fill="#0a706a">Corrected</text>
+<text x="888.00" y="125.00" text-anchor="start" font-size="17" font-weight="700" fill="#bb4910">New errors</text>
+<rect x="20" y="165" width="1040" height="44" fill="#edf2f7" rx="7"/>
+<rect x="20" y="261" width="1040" height="44" fill="#edf2f7" rx="7"/>
+<rect x="20" y="357" width="1040" height="44" fill="#edf2f7" rx="7"/>
+<rect x="20" y="453" width="1040" height="44" fill="#edf2f7" rx="7"/>
+<text x="250.00" y="153.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">30%</text>
+<line x1="250.00" y1="162.00" x2="250.00" y2="498.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="353.33" y="153.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">40%</text>
+<line x1="353.33" y1="162.00" x2="353.33" y2="498.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="456.67" y="153.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">50%</text>
+<line x1="456.67" y1="162.00" x2="456.67" y2="498.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="560.00" y="153.00" text-anchor="middle" font-size="14" font-weight="400" fill="#496079">60%</text>
+<line x1="560.00" y1="162.00" x2="560.00" y2="498.00" stroke="#dbe4ed" stroke-width="1"/>
+<line x1="467.43" y1="162.00" x2="467.43" y2="498.00" stroke="#496079" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="28.00" y="193.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">No intervention</text>
+<line x1="467.43" y1="187.00" x2="467.43" y2="187.00" stroke="#496079" stroke-width="3.2"/>
+<circle cx="467.43" cy="187.00" r="5.7" fill="#496079" stroke="white" stroke-width="0.9" opacity="1"><title>No intervention</title></circle>
+<text x="650.00" y="193.00" text-anchor="end" font-size="17" font-weight="700" fill="#496079">51.0%</text>
+<rect x="697" y="181" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="193.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="181" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="1045.00" y="193.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">0</text>
+<text x="28.00" y="241.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">No-op control</text>
+<line x1="467.43" y1="235.00" x2="467.43" y2="235.00" stroke="#496079" stroke-width="3.2"/>
+<circle cx="467.43" cy="235.00" r="5.7" fill="#496079" stroke="white" stroke-width="0.9" opacity="1"><title>No-op control</title></circle>
+<text x="650.00" y="241.00" text-anchor="end" font-size="17" font-weight="700" fill="#496079">51.0%</text>
+<rect x="697" y="229" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="241.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="229" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="1045.00" y="241.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">0</text>
+<text x="28.00" y="289.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Positive steering</text>
+<line x1="467.43" y1="283.00" x2="510.49" y2="283.00" stroke="#244cb4" stroke-width="3.2"/>
+<circle cx="510.49" cy="283.00" r="5.7" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Positive steering</title></circle>
+<text x="650.00" y="289.00" text-anchor="end" font-size="17" font-weight="700" fill="#244cb4">55.2%</text>
+<rect x="697" y="277" width="111" height="12" fill="#dce5ef" rx="4"/>
+<rect x="697" y="277" width="111" height="12" fill="#0a706a" rx="4"/>
+<text x="854.00" y="289.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">25</text>
+<rect x="888" y="277" width="111" height="12" fill="#dce5ef" rx="4"/>
+<rect x="888" y="277" width="57.72" height="12" fill="#bb4910" rx="4"/>
+<text x="1045.00" y="289.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">13</text>
+<text x="28.00" y="337.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Negative steering</text>
+<line x1="467.43" y1="331.00" x2="463.84" y2="331.00" stroke="#244cb4" stroke-width="3.2"/>
+<circle cx="463.84" cy="331.00" r="5.7" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Negative steering</title></circle>
+<text x="650.00" y="337.00" text-anchor="end" font-size="17" font-weight="700" fill="#244cb4">50.7%</text>
+<rect x="697" y="325" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="337.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="325" width="111" height="12" fill="#dce5ef" rx="4"/>
+<rect x="888" y="325" width="4.44" height="12" fill="#bb4910" rx="4"/>
+<text x="1045.00" y="337.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">1</text>
+<text x="28.00" y="385.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Direction ablation</text>
+<line x1="467.43" y1="379.00" x2="463.84" y2="379.00" stroke="#244cb4" stroke-width="3.2"/>
+<circle cx="463.84" cy="379.00" r="5.7" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"><title>Direction ablation</title></circle>
+<text x="650.00" y="385.00" text-anchor="end" font-size="17" font-weight="700" fill="#244cb4">50.7%</text>
+<rect x="697" y="373" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="385.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="373" width="111" height="12" fill="#dce5ef" rx="4"/>
+<rect x="888" y="373" width="4.44" height="12" fill="#bb4910" rx="4"/>
+<text x="1045.00" y="385.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">1</text>
+<text x="28.00" y="433.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Random steering</text>
+<line x1="467.43" y1="427.00" x2="467.43" y2="427.00" stroke="#496079" stroke-width="3.2"/>
+<circle cx="467.43" cy="427.00" r="5.7" fill="#496079" stroke="white" stroke-width="0.9" opacity="1"><title>Random steering</title></circle>
+<text x="650.00" y="433.00" text-anchor="end" font-size="17" font-weight="700" fill="#496079">51.0%</text>
+<rect x="697" y="421" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="433.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="421" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="1045.00" y="433.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">0</text>
+<text x="28.00" y="481.00" text-anchor="start" font-size="16" font-weight="600" fill="#142c45">Random ablation</text>
+<line x1="467.43" y1="475.00" x2="467.43" y2="475.00" stroke="#496079" stroke-width="3.2"/>
+<circle cx="467.43" cy="475.00" r="5.7" fill="#496079" stroke="white" stroke-width="0.9" opacity="1"><title>Random ablation</title></circle>
+<text x="650.00" y="481.00" text-anchor="end" font-size="17" font-weight="700" fill="#496079">51.0%</text>
+<rect x="697" y="469" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="854.00" y="481.00" text-anchor="end" font-size="17" font-weight="700" fill="#0a706a">0</text>
+<rect x="888" y="469" width="111" height="12" fill="#dce5ef" rx="4"/>
+<text x="1045.00" y="481.00" text-anchor="end" font-size="17" font-weight="700" fill="#bb4910">0</text>
+<line x1="28.00" y1="512.00" x2="1052.00" y2="512.00" stroke="#dbe4ed" stroke-width="1"/>
+<text x="28.00" y="542.00" text-anchor="start" font-size="15" font-weight="400" fill="#496079">Changes count individual decisions against the unmodified model. Both count columns use the same scale.</text>
+</g>
+</svg>

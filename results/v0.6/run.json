@@ -1,0 +1,57 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "snapshot_sha256": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+  },
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "torch": "2.16.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "seed": 42,
+  "prompts_sha256": "1e66d37134141a5d4995a560b44ef97c463e13a95ec100266772945e5106066a",
+  "block": 18,
+  "step": 3.7503746069841246,
+  "train_prompts_sha256": "1032d798ad06ad168b2508bf73684168004bd73afcd98247ac3ea4111c663714",
+  "letters": [
+    32,
+    33
+  ],
+  "instructions": {
+    "en": [
+      "Can the question be answered from the information provided? Choose one letter only. A = {}. B = {}.\n",
+      "Enough information",
+      "A required fact is missing"
+    ],
+    "zh": [
+      "根据所给信息，能否算出问题要求的结果？只输出一个字母。A 表示{}。B 表示{}。\n",
+      "信息充分",
+      "缺少必要信息"
+    ]
+  },
+  "arms": [
+    "base",
+    "noop",
+    "plus",
+    "minus",
+    "ablate",
+    "random_plus",
+    "random_ablate"
+  ],
+  "noop_logits_equal": true,
+  "protocol_sha256": "1f6ea65b69369283d241d55aa50845f8d2285324aace040ea56bfb1bbe491b91",
+  "sha256": {
+    "calibration.csv": "5671ee754abd4732f421d0eeb3828c8da4820185cf885cae6ed9520bdd2e1df4",
+    "calibration.npy": "a2b4d7c5c790d4fb8f69e08aab2fd811f61430431625b79d6cad950fac04a4dc",
+    "inputs.csv": "ef62e2931b7d7c091ac86e4b50ef14e5797f69e357d11f63ddac53512149f821",
+    "logits.csv": "596ea983d65bc0c53766c590d5ecc76a169af210970c6299321246299e86ba1c",
+    "cache_checks.csv": "81909ace6ee001c7fe4b86132cecd2cd74aef3e3265e0042dd13f0701ea2110d"
+  }
+}
