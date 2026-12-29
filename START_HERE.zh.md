@@ -1,6 +1,8 @@
 # FinClarify 实验入门
 
-**最新实验是 [v0.3 · 提取 28 层隐藏状态、做 PCA 和线性探针](results/v0.3/GUIDE.zh.md)**。已安装 NumPy 的读者可以直接运行 `python analyze_states.py --output runs/analysis`，用仓库中的向量复算。
+**最新实验是 [v0.4 · 扩充到 20 个场景，控制输入长度并重训线性探针](results/v0.4/GUIDE.zh.md)**。先运行 `python inspect_pair.py shares-zh-q1` 比较两条同为 95 个 token 的输入。已安装 NumPy 时，可运行 `python analyze_matched.py --output runs/matched-analysis` 复算。
+
+想先学习如何提取隐藏状态和做 PCA，请从 [v0.3 · 28 层隐藏状态和线性探针](results/v0.3/GUIDE.zh.md) 开始。
 
 想先看模型实际答了什么，请读 [v0.2 · Qwen2.5-1.5B 基准实验](results/v0.2/GUIDE.zh.md)。下面保留了 v0.1 的 Qwen3 预实验。旧的 `explore.py` 和 `score.py` 默认读取 v0.1，查看 Qwen2.5 的回复时请加 `--version v0.2`。
 

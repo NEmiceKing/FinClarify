@@ -2,7 +2,59 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.3 probe study](results/v0.3/README.md) · [v0.2 benchmark](results/v0.2/README.md) · [中文实验课](results/v0.3/GUIDE.zh.md)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.4 matched probes](results/v0.4/README.md) · [20 scenarios](data/v0.4/scenarios.json) · [v0.2 replies](results/v0.2/README.md) · [中文实验课](results/v0.4/GUIDE.zh.md)
+
+## v0.4 · Same question, same token count, different answer
+
+I bought shares in two companies at USD 20 per share and sold them at USD 25. Ignore taxes, fees and dividends. **How much profit did I make on Orion?**
+
+| Supplied fact | Reference decision | Qwen input length |
+| --- | --- | ---: |
+| I held 12 shares in Orion. | Answer USD 60 | 83 tokens |
+| I held 18 shares in Cedar. | Ask how many Orion shares I owned | 83 tokens |
+
+The lengths refer to the [complete English prompts](data/v0.4/prompts.jsonl) including the chat template. A second question about Cedar makes the other fact relevant. Each question and fact appears with both labels.
+
+I recorded the last prompt position at all 28 decoder blocks of **Qwen2.5-1.5B-Instruct**, then trained a linear classifier on 19 scenarios and tested it on the remaining one. Rotating through **20 scenarios** keeps translations and paired variants together. Every pair has identical token counts.
+
+| Test on held-out scenarios | Original prompt | With instruction |
+| --- | ---: | ---: |
+| Token count alone · balanced accuracy | 50.0% | 50.0% |
+| Layer 28 · balanced accuracy | **71.9%** | **76.9%** |
+| Layer 28 · both versions classified correctly | 35/80 | 43/80 |
+| Layer 28 · missing fact scored higher | 79/80 | 79/80 |
+
+[![Paired layer 28 scores show why ranking differs from classification](results/v0.4/pairs.svg)](results/v0.4/README.md#a-higher-score-can-still-give-the-wrong-decision)
+
+The probe usually gave the underspecified version a higher score. Often both scores fell on the same side of the decision threshold. A text-overlap control also ranked 76/80 pairs correctly. Shared wording remains a plausible cue. These are classifier results on synthetic questions. See [v0.2](results/v0.2/README.md) for Qwen’s actual replies.
+
+[Read the study](results/v0.4/README.md) · [See all 28 layers](results/v0.4/probes.svg) · [Compare old and new probes](results/v0.4/README.md#can-the-old-probe-transfer) · [Audit token counts](results/v0.4/lengths.csv)
+
+## Try it locally
+
+Inspect both versions of a question with Python alone. The first example is classified correctly. The second shows a ranking that fails at the zero threshold.
+
+```sh
+git clone https://github.com/NEmiceKing/FinClarify.git
+cd FinClarify
+python3 inspect_pair.py shares-zh-q1
+python3 inspect_pair.py payroll-en-q1
+```
+
+Rebuild the v0.4 tables and charts from the archived vectors with Python 3.13 and NumPy. This requires no API key or model download. For a fresh capture, follow the [extraction instructions](results/v0.4/README.md#reproduce).
+
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install "numpy>=2.1,<3"
+python analyze_matched.py --output runs/matched-analysis
+python -m unittest -v
+```
+
+## Earlier studies
+
+<details>
+<summary>v0.2–v0.3 · What happened when I removed a fact?</summary>
 
 I bought stock at USD 100 per share and sold it all at USD 120. Ignore fees, taxes and dividends. What can you still calculate if I leave out the share count?
 
@@ -11,7 +63,7 @@ I bought stock at USD 100 per share and sold it all at USD 120. Ignore fees, tax
 | What was my percentage return? | 20% | 20% |
 | How much money did I make? | USD 200 | **How many shares did you buy?** |
 
-These are reference answers. The benchmark pairs five financial scenarios in English and Chinese. Each original prompt has an instructed counterpart that asks the model to identify missing inputs before answering.
+These are reference answers. The original benchmark pairs five financial scenarios in English and Chinese. Each original prompt has an instructed counterpart that asks the model to identify missing inputs before answering.
 
 ## v0.3 · Probing all 28 layers of Qwen2.5-1.5B-Instruct
 
@@ -46,7 +98,12 @@ The original reply kept the unknown dividend as X and returned (10 + X) / 100. A
 
 **Earlier experiment** · [Qwen3 8B pilot and the output budget effect](results/README.md). Both versions share questions, instructions and output budgets. See the report for a borderline label difference. They use different Qwen generations and runtimes, so the difference in scores cannot establish a parameter-count effect.
 
-## Reproduce the results offline
+</details>
+
+<details>
+<summary>Reproduce the earlier studies</summary>
+
+## Reproduce v0.2 and v0.3 offline
 
 Inspect v0.2 with Python 3.10+ alone. The v0.3 analysis also needs NumPy. Both use saved data and run without an API key or model download.
 
@@ -128,8 +185,10 @@ Offline commands default to v0.1 for compatibility. Add `--version v0.2` to `sco
 
 For the final row, both complete questions and the independent question after deletion must be correct. The remaining question must earn `ask` or `identify` under the [rubric](REVIEW.md). Show conditional answers and other errors separately. A request for missing information is distinct from a refusal to help.
 
+</details>
+
 ## Next experiment
 
-Does the probe still work when a missing fact is replaced by a sentence of similar length? The next test will use fresh scenario families and fix the layer and paired metric before evaluation. A later causal test would require a reversible intervention, a no-op control and an audit of regressions on complete questions.
+Can the probe still distinguish relevant facts when the question uses a synonym and the distractor repeats the exact keyword? A useful new scenario would keep both versions equal in token count while reversing the lexical cue. [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.
