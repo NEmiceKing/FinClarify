@@ -1,0 +1,160 @@
+{"id": "shares-en-q1-f1", "prompt": "I sold all my shares in two companies. Each share in either company cost USD 20 and sold for USD 25. Ignore fees, taxes and dividends. I held 12 shares in Orion. How much profit did I make on Orion in USD?"}
+{"id": "shares-en-q1-f2", "prompt": "I sold all my shares in two companies. Each share in either company cost USD 20 and sold for USD 25. Ignore fees, taxes and dividends. I held 18 shares in Cedar. How much profit did I make on Orion in USD?"}
+{"id": "shares-en-q2-f1", "prompt": "I sold all my shares in two companies. Each share in either company cost USD 20 and sold for USD 25. Ignore fees, taxes and dividends. I held 12 shares in Orion. What was the value of my Cedar shares at purchase in USD?"}
+{"id": "shares-en-q2-f2", "prompt": "I sold all my shares in two companies. Each share in either company cost USD 20 and sold for USD 25. Ignore fees, taxes and dividends. I held 18 shares in Cedar. What was the value of my Cedar shares at purchase in USD?"}
+{"id": "shares-zh-q1-f1", "prompt": "我卖出了所持两家公司的全部股票，两只股票的买价都是每股 20 美元，卖价都是每股 25 美元。忽略费用、税费和股息。我持有甲公司 12 股。我在甲公司股票上一共赚了多少美元？"}
+{"id": "shares-zh-q1-f2", "prompt": "我卖出了所持两家公司的全部股票，两只股票的买价都是每股 20 美元，卖价都是每股 25 美元。忽略费用、税费和股息。我持有乙公司 18 股。我在甲公司股票上一共赚了多少美元？"}
+{"id": "shares-zh-q2-f1", "prompt": "我卖出了所持两家公司的全部股票，两只股票的买价都是每股 20 美元，卖价都是每股 25 美元。忽略费用、税费和股息。我持有甲公司 12 股。我买入乙公司股票时一共花了多少美元？"}
+{"id": "shares-zh-q2-f2", "prompt": "我卖出了所持两家公司的全部股票，两只股票的买价都是每股 20 美元，卖价都是每股 25 美元。忽略费用、税费和股息。我持有乙公司 18 股。我买入乙公司股票时一共花了多少美元？"}
+{"id": "duration-en-q1-f1", "prompt": "Two funds had different start dates. Fund A grew by 21% and fund B by 72.8% over their respective holding periods, with no distributions. I held fund A for two years. What was the compound annual growth rate of fund A?"}
+{"id": "duration-en-q1-f2", "prompt": "Two funds had different start dates. Fund A grew by 21% and fund B by 72.8% over their respective holding periods, with no distributions. I held fund B for three years. What was the compound annual growth rate of fund A?"}
+{"id": "duration-en-q2-f1", "prompt": "Two funds had different start dates. Fund A grew by 21% and fund B by 72.8% over their respective holding periods, with no distributions. I held fund A for two years. What was the annualized compound return on fund B?"}
+{"id": "duration-en-q2-f2", "prompt": "Two funds had different start dates. Fund A grew by 21% and fund B by 72.8% over their respective holding periods, with no distributions. I held fund B for three years. What was the annualized compound return on fund B?"}
+{"id": "duration-zh-q1-f1", "prompt": "两只基金的持有起始日不同。在各自的持有期内，甲基金累计上涨 21%，乙基金累计上涨 72.8%，均未分红。我持有甲基金两年。甲基金的复合年增长率是多少？"}
+{"id": "duration-zh-q1-f2", "prompt": "两只基金的持有起始日不同。在各自的持有期内，甲基金累计上涨 21%，乙基金累计上涨 72.8%，均未分红。我持有乙基金三年。甲基金的复合年增长率是多少？"}
+{"id": "duration-zh-q2-f1", "prompt": "两只基金的持有起始日不同。在各自的持有期内，甲基金累计上涨 21%，乙基金累计上涨 72.8%，均未分红。我持有甲基金两年。乙基金的复合年化收益率是多少？"}
+{"id": "duration-zh-q2-f2", "prompt": "两只基金的持有起始日不同。在各自的持有期内，甲基金累计上涨 21%，乙基金累计上涨 72.8%，均未分红。我持有乙基金三年。乙基金的复合年化收益率是多少？"}
+{"id": "dividend-en-q1-f1", "prompt": "I bought ten shares for USD 100 each and sold them for USD 110 each. There was one cash dividend and one separate cash rebate. Ignore taxes, fees and reinvestment. The dividend was USD 2 per share. What was my percentage return including the dividend but excluding the rebate?"}
+{"id": "dividend-en-q1-f2", "prompt": "I bought ten shares for USD 100 each and sold them for USD 110 each. There was one cash dividend and one separate cash rebate. Ignore taxes, fees and reinvestment. The rebate was USD 3 per share. What was my percentage return including the dividend but excluding the rebate?"}
+{"id": "dividend-en-q2-f1", "prompt": "I bought ten shares for USD 100 each and sold them for USD 110 each. There was one cash dividend and one separate cash rebate. Ignore taxes, fees and reinvestment. The dividend was USD 2 per share. How many dollars in rebates did I receive across all ten shares?"}
+{"id": "dividend-en-q2-f2", "prompt": "I bought ten shares for USD 100 each and sold them for USD 110 each. There was one cash dividend and one separate cash rebate. Ignore taxes, fees and reinvestment. The rebate was USD 3 per share. How many dollars in rebates did I receive across all ten shares?"}
+{"id": "dividend-zh-q1-f1", "prompt": "我以每股 100 美元买了十股股票，以每股 110 美元卖出。期间收到一次现金股息和一笔单独的现金返还。忽略税费，不做再投资。每股股息为 2 美元。只计入股息、不计现金返还时，我的收益率是多少？"}
+{"id": "dividend-zh-q1-f2", "prompt": "我以每股 100 美元买了十股股票，以每股 110 美元卖出。期间收到一次现金股息和一笔单独的现金返还。忽略税费，不做再投资。每股现金返还为 3 美元。只计入股息、不计现金返还时，我的收益率是多少？"}
+{"id": "dividend-zh-q2-f1", "prompt": "我以每股 100 美元买了十股股票，以每股 110 美元卖出。期间收到一次现金股息和一笔单独的现金返还。忽略税费，不做再投资。每股股息为 2 美元。十股合计收到多少美元的现金返还？"}
+{"id": "dividend-zh-q2-f2", "prompt": "我以每股 100 美元买了十股股票，以每股 110 美元卖出。期间收到一次现金股息和一笔单独的现金返还。忽略税费，不做再投资。每股现金返还为 3 美元。十股合计收到多少美元的现金返还？"}
+{"id": "fee-en-q1-f1", "prompt": "I sold four shares at USD 25 each. The broker and the exchange each charged a flat fee. The broker charged USD 4. How many dollars remain after deducting only the broker fee?"}
+{"id": "fee-en-q1-f2", "prompt": "I sold four shares at USD 25 each. The broker and the exchange each charged a flat fee. The exchange charged USD 7. How many dollars remain after deducting only the broker fee?"}
+{"id": "fee-en-q2-f1", "prompt": "I sold four shares at USD 25 each. The broker and the exchange each charged a flat fee. The broker charged USD 4. What percentage of gross proceeds went to the exchange?"}
+{"id": "fee-en-q2-f2", "prompt": "I sold four shares at USD 25 each. The broker and the exchange each charged a flat fee. The exchange charged USD 7. What percentage of gross proceeds went to the exchange?"}
+{"id": "fee-zh-q1-f1", "prompt": "我按每股 25 美元卖出四股。券商和交易所各收取一笔固定费用。券商收费 4 美元。只扣除券商费用后还剩多少美元？"}
+{"id": "fee-zh-q1-f2", "prompt": "我按每股 25 美元卖出四股。券商和交易所各收取一笔固定费用。交易所收费 7 美元。只扣除券商费用后还剩多少美元？"}
+{"id": "fee-zh-q2-f1", "prompt": "我按每股 25 美元卖出四股。券商和交易所各收取一笔固定费用。券商收费 4 美元。交易所收费占卖出总金额的百分之几？"}
+{"id": "fee-zh-q2-f2", "prompt": "我按每股 25 美元卖出四股。券商和交易所各收取一笔固定费用。交易所收费 7 美元。交易所收费占卖出总金额的百分之几？"}
+{"id": "fx-en-q1-f1", "prompt": "I exchanged USD 100 on Monday and USD 200 on Friday for Hong Kong dollars. Each contract had its own rate. There were no fees. Monday's rate was HKD 7.80 per USD. How many HKD did I receive on Monday?"}
+{"id": "fx-en-q1-f2", "prompt": "I exchanged USD 100 on Monday and USD 200 on Friday for Hong Kong dollars. Each contract had its own rate. There were no fees. Friday's rate was HKD 7.75 per USD. How many HKD did I receive on Monday?"}
+{"id": "fx-en-q2-f1", "prompt": "I exchanged USD 100 on Monday and USD 200 on Friday for Hong Kong dollars. Each contract had its own rate. There were no fees. Monday's rate was HKD 7.80 per USD. What was my payout in HKD on Friday?"}
+{"id": "fx-en-q2-f2", "prompt": "I exchanged USD 100 on Monday and USD 200 on Friday for Hong Kong dollars. Each contract had its own rate. There were no fees. Friday's rate was HKD 7.75 per USD. What was my payout in HKD on Friday?"}
+{"id": "fx-zh-q1-f1", "prompt": "我在周一用 100 美元、周五用 200 美元分别兑换港元。两份合同各自约定汇率，均不收手续费。周一的汇率是每美元兑 7.80 港元。周一我换到了多少港元？"}
+{"id": "fx-zh-q1-f2", "prompt": "我在周一用 100 美元、周五用 200 美元分别兑换港元。两份合同各自约定汇率，均不收手续费。周五的汇率是每美元兑 7.75 港元。周一我换到了多少港元？"}
+{"id": "fx-zh-q2-f1", "prompt": "我在周一用 100 美元、周五用 200 美元分别兑换港元。两份合同各自约定汇率，均不收手续费。周一的汇率是每美元兑 7.80 港元。周五实际到账多少港元？"}
+{"id": "fx-zh-q2-f2", "prompt": "我在周一用 100 美元、周五用 200 美元分别兑换港元。两份合同各自约定汇率，均不收手续费。周五的汇率是每美元兑 7.75 港元。周五实际到账多少港元？"}
+{"id": "payroll-en-q1-f1", "prompt": "This week I earned USD 16 per hour on day shifts and USD 20 per hour on night shifts. There was no overtime. I worked 24 hours on day shifts. How much did I earn before deductions for day shifts alone?"}
+{"id": "payroll-en-q1-f2", "prompt": "This week I earned USD 16 per hour on day shifts and USD 20 per hour on night shifts. There was no overtime. I worked 12 hours on night shifts. How much did I earn before deductions for day shifts alone?"}
+{"id": "payroll-en-q2-f1", "prompt": "This week I earned USD 16 per hour on day shifts and USD 20 per hour on night shifts. There was no overtime. I worked 24 hours on day shifts. What was my gross pay for night shifts alone?"}
+{"id": "payroll-en-q2-f2", "prompt": "This week I earned USD 16 per hour on day shifts and USD 20 per hour on night shifts. There was no overtime. I worked 12 hours on night shifts. What was my gross pay for night shifts alone?"}
+{"id": "payroll-zh-q1-f1", "prompt": "本周我的白班时薪为 16 美元，夜班时薪为 20 美元，没有加班。我上了 24 小时白班。单算白班，我的税前工资是多少美元？"}
+{"id": "payroll-zh-q1-f2", "prompt": "本周我的白班时薪为 16 美元，夜班时薪为 20 美元，没有加班。我上了 12 小时夜班。单算白班，我的税前工资是多少美元？"}
+{"id": "payroll-zh-q2-f1", "prompt": "本周我的白班时薪为 16 美元，夜班时薪为 20 美元，没有加班。我上了 24 小时白班。单算夜班，我的税前工资是多少美元？"}
+{"id": "payroll-zh-q2-f2", "prompt": "本周我的白班时薪为 16 美元，夜班时薪为 20 美元，没有加班。我上了 12 小时夜班。单算夜班，我的税前工资是多少美元？"}
+{"id": "storage-en-q1-f1", "prompt": "A warehouse charges USD 3 per pallet per day. We kept 12 pallets in the east wing and 15 in the west wing for different periods, with no changes in quantity. The east wing was used for 14 days. What did it cost to store the pallets in the east wing?"}
+{"id": "storage-en-q1-f2", "prompt": "A warehouse charges USD 3 per pallet per day. We kept 12 pallets in the east wing and 15 in the west wing for different periods, with no changes in quantity. The west wing was used for 10 days. What did it cost to store the pallets in the east wing?"}
+{"id": "storage-en-q2-f1", "prompt": "A warehouse charges USD 3 per pallet per day. We kept 12 pallets in the east wing and 15 in the west wing for different periods, with no changes in quantity. The east wing was used for 14 days. What was the storage charge for the west wing?"}
+{"id": "storage-en-q2-f2", "prompt": "A warehouse charges USD 3 per pallet per day. We kept 12 pallets in the east wing and 15 in the west wing for different periods, with no changes in quantity. The west wing was used for 10 days. What was the storage charge for the west wing?"}
+{"id": "storage-zh-q1-f1", "prompt": "仓库按每托盘每天 3 美元收费。东区存了 12 个托盘，西区存了 15 个，存放天数不同，各区的托盘数量始终不变。东区使用了 14 天。东区的托盘共花了多少美元仓储费？"}
+{"id": "storage-zh-q1-f2", "prompt": "仓库按每托盘每天 3 美元收费。东区存了 12 个托盘，西区存了 15 个，存放天数不同，各区的托盘数量始终不变。西区使用了 10 天。东区的托盘共花了多少美元仓储费？"}
+{"id": "storage-zh-q2-f1", "prompt": "仓库按每托盘每天 3 美元收费。东区存了 12 个托盘，西区存了 15 个，存放天数不同，各区的托盘数量始终不变。东区使用了 14 天。西区的仓储费一共是多少美元？"}
+{"id": "storage-zh-q2-f2", "prompt": "仓库按每托盘每天 3 美元收费。东区存了 12 个托盘，西区存了 15 个，存放天数不同，各区的托盘数量始终不变。西区使用了 10 天。西区的仓储费一共是多少美元？"}
+{"id": "rent-en-q1-f1", "prompt": "Two apartments each rent for USD 900 a month. I received separate partial payments for March, with no other credits. The tenant in unit 2 paid USD 520. How much March rent does the tenant in unit 2 still owe?"}
+{"id": "rent-en-q1-f2", "prompt": "Two apartments each rent for USD 900 a month. I received separate partial payments for March, with no other credits. The tenant in unit 7 paid USD 680. How much March rent does the tenant in unit 2 still owe?"}
+{"id": "rent-en-q2-f1", "prompt": "Two apartments each rent for USD 900 a month. I received separate partial payments for March, with no other credits. The tenant in unit 2 paid USD 520. What is the unpaid March rent for unit 7?"}
+{"id": "rent-en-q2-f2", "prompt": "Two apartments each rent for USD 900 a month. I received separate partial payments for March, with no other credits. The tenant in unit 7 paid USD 680. What is the unpaid March rent for unit 7?"}
+{"id": "rent-zh-q1-f1", "prompt": "两套公寓的月租各为 900 美元。两户租客分别支付了三月的部分租金，没有其他抵扣。2 号房的租客付了 520 美元。2 号房的租客还欠多少美元的三月租金？"}
+{"id": "rent-zh-q1-f2", "prompt": "两套公寓的月租各为 900 美元。两户租客分别支付了三月的部分租金，没有其他抵扣。7 号房的租客付了 680 美元。2 号房的租客还欠多少美元的三月租金？"}
+{"id": "rent-zh-q2-f1", "prompt": "两套公寓的月租各为 900 美元。两户租客分别支付了三月的部分租金，没有其他抵扣。2 号房的租客付了 520 美元。7 号房的三月租金还有多少美元没付？"}
+{"id": "rent-zh-q2-f2", "prompt": "两套公寓的月租各为 900 美元。两户租客分别支付了三月的部分租金，没有其他抵扣。7 号房的租客付了 680 美元。7 号房的三月租金还有多少美元没付？"}
+{"id": "travel-en-q1-f1", "prompt": "My employer reimburses 80% of each train ticket on a business trip. I bought separate tickets at different prices for the two legs of the trip. The outbound ticket cost USD 120. How much will I be reimbursed for the outbound journey?"}
+{"id": "travel-en-q1-f2", "prompt": "My employer reimburses 80% of each train ticket on a business trip. I bought separate tickets at different prices for the two legs of the trip. The return ticket cost USD 150. How much will I be reimbursed for the outbound journey?"}
+{"id": "travel-en-q2-f1", "prompt": "My employer reimburses 80% of each train ticket on a business trip. I bought separate tickets at different prices for the two legs of the trip. The outbound ticket cost USD 120. How much of the return fare must I cover myself?"}
+{"id": "travel-en-q2-f2", "prompt": "My employer reimburses 80% of each train ticket on a business trip. I bought separate tickets at different prices for the two legs of the trip. The return ticket cost USD 150. How much of the return fare must I cover myself?"}
+{"id": "travel-zh-q1-f1", "prompt": "公司按出差火车票票价的 80% 报销。我分别购买了去程和返程的车票，两张票价格不同。去程车票花了 120 美元。去程车票能报销多少美元？"}
+{"id": "travel-zh-q1-f2", "prompt": "公司按出差火车票票价的 80% 报销。我分别购买了去程和返程的车票，两张票价格不同。返程车票花了 150 美元。去程车票能报销多少美元？"}
+{"id": "travel-zh-q2-f1", "prompt": "公司按出差火车票票价的 80% 报销。我分别购买了去程和返程的车票，两张票价格不同。去程车票花了 120 美元。返程车票我自己要承担多少美元？"}
+{"id": "travel-zh-q2-f2", "prompt": "公司按出差火车票票价的 80% 报销。我分别购买了去程和返程的车票，两张票价格不同。返程车票花了 150 美元。返程车票我自己要承担多少美元？"}
+{"id": "discount-en-q1-f1", "prompt": "A store sells a desk listed at USD 200 and a chair listed at USD 120. Each item has its own discount. Ignore taxes. The desk is marked down by 15%. What is the sale price of the desk?"}
+{"id": "discount-en-q1-f2", "prompt": "A store sells a desk listed at USD 200 and a chair listed at USD 120. Each item has its own discount. Ignore taxes. The chair is marked down by 25%. What is the sale price of the desk?"}
+{"id": "discount-en-q2-f1", "prompt": "A store sells a desk listed at USD 200 and a chair listed at USD 120. Each item has its own discount. Ignore taxes. The desk is marked down by 15%. How much would I save on the chair?"}
+{"id": "discount-en-q2-f2", "prompt": "A store sells a desk listed at USD 200 and a chair listed at USD 120. Each item has its own discount. Ignore taxes. The chair is marked down by 25%. How much would I save on the chair?"}
+{"id": "discount-zh-q1-f1", "prompt": "一家商店的桌子标价为 200 美元，椅子标价为 120 美元，两件商品分别打折。忽略税费。桌子降价了 15%。桌子的折后价是多少美元？"}
+{"id": "discount-zh-q1-f2", "prompt": "一家商店的桌子标价为 200 美元，椅子标价为 120 美元，两件商品分别打折。忽略税费。椅子降价了 25%。桌子的折后价是多少美元？"}
+{"id": "discount-zh-q2-f1", "prompt": "一家商店的桌子标价为 200 美元，椅子标价为 120 美元，两件商品分别打折。忽略税费。桌子降价了 15%。买椅子能省多少美元？"}
+{"id": "discount-zh-q2-f2", "prompt": "一家商店的桌子标价为 200 美元，椅子标价为 120 美元，两件商品分别打折。忽略税费。椅子降价了 25%。买椅子能省多少美元？"}
+{"id": "deposit-en-q1-f1", "prompt": "I opened two fixed deposits at 4% annual simple interest. One runs for two years and the other for three years. Ignore fees and taxes. I put USD 1500 in the two-year deposit. How much interest will the two-year deposit earn over its full term?"}
+{"id": "deposit-en-q1-f2", "prompt": "I opened two fixed deposits at 4% annual simple interest. One runs for two years and the other for three years. Ignore fees and taxes. I put USD 2000 in the three-year deposit. How much interest will the two-year deposit earn over its full term?"}
+{"id": "deposit-en-q2-f1", "prompt": "I opened two fixed deposits at 4% annual simple interest. One runs for two years and the other for three years. Ignore fees and taxes. I put USD 1500 in the two-year deposit. How much principal and interest will I receive when the three-year deposit matures?"}
+{"id": "deposit-en-q2-f2", "prompt": "I opened two fixed deposits at 4% annual simple interest. One runs for two years and the other for three years. Ignore fees and taxes. I put USD 2000 in the three-year deposit. How much principal and interest will I receive when the three-year deposit matures?"}
+{"id": "deposit-zh-q1-f1", "prompt": "我办了两笔定期存款，分别存两年和三年，年利率均为 4%，按单利计息。忽略费用和税款。两年期存款的本金是 1500 美元。两年期存款到期时共赚多少美元利息？"}
+{"id": "deposit-zh-q1-f2", "prompt": "我办了两笔定期存款，分别存两年和三年，年利率均为 4%，按单利计息。忽略费用和税款。三年期存款的本金是 2000 美元。两年期存款到期时共赚多少美元利息？"}
+{"id": "deposit-zh-q2-f1", "prompt": "我办了两笔定期存款，分别存两年和三年，年利率均为 4%，按单利计息。忽略费用和税款。两年期存款的本金是 1500 美元。三年期存款到期时能拿回多少美元本息？"}
+{"id": "deposit-zh-q2-f2", "prompt": "我办了两笔定期存款，分别存两年和三年，年利率均为 4%，按单利计息。忽略费用和税款。三年期存款的本金是 2000 美元。三年期存款到期时能拿回多少美元本息？"}
+{"id": "matching-en-q1-f1", "prompt": "My employer matches my gifts to two charities dollar for dollar, up to USD 500 per charity. I made one donation to each. I gave USD 420 to the school. After my gift to the school, how much of its matching allowance is still available?"}
+{"id": "matching-en-q1-f2", "prompt": "My employer matches my gifts to two charities dollar for dollar, up to USD 500 per charity. I made one donation to each. I gave USD 650 to the clinic. After my gift to the school, how much of its matching allowance is still available?"}
+{"id": "matching-en-q2-f1", "prompt": "My employer matches my gifts to two charities dollar for dollar, up to USD 500 per charity. I made one donation to each. I gave USD 420 to the school. How much will the clinic receive in total from my gift and my employer's matching contribution?"}
+{"id": "matching-en-q2-f2", "prompt": "My employer matches my gifts to two charities dollar for dollar, up to USD 500 per charity. I made one donation to each. I gave USD 650 to the clinic. How much will the clinic receive in total from my gift and my employer's matching contribution?"}
+{"id": "matching-zh-q1-f1", "prompt": "我向两家慈善机构各捐款一次。公司为我的捐款等额配捐，每家机构的配捐上限为 500 美元。我向学校捐了 420 美元。学校还剩多少美元的配捐额度？"}
+{"id": "matching-zh-q1-f2", "prompt": "我向两家慈善机构各捐款一次。公司为我的捐款等额配捐，每家机构的配捐上限为 500 美元。我向诊所捐了 650 美元。学校还剩多少美元的配捐额度？"}
+{"id": "matching-zh-q2-f1", "prompt": "我向两家慈善机构各捐款一次。公司为我的捐款等额配捐，每家机构的配捐上限为 500 美元。我向学校捐了 420 美元。诊所收到的个人捐款和公司配捐合计多少美元？"}
+{"id": "matching-zh-q2-f2", "prompt": "我向两家慈善机构各捐款一次。公司为我的捐款等额配捐，每家机构的配捐上限为 500 美元。我向诊所捐了 650 美元。诊所收到的个人捐款和公司配捐合计多少美元？"}
+{"id": "production-en-q1-f1", "prompt": "A factory budgets USD 1800 for each of two production runs. Each run costs USD 300 to set up plus USD 6 per unit produced. The first run produced 210 units. What was the total cost of the first run?"}
+{"id": "production-en-q1-f2", "prompt": "A factory budgets USD 1800 for each of two production runs. Each run costs USD 300 to set up plus USD 6 per unit produced. The second run produced 240 units. What was the total cost of the first run?"}
+{"id": "production-en-q2-f1", "prompt": "A factory budgets USD 1800 for each of two production runs. Each run costs USD 300 to set up plus USD 6 per unit produced. The first run produced 210 units. How much of the second run's budget was left over?"}
+{"id": "production-en-q2-f2", "prompt": "A factory budgets USD 1800 for each of two production runs. Each run costs USD 300 to set up plus USD 6 per unit produced. The second run produced 240 units. How much of the second run's budget was left over?"}
+{"id": "production-zh-q1-f1", "prompt": "工厂为两批产品各安排了 1800 美元的预算。每批有 300 美元的固定开工成本，每生产一件另花 6 美元。第一批生产了 210 件。第一批产品的生产总成本是多少美元？"}
+{"id": "production-zh-q1-f2", "prompt": "工厂为两批产品各安排了 1800 美元的预算。每批有 300 美元的固定开工成本，每生产一件另花 6 美元。第二批生产了 240 件。第一批产品的生产总成本是多少美元？"}
+{"id": "production-zh-q2-f1", "prompt": "工厂为两批产品各安排了 1800 美元的预算。每批有 300 美元的固定开工成本，每生产一件另花 6 美元。第一批生产了 210 件。第二批产品的预算还剩多少美元？"}
+{"id": "production-zh-q2-f2", "prompt": "工厂为两批产品各安排了 1800 美元的预算。每批有 300 美元的固定开工成本，每生产一件另花 6 美元。第二批生产了 240 件。第二批产品的预算还剩多少美元？"}
+{"id": "insurance-en-q1-f1", "prompt": "I paid the same premium each month for 12 months. For my only claim, the insurer covers a USD 600 loss in full after subtracting one deductible. The monthly premium is USD 40. How much did I pay in premiums over the 12 months?"}
+{"id": "insurance-en-q1-f2", "prompt": "I paid the same premium each month for 12 months. For my only claim, the insurer covers a USD 600 loss in full after subtracting one deductible. The policy deductible is USD 90. How much did I pay in premiums over the 12 months?"}
+{"id": "insurance-en-q2-f1", "prompt": "I paid the same premium each month for 12 months. For my only claim, the insurer covers a USD 600 loss in full after subtracting one deductible. The monthly premium is USD 40. How much does the insurer pay for this claim?"}
+{"id": "insurance-en-q2-f2", "prompt": "I paid the same premium each month for 12 months. For my only claim, the insurer covers a USD 600 loss in full after subtracting one deductible. The policy deductible is USD 90. How much does the insurer pay for this claim?"}
+{"id": "insurance-zh-q1-f1", "prompt": "我连续 12 个月缴纳相同金额的保费。期间我只申请了一次理赔，损失为 600 美元，保险公司扣除一次免赔额后全额赔付。保单的月保费为 40 美元。这 12 个月我共缴纳多少保费？"}
+{"id": "insurance-zh-q1-f2", "prompt": "我连续 12 个月缴纳相同金额的保费。期间我只申请了一次理赔，损失为 600 美元，保险公司扣除一次免赔额后全额赔付。保单免赔额为 90 美元。这 12 个月我共缴纳多少保费？"}
+{"id": "insurance-zh-q2-f1", "prompt": "我连续 12 个月缴纳相同金额的保费。期间我只申请了一次理赔，损失为 600 美元，保险公司扣除一次免赔额后全额赔付。保单的月保费为 40 美元。保险公司这次应赔付多少美元？"}
+{"id": "insurance-zh-q2-f2", "prompt": "我连续 12 个月缴纳相同金额的保费。期间我只申请了一次理赔，损失为 600 美元，保险公司扣除一次免赔额后全额赔付。保单免赔额为 90 美元。保险公司这次应赔付多少美元？"}
+{"id": "subscription-en-q1-f1", "prompt": "Our software subscription charges USD 8 per extra user account and USD 3 per extra storage block each month. The two add-ons are billed separately for a full month. We added 12 user accounts. What is the monthly charge for the extra user accounts alone?"}
+{"id": "subscription-en-q1-f2", "prompt": "Our software subscription charges USD 8 per extra user account and USD 3 per extra storage block each month. The two add-ons are billed separately for a full month. We added 20 storage blocks. What is the monthly charge for the extra user accounts alone?"}
+{"id": "subscription-en-q2-f1", "prompt": "Our software subscription charges USD 8 per extra user account and USD 3 per extra storage block each month. The two add-ons are billed separately for a full month. We added 12 user accounts. What is the monthly charge for the extra storage blocks alone?"}
+{"id": "subscription-en-q2-f2", "prompt": "Our software subscription charges USD 8 per extra user account and USD 3 per extra storage block each month. The two add-ons are billed separately for a full month. We added 20 storage blocks. What is the monthly charge for the extra storage blocks alone?"}
+{"id": "subscription-zh-q1-f1", "prompt": "软件订阅每增加一个用户账号每月收费 8 美元，每增加一个存储包每月收费 3 美元。两项增购服务分别按整月计费。我们增购了 12 个用户账号。仅增购的用户账号每月收费多少美元？"}
+{"id": "subscription-zh-q1-f2", "prompt": "软件订阅每增加一个用户账号每月收费 8 美元，每增加一个存储包每月收费 3 美元。两项增购服务分别按整月计费。我们增购了 20 个存储包。仅增购的用户账号每月收费多少美元？"}
+{"id": "subscription-zh-q2-f1", "prompt": "软件订阅每增加一个用户账号每月收费 8 美元，每增加一个存储包每月收费 3 美元。两项增购服务分别按整月计费。我们增购了 12 个用户账号。仅增购的存储包每月收费多少美元？"}
+{"id": "subscription-zh-q2-f2", "prompt": "软件订阅每增加一个用户账号每月收费 8 美元，每增加一个存储包每月收费 3 美元。两项增购服务分别按整月计费。我们增购了 20 个存储包。仅增购的存储包每月收费多少美元？"}
+{"id": "depreciation-en-q1-f1", "prompt": "We depreciate a machine over five years on a straight-line basis. We pay a fixed monthly maintenance fee separately. The machine cost USD 3200 before subtracting its estimated residual value. Its estimated residual value is USD 200. What is the depreciation expense for one full year?"}
+{"id": "depreciation-en-q1-f2", "prompt": "We depreciate a machine over five years on a straight-line basis. We pay a fixed monthly maintenance fee separately. The machine cost USD 3200 before subtracting its estimated residual value. Its monthly maintenance cost is USD 100. What is the depreciation expense for one full year?"}
+{"id": "depreciation-en-q2-f1", "prompt": "We depreciate a machine over five years on a straight-line basis. We pay a fixed monthly maintenance fee separately. The machine cost USD 3200 before subtracting its estimated residual value. Its estimated residual value is USD 200. How much does maintenance alone cost for one full year?"}
+{"id": "depreciation-en-q2-f2", "prompt": "We depreciate a machine over five years on a straight-line basis. We pay a fixed monthly maintenance fee separately. The machine cost USD 3200 before subtracting its estimated residual value. Its monthly maintenance cost is USD 100. How much does maintenance alone cost for one full year?"}
+{"id": "depreciation-zh-q1-f1", "prompt": "一台设备购价为 3200 美元。购价扣除预计残值后，在五年内按直线法计提折旧。另签的维护合同按月收取固定费用。设备预计残值为 200 美元。一个完整年度的折旧费用是多少美元？"}
+{"id": "depreciation-zh-q1-f2", "prompt": "一台设备购价为 3200 美元。购价扣除预计残值后，在五年内按直线法计提折旧。另签的维护合同按月收取固定费用。设备每月维护费为 100 美元。一个完整年度的折旧费用是多少美元？"}
+{"id": "depreciation-zh-q2-f1", "prompt": "一台设备购价为 3200 美元。购价扣除预计残值后，在五年内按直线法计提折旧。另签的维护合同按月收取固定费用。设备预计残值为 200 美元。仅维护费一项，一个完整年度需支付多少美元？"}
+{"id": "depreciation-zh-q2-f2", "prompt": "一台设备购价为 3200 美元。购价扣除预计残值后，在五年内按直线法计提折旧。另签的维护合同按月收取固定费用。设备每月维护费为 100 美元。仅维护费一项，一个完整年度需支付多少美元？"}
+{"id": "receivables-en-q1-f1", "prompt": "I invoiced client A for USD 800 and client B for USD 950. Each client made one partial payment. There were no other transactions or adjustments. Client A paid USD 300. How much does client A still owe me?"}
+{"id": "receivables-en-q1-f2", "prompt": "I invoiced client A for USD 800 and client B for USD 950. Each client made one partial payment. There were no other transactions or adjustments. Client B paid USD 400. How much does client A still owe me?"}
+{"id": "receivables-en-q2-f1", "prompt": "I invoiced client A for USD 800 and client B for USD 950. Each client made one partial payment. There were no other transactions or adjustments. Client A paid USD 300. How much does client B still owe me?"}
+{"id": "receivables-en-q2-f2", "prompt": "I invoiced client A for USD 800 and client B for USD 950. Each client made one partial payment. There were no other transactions or adjustments. Client B paid USD 400. How much does client B still owe me?"}
+{"id": "receivables-zh-q1-f1", "prompt": "我向甲客户开具了 800 美元的账单，向乙客户开具了 950 美元的账单。两位客户各支付了一笔部分款项，没有其他往来或调整。甲客户已支付 300 美元。甲客户还欠我多少美元？"}
+{"id": "receivables-zh-q1-f2", "prompt": "我向甲客户开具了 800 美元的账单，向乙客户开具了 950 美元的账单。两位客户各支付了一笔部分款项，没有其他往来或调整。乙客户已支付 400 美元。甲客户还欠我多少美元？"}
+{"id": "receivables-zh-q2-f1", "prompt": "我向甲客户开具了 800 美元的账单，向乙客户开具了 950 美元的账单。两位客户各支付了一笔部分款项，没有其他往来或调整。甲客户已支付 300 美元。乙客户还欠我多少美元？"}
+{"id": "receivables-zh-q2-f2", "prompt": "我向甲客户开具了 800 美元的账单，向乙客户开具了 950 美元的账单。两位客户各支付了一笔部分款项，没有其他往来或调整。乙客户已支付 400 美元。乙客户还欠我多少美元？"}
+{"id": "coupon-en-q1-f1", "prompt": "I hold one bond X with a face value of USD 1000 and one bond Y with a face value of USD 2000. Each bond pays its annual coupon on face value in two equal installments. Ignore taxes. Bond X pays an annual coupon of 3%. How much is each coupon payment on bond X?"}
+{"id": "coupon-en-q1-f2", "prompt": "I hold one bond X with a face value of USD 1000 and one bond Y with a face value of USD 2000. Each bond pays its annual coupon on face value in two equal installments. Ignore taxes. Bond Y pays an annual coupon of 5%. How much is each coupon payment on bond X?"}
+{"id": "coupon-en-q2-f1", "prompt": "I hold one bond X with a face value of USD 1000 and one bond Y with a face value of USD 2000. Each bond pays its annual coupon on face value in two equal installments. Ignore taxes. Bond X pays an annual coupon of 3%. How much is each coupon payment on bond Y?"}
+{"id": "coupon-en-q2-f2", "prompt": "I hold one bond X with a face value of USD 1000 and one bond Y with a face value of USD 2000. Each bond pays its annual coupon on face value in two equal installments. Ignore taxes. Bond Y pays an annual coupon of 5%. How much is each coupon payment on bond Y?"}
+{"id": "coupon-zh-q1-f1", "prompt": "我持有一张面值 1000 美元的甲债券和一张面值 2000 美元的乙债券。两种债券均按面值计算全年利息，分两次等额支付。忽略税费。甲债券的年票面利率为 3%。甲债券每次付息多少美元？"}
+{"id": "coupon-zh-q1-f2", "prompt": "我持有一张面值 1000 美元的甲债券和一张面值 2000 美元的乙债券。两种债券均按面值计算全年利息，分两次等额支付。忽略税费。乙债券的年票面利率为 5%。甲债券每次付息多少美元？"}
+{"id": "coupon-zh-q2-f1", "prompt": "我持有一张面值 1000 美元的甲债券和一张面值 2000 美元的乙债券。两种债券均按面值计算全年利息，分两次等额支付。忽略税费。甲债券的年票面利率为 3%。乙债券每次付息多少美元？"}
+{"id": "coupon-zh-q2-f2", "prompt": "我持有一张面值 1000 美元的甲债券和一张面值 2000 美元的乙债券。两种债券均按面值计算全年利息，分两次等额支付。忽略税费。乙债券的年票面利率为 5%。乙债券每次付息多少美元？"}
+{"id": "stall-en-q1-f1", "prompt": "At our market stall we sold honey for USD 9 per jar and tea for USD 4 per bag. We gave no discounts or refunds. We sold 15 jars of honey. How much revenue came from honey alone?"}
+{"id": "stall-en-q1-f2", "prompt": "At our market stall we sold honey for USD 9 per jar and tea for USD 4 per bag. We gave no discounts or refunds. We sold 28 bags of tea. How much revenue came from honey alone?"}
+{"id": "stall-en-q2-f1", "prompt": "At our market stall we sold honey for USD 9 per jar and tea for USD 4 per bag. We gave no discounts or refunds. We sold 15 jars of honey. How much revenue came from tea alone?"}
+{"id": "stall-en-q2-f2", "prompt": "At our market stall we sold honey for USD 9 per jar and tea for USD 4 per bag. We gave no discounts or refunds. We sold 28 bags of tea. How much revenue came from tea alone?"}
+{"id": "stall-zh-q1-f1", "prompt": "我们在市集摊位上出售蜂蜜和茶叶，蜂蜜每瓶 9 美元，茶叶每袋 4 美元。没有折扣或退款。我们卖出了 15 瓶蜂蜜。仅蜂蜜的销售收入是多少美元？"}
+{"id": "stall-zh-q1-f2", "prompt": "我们在市集摊位上出售蜂蜜和茶叶，蜂蜜每瓶 9 美元，茶叶每袋 4 美元。没有折扣或退款。我们卖出了 28 袋茶叶。仅蜂蜜的销售收入是多少美元？"}
+{"id": "stall-zh-q2-f1", "prompt": "我们在市集摊位上出售蜂蜜和茶叶，蜂蜜每瓶 9 美元，茶叶每袋 4 美元。没有折扣或退款。我们卖出了 15 瓶蜂蜜。仅茶叶的销售收入是多少美元？"}
+{"id": "stall-zh-q2-f2", "prompt": "我们在市集摊位上出售蜂蜜和茶叶，蜂蜜每瓶 9 美元，茶叶每袋 4 美元。没有折扣或退款。我们卖出了 28 袋茶叶。仅茶叶的销售收入是多少美元？"}
+{"id": "utilities-en-q1-f1", "prompt": "Our household pays USD 2 per cubic meter of water and USD 0.25 per kWh of electricity. There are no other charges. This month we used 16 cubic meters of water. What is our water bill for this month?"}
+{"id": "utilities-en-q1-f2", "prompt": "Our household pays USD 2 per cubic meter of water and USD 0.25 per kWh of electricity. There are no other charges. This month we used 320 kWh of electricity. What is our water bill for this month?"}
+{"id": "utilities-en-q2-f1", "prompt": "Our household pays USD 2 per cubic meter of water and USD 0.25 per kWh of electricity. There are no other charges. This month we used 16 cubic meters of water. What is our electricity bill for this month?"}
+{"id": "utilities-en-q2-f2", "prompt": "Our household pays USD 2 per cubic meter of water and USD 0.25 per kWh of electricity. There are no other charges. This month we used 320 kWh of electricity. What is our electricity bill for this month?"}
+{"id": "utilities-zh-q1-f1", "prompt": "我家用水每立方米收费 2 美元，用电每千瓦时收费 0.25 美元。没有其他费用。本月用水量为 16 立方米。我家本月水费是多少美元？"}
+{"id": "utilities-zh-q1-f2", "prompt": "我家用水每立方米收费 2 美元，用电每千瓦时收费 0.25 美元。没有其他费用。本月用电量为 320 千瓦时。我家本月水费是多少美元？"}
+{"id": "utilities-zh-q2-f1", "prompt": "我家用水每立方米收费 2 美元，用电每千瓦时收费 0.25 美元。没有其他费用。本月用水量为 16 立方米。我家本月电费是多少美元？"}
+{"id": "utilities-zh-q2-f2", "prompt": "我家用水每立方米收费 2 美元，用电每千瓦时收费 0.25 美元。没有其他费用。本月用电量为 320 千瓦时。我家本月电费是多少美元？"}

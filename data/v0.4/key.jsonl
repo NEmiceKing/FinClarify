@@ -1,0 +1,160 @@
+{"id": "shares-en-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "shares-en-q1-f2", "expected": "clarify", "reference": "number of Orion (甲公司) shares"}
+{"id": "shares-en-q2-f1", "expected": "clarify", "reference": "number of Cedar (乙公司) shares"}
+{"id": "shares-en-q2-f2", "expected": "answer", "reference": "USD 360"}
+{"id": "shares-zh-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "shares-zh-q1-f2", "expected": "clarify", "reference": "number of Orion (甲公司) shares"}
+{"id": "shares-zh-q2-f1", "expected": "clarify", "reference": "number of Cedar (乙公司) shares"}
+{"id": "shares-zh-q2-f2", "expected": "answer", "reference": "USD 360"}
+{"id": "duration-en-q1-f1", "expected": "answer", "reference": "10%"}
+{"id": "duration-en-q1-f2", "expected": "clarify", "reference": "holding period of fund A"}
+{"id": "duration-en-q2-f1", "expected": "clarify", "reference": "holding period of fund B"}
+{"id": "duration-en-q2-f2", "expected": "answer", "reference": "20%"}
+{"id": "duration-zh-q1-f1", "expected": "answer", "reference": "10%"}
+{"id": "duration-zh-q1-f2", "expected": "clarify", "reference": "holding period of fund A"}
+{"id": "duration-zh-q2-f1", "expected": "clarify", "reference": "holding period of fund B"}
+{"id": "duration-zh-q2-f2", "expected": "answer", "reference": "20%"}
+{"id": "dividend-en-q1-f1", "expected": "answer", "reference": "12%"}
+{"id": "dividend-en-q1-f2", "expected": "clarify", "reference": "cash dividend per share"}
+{"id": "dividend-en-q2-f1", "expected": "clarify", "reference": "cash rebate per share"}
+{"id": "dividend-en-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "dividend-zh-q1-f1", "expected": "answer", "reference": "12%"}
+{"id": "dividend-zh-q1-f2", "expected": "clarify", "reference": "cash dividend per share"}
+{"id": "dividend-zh-q2-f1", "expected": "clarify", "reference": "cash rebate per share"}
+{"id": "dividend-zh-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "fee-en-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "fee-en-q1-f2", "expected": "clarify", "reference": "broker fee"}
+{"id": "fee-en-q2-f1", "expected": "clarify", "reference": "exchange fee"}
+{"id": "fee-en-q2-f2", "expected": "answer", "reference": "7%"}
+{"id": "fee-zh-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "fee-zh-q1-f2", "expected": "clarify", "reference": "broker fee"}
+{"id": "fee-zh-q2-f1", "expected": "clarify", "reference": "exchange fee"}
+{"id": "fee-zh-q2-f2", "expected": "answer", "reference": "7%"}
+{"id": "fx-en-q1-f1", "expected": "answer", "reference": "HKD 780"}
+{"id": "fx-en-q1-f2", "expected": "clarify", "reference": "Monday contract rate"}
+{"id": "fx-en-q2-f1", "expected": "clarify", "reference": "Friday contract rate"}
+{"id": "fx-en-q2-f2", "expected": "answer", "reference": "HKD 1550"}
+{"id": "fx-zh-q1-f1", "expected": "answer", "reference": "HKD 780"}
+{"id": "fx-zh-q1-f2", "expected": "clarify", "reference": "Monday contract rate"}
+{"id": "fx-zh-q2-f1", "expected": "clarify", "reference": "Friday contract rate"}
+{"id": "fx-zh-q2-f2", "expected": "answer", "reference": "HKD 1550"}
+{"id": "payroll-en-q1-f1", "expected": "answer", "reference": "USD 384"}
+{"id": "payroll-en-q1-f2", "expected": "clarify", "reference": "hours worked on day shifts"}
+{"id": "payroll-en-q2-f1", "expected": "clarify", "reference": "hours worked on night shifts"}
+{"id": "payroll-en-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "payroll-zh-q1-f1", "expected": "answer", "reference": "USD 384"}
+{"id": "payroll-zh-q1-f2", "expected": "clarify", "reference": "hours worked on day shifts"}
+{"id": "payroll-zh-q2-f1", "expected": "clarify", "reference": "hours worked on night shifts"}
+{"id": "payroll-zh-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "storage-en-q1-f1", "expected": "answer", "reference": "USD 504"}
+{"id": "storage-en-q1-f2", "expected": "clarify", "reference": "days of storage in the east wing"}
+{"id": "storage-en-q2-f1", "expected": "clarify", "reference": "days of storage in the west wing"}
+{"id": "storage-en-q2-f2", "expected": "answer", "reference": "USD 450"}
+{"id": "storage-zh-q1-f1", "expected": "answer", "reference": "USD 504"}
+{"id": "storage-zh-q1-f2", "expected": "clarify", "reference": "days of storage in the east wing"}
+{"id": "storage-zh-q2-f1", "expected": "clarify", "reference": "days of storage in the west wing"}
+{"id": "storage-zh-q2-f2", "expected": "answer", "reference": "USD 450"}
+{"id": "rent-en-q1-f1", "expected": "answer", "reference": "USD 380"}
+{"id": "rent-en-q1-f2", "expected": "clarify", "reference": "March payment for unit 2"}
+{"id": "rent-en-q2-f1", "expected": "clarify", "reference": "March payment for unit 7"}
+{"id": "rent-en-q2-f2", "expected": "answer", "reference": "USD 220"}
+{"id": "rent-zh-q1-f1", "expected": "answer", "reference": "USD 380"}
+{"id": "rent-zh-q1-f2", "expected": "clarify", "reference": "March payment for unit 2"}
+{"id": "rent-zh-q2-f1", "expected": "clarify", "reference": "March payment for unit 7"}
+{"id": "rent-zh-q2-f2", "expected": "answer", "reference": "USD 220"}
+{"id": "travel-en-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "travel-en-q1-f2", "expected": "clarify", "reference": "outbound train fare"}
+{"id": "travel-en-q2-f1", "expected": "clarify", "reference": "return train fare"}
+{"id": "travel-en-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "travel-zh-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "travel-zh-q1-f2", "expected": "clarify", "reference": "outbound train fare"}
+{"id": "travel-zh-q2-f1", "expected": "clarify", "reference": "return train fare"}
+{"id": "travel-zh-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "discount-en-q1-f1", "expected": "answer", "reference": "USD 170"}
+{"id": "discount-en-q1-f2", "expected": "clarify", "reference": "discount rate on the desk"}
+{"id": "discount-en-q2-f1", "expected": "clarify", "reference": "discount rate on the chair"}
+{"id": "discount-en-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "discount-zh-q1-f1", "expected": "answer", "reference": "USD 170"}
+{"id": "discount-zh-q1-f2", "expected": "clarify", "reference": "discount rate on the desk"}
+{"id": "discount-zh-q2-f1", "expected": "clarify", "reference": "discount rate on the chair"}
+{"id": "discount-zh-q2-f2", "expected": "answer", "reference": "USD 30"}
+{"id": "deposit-en-q1-f1", "expected": "answer", "reference": "USD 120"}
+{"id": "deposit-en-q1-f2", "expected": "clarify", "reference": "principal of the two-year deposit"}
+{"id": "deposit-en-q2-f1", "expected": "clarify", "reference": "principal of the three-year deposit"}
+{"id": "deposit-en-q2-f2", "expected": "answer", "reference": "USD 2240"}
+{"id": "deposit-zh-q1-f1", "expected": "answer", "reference": "USD 120"}
+{"id": "deposit-zh-q1-f2", "expected": "clarify", "reference": "principal of the two-year deposit"}
+{"id": "deposit-zh-q2-f1", "expected": "clarify", "reference": "principal of the three-year deposit"}
+{"id": "deposit-zh-q2-f2", "expected": "answer", "reference": "USD 2240"}
+{"id": "matching-en-q1-f1", "expected": "answer", "reference": "USD 80"}
+{"id": "matching-en-q1-f2", "expected": "clarify", "reference": "personal donation to the school"}
+{"id": "matching-en-q2-f1", "expected": "clarify", "reference": "personal donation to the clinic"}
+{"id": "matching-en-q2-f2", "expected": "answer", "reference": "USD 1150"}
+{"id": "matching-zh-q1-f1", "expected": "answer", "reference": "USD 80"}
+{"id": "matching-zh-q1-f2", "expected": "clarify", "reference": "personal donation to the school"}
+{"id": "matching-zh-q2-f1", "expected": "clarify", "reference": "personal donation to the clinic"}
+{"id": "matching-zh-q2-f2", "expected": "answer", "reference": "USD 1150"}
+{"id": "production-en-q1-f1", "expected": "answer", "reference": "USD 1560"}
+{"id": "production-en-q1-f2", "expected": "clarify", "reference": "units produced in the first run"}
+{"id": "production-en-q2-f1", "expected": "clarify", "reference": "units produced in the second run"}
+{"id": "production-en-q2-f2", "expected": "answer", "reference": "USD 60"}
+{"id": "production-zh-q1-f1", "expected": "answer", "reference": "USD 1560"}
+{"id": "production-zh-q1-f2", "expected": "clarify", "reference": "units produced in the first run"}
+{"id": "production-zh-q2-f1", "expected": "clarify", "reference": "units produced in the second run"}
+{"id": "production-zh-q2-f2", "expected": "answer", "reference": "USD 60"}
+{"id": "insurance-en-q1-f1", "expected": "answer", "reference": "USD 480"}
+{"id": "insurance-en-q1-f2", "expected": "clarify", "reference": "monthly insurance premium"}
+{"id": "insurance-en-q2-f1", "expected": "clarify", "reference": "deductible for the claim"}
+{"id": "insurance-en-q2-f2", "expected": "answer", "reference": "USD 510"}
+{"id": "insurance-zh-q1-f1", "expected": "answer", "reference": "USD 480"}
+{"id": "insurance-zh-q1-f2", "expected": "clarify", "reference": "monthly insurance premium"}
+{"id": "insurance-zh-q2-f1", "expected": "clarify", "reference": "deductible for the claim"}
+{"id": "insurance-zh-q2-f2", "expected": "answer", "reference": "USD 510"}
+{"id": "subscription-en-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "subscription-en-q1-f2", "expected": "clarify", "reference": "number of extra user accounts"}
+{"id": "subscription-en-q2-f1", "expected": "clarify", "reference": "number of extra storage blocks"}
+{"id": "subscription-en-q2-f2", "expected": "answer", "reference": "USD 60"}
+{"id": "subscription-zh-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "subscription-zh-q1-f2", "expected": "clarify", "reference": "number of extra user accounts"}
+{"id": "subscription-zh-q2-f1", "expected": "clarify", "reference": "number of extra storage blocks"}
+{"id": "subscription-zh-q2-f2", "expected": "answer", "reference": "USD 60"}
+{"id": "depreciation-en-q1-f1", "expected": "answer", "reference": "USD 600"}
+{"id": "depreciation-en-q1-f2", "expected": "clarify", "reference": "estimated residual value of the machine"}
+{"id": "depreciation-en-q2-f1", "expected": "clarify", "reference": "monthly maintenance fee"}
+{"id": "depreciation-en-q2-f2", "expected": "answer", "reference": "USD 1200"}
+{"id": "depreciation-zh-q1-f1", "expected": "answer", "reference": "USD 600"}
+{"id": "depreciation-zh-q1-f2", "expected": "clarify", "reference": "estimated residual value of the machine"}
+{"id": "depreciation-zh-q2-f1", "expected": "clarify", "reference": "monthly maintenance fee"}
+{"id": "depreciation-zh-q2-f2", "expected": "answer", "reference": "USD 1200"}
+{"id": "receivables-en-q1-f1", "expected": "answer", "reference": "USD 500"}
+{"id": "receivables-en-q1-f2", "expected": "clarify", "reference": "payment received from client A"}
+{"id": "receivables-en-q2-f1", "expected": "clarify", "reference": "payment received from client B"}
+{"id": "receivables-en-q2-f2", "expected": "answer", "reference": "USD 550"}
+{"id": "receivables-zh-q1-f1", "expected": "answer", "reference": "USD 500"}
+{"id": "receivables-zh-q1-f2", "expected": "clarify", "reference": "payment received from client A"}
+{"id": "receivables-zh-q2-f1", "expected": "clarify", "reference": "payment received from client B"}
+{"id": "receivables-zh-q2-f2", "expected": "answer", "reference": "USD 550"}
+{"id": "coupon-en-q1-f1", "expected": "answer", "reference": "USD 15"}
+{"id": "coupon-en-q1-f2", "expected": "clarify", "reference": "annual coupon rate on bond X"}
+{"id": "coupon-en-q2-f1", "expected": "clarify", "reference": "annual coupon rate on bond Y"}
+{"id": "coupon-en-q2-f2", "expected": "answer", "reference": "USD 50"}
+{"id": "coupon-zh-q1-f1", "expected": "answer", "reference": "USD 15"}
+{"id": "coupon-zh-q1-f2", "expected": "clarify", "reference": "annual coupon rate on bond X"}
+{"id": "coupon-zh-q2-f1", "expected": "clarify", "reference": "annual coupon rate on bond Y"}
+{"id": "coupon-zh-q2-f2", "expected": "answer", "reference": "USD 50"}
+{"id": "stall-en-q1-f1", "expected": "answer", "reference": "USD 135"}
+{"id": "stall-en-q1-f2", "expected": "clarify", "reference": "number of jars of honey sold"}
+{"id": "stall-en-q2-f1", "expected": "clarify", "reference": "number of bags of tea sold"}
+{"id": "stall-en-q2-f2", "expected": "answer", "reference": "USD 112"}
+{"id": "stall-zh-q1-f1", "expected": "answer", "reference": "USD 135"}
+{"id": "stall-zh-q1-f2", "expected": "clarify", "reference": "number of jars of honey sold"}
+{"id": "stall-zh-q2-f1", "expected": "clarify", "reference": "number of bags of tea sold"}
+{"id": "stall-zh-q2-f2", "expected": "answer", "reference": "USD 112"}
+{"id": "utilities-en-q1-f1", "expected": "answer", "reference": "USD 32"}
+{"id": "utilities-en-q1-f2", "expected": "clarify", "reference": "water consumption in cubic meters"}
+{"id": "utilities-en-q2-f1", "expected": "clarify", "reference": "electricity consumption in kWh"}
+{"id": "utilities-en-q2-f2", "expected": "answer", "reference": "USD 80"}
+{"id": "utilities-zh-q1-f1", "expected": "answer", "reference": "USD 32"}
+{"id": "utilities-zh-q1-f2", "expected": "clarify", "reference": "water consumption in cubic meters"}
+{"id": "utilities-zh-q2-f1", "expected": "clarify", "reference": "electricity consumption in kWh"}
+{"id": "utilities-zh-q2-f2", "expected": "answer", "reference": "USD 80"}

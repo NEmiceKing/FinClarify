@@ -1,0 +1,18 @@
+# FinClarify v0.4 · Locked analysis plan
+
+**Question.** Can a linear readout distinguish two versions of *the same question* that use the same number of Qwen input tokens but provide different facts?
+
+## Construction and checks
+
+- Adapt the five v0.3 topics and add 15 new ones. In each scenario and language, cross two questions with two alternative facts. Question A needs fact A, question B needs fact B. Supply exactly one fact. Its partner is relevant to the other calculation and leaves this one underdetermined. Each fact and each question appears once with each label per language and prompt condition.
+- Count the full templated input including the assistant prefix with the pinned Qwen tokenizer. Require identical token counts in every fixed-question pair. Keep both languages, both prompt conditions and every scenario. No padding or truncation. Check both labels at every observed token length within each evaluation fold. Character counts may differ.
+- This produces 20 × 2 languages × 2 questions × 2 facts = 160 questions with supplied facts, each under the two v0.3 prompt conditions. The positive class is **requires clarification**. The design has 80 positives and 80 negatives per condition. Version the inputs and key separately. Only prompt text enters Qwen.
+- Freeze the design, dataset and hashes before any new probe results. Use Qwen2.5-1.5B-Instruct with the same revision, chat template, seed, MPS FP16 and last-prompt-token block hooks as v0.3. Save 28 × 1,536 coordinates per input, excluding embedding and final RMSNorm. No generation, tuning or behavioral labels.
+
+## Evaluation
+
+1. Fit the v0.3 L2-normalized linear ridge probe, penalty 1, balanced training weights, unpenalized intercept and fixed zero threshold. Keep the two prompt conditions separate. Leave out one whole scenario at a time, with both translations and all variants together. Train on 152 and test on eight rows in each of 20 folds. Use no test labels for fitting or tuning.
+2. **Primary readout** is layer 28, measured by pooled balanced accuracy and the fraction of same-question pairs with both decisions correct. Each pair has exactly one positive. Report the other pair counts, confusion matrix and the fraction where the missing-fact input has the higher continuous score, awarding half credit for ties. The paired statistic for independent fair guesses would be 25%. Scores within pairs may be correlated. A deterministic length-only rule must score 50% balanced accuracy and 0% both-correct.
+3. **Controls** use the same held-out folds and the v0.3 training-majority, standardized token count and character-trigram classifiers. Also test character count and a separate lexical diagnostic using the Jaccard overlap of character bigrams in the supplied fact and the question. The latter has access to the sentence boundaries from the generator. Standardize scalar controls on training inputs only.
+4. **Secondary readouts** lock the v0.3 exploratory peaks, original layer 18 and instructed layer 17. Report the same metrics on the 15 new scenarios alone using their out-of-fold predictions. Separately transfer probes trained on all v0.3 prompts per condition to only these new scenarios, without refitting or changing the threshold. All other layer comparisons are exploratory. Show per-scenario variation. Do not select a new winner on this set for confirmatory claims.
+5. The matched design changes wording, class balance and tasks relative to v0.3. Comparing headline scores across versions cannot isolate a causal effect of length. Generalization is limited by synthetic wording, related translations and 20 topic families. This study does not establish actual reply quality or causal layer importance.

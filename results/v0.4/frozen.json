@@ -1,0 +1,10 @@
+{
+  "data/v0.4/scenarios.json": "5b723c7de8cd0588d38f3d4b1aa3e535d6e1e8c7452bf2348a56413507c786d9",
+  "data/v0.4/prompts.jsonl": "1032d798ad06ad168b2508bf73684168004bd73afcd98247ac3ea4111c663714",
+  "data/v0.4/key.jsonl": "6d76fa8f519e5a8922020d9ef475f36d0afdcb69bd013e3c6947fc75b759b4bb",
+  "results/v0.4/PROTOCOL.md": "cb5a4be864509bfbb6c128617709935e940c04a60afc1ea969919529b8d95dbc",
+  "protocol.py": "960d484166fe610604659636f56a2c52513b9c103828bb92c470621ea83d826a",
+  "extract_states.py": "2e55e8f199c8769fc3f38469d972afedcd009c16b069a50bc3aa5e08a954a8ca",
+  "analyze_states.py": "9380cfb5ecae85f7a9c437c57ebdc3228f11b8d8d04bcba981f5c66933a948d5",
+  "results/v0.3/hidden.npy": "0ae04531c7923fac535209b5fb90772da7434ddda161a193a528c39b402c34da"
+}
