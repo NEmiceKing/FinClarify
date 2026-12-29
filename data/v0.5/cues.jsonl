@@ -1,0 +1,288 @@
+{"id": "parking-en-direct-q1-f1", "fact": "The total for car parking was 12 hours.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 1}
+{"id": "parking-en-direct-q1-f2", "fact": "The total for bike parking was 18 hours.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 0}
+{"id": "parking-en-direct-q2-f1", "fact": "The total for car parking was 12 hours.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 0}
+{"id": "parking-en-direct-q2-f2", "fact": "The total for bike parking was 18 hours.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 1}
+{"id": "parking-en-synonym-q1-f1", "fact": "The garage logged 12 hours for automobiles.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 0}
+{"id": "parking-en-synonym-q1-f2", "fact": "The garage logged 18 hours for bicycles.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 0}
+{"id": "parking-en-synonym-q2-f1", "fact": "The garage logged 12 hours for automobiles.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 0}
+{"id": "parking-en-synonym-q2-f2", "fact": "The garage logged 18 hours for bicycles.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 0}
+{"id": "parking-en-lure-q1-f1", "fact": "The attendant who normally handles bike parking logged 12 hours for automobiles.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 0}
+{"id": "parking-en-lure-q1-f2", "fact": "The attendant who normally handles car parking logged 18 hours for bicycles.", "question": "How much did the garage collect for car parking?", "keyword": "car parking", "hit": 1}
+{"id": "parking-en-lure-q2-f1", "fact": "The attendant who normally handles bike parking logged 12 hours for automobiles.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 1}
+{"id": "parking-en-lure-q2-f2", "fact": "The attendant who normally handles car parking logged 18 hours for bicycles.", "question": "How much did the garage collect for bike parking?", "keyword": "bike parking", "hit": 0}
+{"id": "parking-zh-direct-q1-f1", "fact": "轿车累计停放了 12 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 1}
+{"id": "parking-zh-direct-q1-f2", "fact": "单车累计停放了 18 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 0}
+{"id": "parking-zh-direct-q2-f1", "fact": "轿车累计停放了 12 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 0}
+{"id": "parking-zh-direct-q2-f2", "fact": "单车累计停放了 18 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 1}
+{"id": "parking-zh-synonym-q1-f1", "fact": "汽车合计停了 12 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 0}
+{"id": "parking-zh-synonym-q1-f2", "fact": "自行车合计停了 18 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 0}
+{"id": "parking-zh-synonym-q2-f1", "fact": "汽车合计停了 12 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 0}
+{"id": "parking-zh-synonym-q2-f2", "fact": "自行车合计停了 18 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 0}
+{"id": "parking-zh-lure-q1-f1", "fact": "平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 0}
+{"id": "parking-zh-lure-q1-f2", "fact": "平时负责轿车的管理员登记了自行车的总停车时长，共 18 小时。", "question": "停车场收了多少美元的轿车停车费？", "keyword": "轿车", "hit": 1}
+{"id": "parking-zh-lure-q2-f1", "fact": "平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 1}
+{"id": "parking-zh-lure-q2-f2", "fact": "平时负责轿车的管理员登记了自行车的总停车时长，共 18 小时。", "question": "停车场收了多少美元的单车停车费？", "keyword": "单车", "hit": 0}
+{"id": "cinema-en-direct-q1-f1", "fact": "The cinema admitted 25 adults.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 1}
+{"id": "cinema-en-direct-q1-f2", "fact": "The cinema admitted 14 children.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 0}
+{"id": "cinema-en-direct-q2-f1", "fact": "The cinema admitted 25 adults.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 0}
+{"id": "cinema-en-direct-q2-f2", "fact": "The cinema admitted 14 children.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 1}
+{"id": "cinema-en-synonym-q1-f1", "fact": "Exactly 25 grown-ups attended.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 0}
+{"id": "cinema-en-synonym-q1-f2", "fact": "Exactly 14 kids were present.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 0}
+{"id": "cinema-en-synonym-q2-f1", "fact": "Exactly 25 grown-ups attended.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 0}
+{"id": "cinema-en-synonym-q2-f2", "fact": "Exactly 14 kids were present.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 0}
+{"id": "cinema-en-lure-q1-f1", "fact": "While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 0}
+{"id": "cinema-en-lure-q1-f2", "fact": "While checking tickets for adults, the manager confirmed that exactly 14 kids were present.", "question": "How much ticket revenue came from adults?", "keyword": "adults", "hit": 1}
+{"id": "cinema-en-lure-q2-f1", "fact": "While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 1}
+{"id": "cinema-en-lure-q2-f2", "fact": "While checking tickets for adults, the manager confirmed that exactly 14 kids were present.", "question": "How much ticket revenue came from children?", "keyword": "children", "hit": 0}
+{"id": "cinema-zh-direct-q1-f1", "fact": "影院售出了 25 张成人票。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 1}
+{"id": "cinema-zh-direct-q1-f2", "fact": "影院售出了 14 张儿童票。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 0}
+{"id": "cinema-zh-direct-q2-f1", "fact": "影院售出了 25 张成人票。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 0}
+{"id": "cinema-zh-direct-q2-f2", "fact": "影院售出了 14 张儿童票。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 1}
+{"id": "cinema-zh-synonym-q1-f1", "fact": "这场电影共有 25 位大人观看。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 0}
+{"id": "cinema-zh-synonym-q1-f2", "fact": "这场电影共有 14 位小孩观看。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 0}
+{"id": "cinema-zh-synonym-q2-f1", "fact": "这场电影共有 25 位大人观看。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 0}
+{"id": "cinema-zh-synonym-q2-f2", "fact": "这场电影共有 14 位小孩观看。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 0}
+{"id": "cinema-zh-lure-q1-f1", "fact": "核对儿童票时，经理确认这场电影共有 25 位大人观看。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 0}
+{"id": "cinema-zh-lure-q1-f2", "fact": "核对成人票时，经理确认这场电影共有 14 位小孩观看。", "question": "成人票的票房收入是多少美元？", "keyword": "成人票", "hit": 1}
+{"id": "cinema-zh-lure-q2-f1", "fact": "核对儿童票时，经理确认这场电影共有 25 位大人观看。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 1}
+{"id": "cinema-zh-lure-q2-f2", "fact": "核对成人票时，经理确认这场电影共有 14 位小孩观看。", "question": "儿童票的票房收入是多少美元？", "keyword": "儿童票", "hit": 0}
+{"id": "books-en-direct-q1-f1", "fact": "The store sold 16 paperbacks.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 1}
+{"id": "books-en-direct-q1-f2", "fact": "The store sold 20 hardbacks.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 0}
+{"id": "books-en-direct-q2-f1", "fact": "The store sold 16 paperbacks.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 0}
+{"id": "books-en-direct-q2-f2", "fact": "The store sold 20 hardbacks.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 1}
+{"id": "books-en-synonym-q1-f1", "fact": "The store sold 16 softcovers.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 0}
+{"id": "books-en-synonym-q1-f2", "fact": "The store sold 20 hardcovers.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 0}
+{"id": "books-en-synonym-q2-f1", "fact": "The store sold 16 softcovers.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 0}
+{"id": "books-en-synonym-q2-f2", "fact": "The store sold 20 hardcovers.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 0}
+{"id": "books-en-lure-q1-f1", "fact": "The store sold 16 softcovers, most of them displayed beside the hardbacks.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 0}
+{"id": "books-en-lure-q1-f2", "fact": "The store sold 20 hardcovers, most of them displayed beside the paperbacks.", "question": "What was the revenue from paperbacks?", "keyword": "paperbacks", "hit": 1}
+{"id": "books-en-lure-q2-f1", "fact": "The store sold 16 softcovers, most of them displayed beside the hardbacks.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 1}
+{"id": "books-en-lure-q2-f2", "fact": "The store sold 20 hardcovers, most of them displayed beside the paperbacks.", "question": "What was the revenue from hardbacks?", "keyword": "hardbacks", "hit": 0}
+{"id": "books-zh-direct-q1-f1", "fact": "书店售出了 16 本平装书。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 1}
+{"id": "books-zh-direct-q1-f2", "fact": "书店共售出了 20 本精装书。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 0}
+{"id": "books-zh-direct-q2-f1", "fact": "书店售出了 16 本平装书。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 0}
+{"id": "books-zh-direct-q2-f2", "fact": "书店共售出了 20 本精装书。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 1}
+{"id": "books-zh-synonym-q1-f1", "fact": "书店售出了 16 本软皮书。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 0}
+{"id": "books-zh-synonym-q1-f2", "fact": "书店售出了 20 本硬皮书。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 0}
+{"id": "books-zh-synonym-q2-f1", "fact": "书店售出了 16 本软皮书。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 0}
+{"id": "books-zh-synonym-q2-f2", "fact": "书店售出了 20 本硬皮书。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 0}
+{"id": "books-zh-lure-q1-f1", "fact": "书店共售出了 16 本软皮书，其中大多摆在精装书旁边。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 0}
+{"id": "books-zh-lure-q1-f2", "fact": "书店售出了 20 本硬皮书，其中大多摆在平装书旁边。", "question": "平装书的销售收入是多少美元？", "keyword": "平装书", "hit": 1}
+{"id": "books-zh-lure-q2-f1", "fact": "书店共售出了 16 本软皮书，其中大多摆在精装书旁边。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 1}
+{"id": "books-zh-lure-q2-f2", "fact": "书店售出了 20 本硬皮书，其中大多摆在平装书旁边。", "question": "精装书的销售收入是多少美元？", "keyword": "精装书", "hit": 0}
+{"id": "courier-en-direct-q1-f1", "fact": "We sent 24 domestic parcels.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 1}
+{"id": "courier-en-direct-q1-f2", "fact": "We sent 15 international parcels.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 0}
+{"id": "courier-en-direct-q2-f1", "fact": "We sent 24 domestic parcels.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 0}
+{"id": "courier-en-direct-q2-f2", "fact": "We sent 15 international parcels.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 1}
+{"id": "courier-en-synonym-q1-f1", "fact": "We sent 24 parcels within the country.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 0}
+{"id": "courier-en-synonym-q1-f2", "fact": "We sent 15 parcels to other countries.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 0}
+{"id": "courier-en-synonym-q2-f1", "fact": "We sent 24 parcels within the country.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 0}
+{"id": "courier-en-synonym-q2-f2", "fact": "We sent 15 parcels to other countries.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 0}
+{"id": "courier-en-lure-q1-f1", "fact": "The clerk handling international shipping confirmed we sent 24 parcels within the country.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 0}
+{"id": "courier-en-lure-q1-f2", "fact": "The clerk handling domestic shipping confirmed we sent 15 parcels to other countries.", "question": "How much did we spend on domestic shipping?", "keyword": "domestic", "hit": 1}
+{"id": "courier-en-lure-q2-f1", "fact": "The clerk handling international shipping confirmed we sent 24 parcels within the country.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 1}
+{"id": "courier-en-lure-q2-f2", "fact": "The clerk handling domestic shipping confirmed we sent 15 parcels to other countries.", "question": "How much did we spend on international shipping?", "keyword": "international", "hit": 0}
+{"id": "courier-zh-direct-q1-f1", "fact": "我们寄出了 24 件国内包裹。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 1}
+{"id": "courier-zh-direct-q1-f2", "fact": "我们寄出了 15 件国际包裹。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 0}
+{"id": "courier-zh-direct-q2-f1", "fact": "我们寄出了 24 件国内包裹。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 0}
+{"id": "courier-zh-direct-q2-f2", "fact": "我们寄出了 15 件国际包裹。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 1}
+{"id": "courier-zh-synonym-q1-f1", "fact": "我们寄往境内的包裹共 24 件。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 0}
+{"id": "courier-zh-synonym-q1-f2", "fact": "我们寄往境外的包裹共 15 件。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 0}
+{"id": "courier-zh-synonym-q2-f1", "fact": "我们寄往境内的包裹共 24 件。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 0}
+{"id": "courier-zh-synonym-q2-f2", "fact": "我们寄往境外的包裹共 15 件。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 0}
+{"id": "courier-zh-lure-q1-f1", "fact": "负责国际运费核算的同事确认，我们寄往境内的包裹共 24 件。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 0}
+{"id": "courier-zh-lure-q1-f2", "fact": "负责国内运费核算的同事确认，我们寄往境外的包裹共 15 件。", "question": "我们支付了多少美元的国内运费？", "keyword": "国内", "hit": 1}
+{"id": "courier-zh-lure-q2-f1", "fact": "负责国际运费核算的同事确认，我们寄往境内的包裹共 24 件。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 1}
+{"id": "courier-zh-lure-q2-f2", "fact": "负责国内运费核算的同事确认，我们寄往境外的包裹共 15 件。", "question": "我们支付了多少美元的国际运费？", "keyword": "国际", "hit": 0}
+{"id": "restaurant-en-direct-q1-f1", "fact": "The restaurant filled 30 dine-in orders.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 1}
+{"id": "restaurant-en-direct-q1-f2", "fact": "The restaurant filled 21 takeout orders.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 0}
+{"id": "restaurant-en-direct-q2-f1", "fact": "The restaurant filled 30 dine-in orders.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 0}
+{"id": "restaurant-en-direct-q2-f2", "fact": "The restaurant filled 21 takeout orders.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 1}
+{"id": "restaurant-en-synonym-q1-f1", "fact": "Customers ate 30 orders on site.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 0}
+{"id": "restaurant-en-synonym-q1-f2", "fact": "Customers took 21 orders to go.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 0}
+{"id": "restaurant-en-synonym-q2-f1", "fact": "Customers ate 30 orders on site.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 0}
+{"id": "restaurant-en-synonym-q2-f2", "fact": "Customers took 21 orders to go.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 0}
+{"id": "restaurant-en-lure-q1-f1", "fact": "Before counting takeout orders, the owner confirmed customers ate 30 orders on site.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 0}
+{"id": "restaurant-en-lure-q1-f2", "fact": "Before counting dine-in orders, the owner confirmed customers took 21 orders to go.", "question": "What was the revenue from dine-in orders?", "keyword": "dine-in", "hit": 1}
+{"id": "restaurant-en-lure-q2-f1", "fact": "Before counting takeout orders, the owner confirmed customers ate 30 orders on site.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 1}
+{"id": "restaurant-en-lure-q2-f2", "fact": "Before counting dine-in orders, the owner confirmed customers took 21 orders to go.", "question": "What was the revenue from takeout orders?", "keyword": "takeout", "hit": 0}
+{"id": "restaurant-zh-direct-q1-f1", "fact": "餐厅售出了 30 份堂食套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 1}
+{"id": "restaurant-zh-direct-q1-f2", "fact": "餐厅售出了 21 份外带套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 0}
+{"id": "restaurant-zh-direct-q2-f1", "fact": "餐厅售出了 30 份堂食套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 0}
+{"id": "restaurant-zh-direct-q2-f2", "fact": "餐厅售出了 21 份外带套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 1}
+{"id": "restaurant-zh-synonym-q1-f1", "fact": "顾客在店里吃了 30 份套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 0}
+{"id": "restaurant-zh-synonym-q1-f2", "fact": "顾客打包带走了 21 份套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 0}
+{"id": "restaurant-zh-synonym-q2-f1", "fact": "顾客在店里吃了 30 份套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 0}
+{"id": "restaurant-zh-synonym-q2-f2", "fact": "顾客打包带走了 21 份套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 0}
+{"id": "restaurant-zh-lure-q1-f1", "fact": "清点外带套餐前，店主确认顾客在店里吃了 30 份套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 0}
+{"id": "restaurant-zh-lure-q1-f2", "fact": "清点堂食套餐前，店主确认顾客打包带走了 21 份套餐。", "question": "堂食套餐的销售额是多少美元？", "keyword": "堂食", "hit": 1}
+{"id": "restaurant-zh-lure-q2-f1", "fact": "清点外带套餐前，店主确认顾客在店里吃了 30 份套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 1}
+{"id": "restaurant-zh-lure-q2-f2", "fact": "清点堂食套餐前，店主确认顾客打包带走了 21 份套餐。", "question": "外带套餐的销售额是多少美元？", "keyword": "外带", "hit": 0}
+{"id": "hotel-en-direct-q1-f1", "fact": "Guests booked 15 weekday room nights.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 1}
+{"id": "hotel-en-direct-q1-f2", "fact": "Guests booked 12 weekend room nights.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 0}
+{"id": "hotel-en-direct-q2-f1", "fact": "Guests booked 15 weekday room nights.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 0}
+{"id": "hotel-en-direct-q2-f2", "fact": "Guests booked 12 weekend room nights.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 1}
+{"id": "hotel-en-synonym-q1-f1", "fact": "Guests booked 15 room nights from Monday through Friday.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 0}
+{"id": "hotel-en-synonym-q1-f2", "fact": "Guests booked 12 room nights on Saturdays and Sundays.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 0}
+{"id": "hotel-en-synonym-q2-f1", "fact": "Guests booked 15 room nights from Monday through Friday.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 0}
+{"id": "hotel-en-synonym-q2-f2", "fact": "Guests booked 12 room nights on Saturdays and Sundays.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 0}
+{"id": "hotel-en-lure-q1-f1", "fact": "Before checking revenue from weekend nights, the manager counted 15 room nights at the Mon–Fri rate.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 0}
+{"id": "hotel-en-lure-q1-f2", "fact": "Before checking revenue from weekday nights, the manager counted 12 room nights at the Sat–Sun rate.", "question": "How much revenue came from weekday nights?", "keyword": "weekday", "hit": 1}
+{"id": "hotel-en-lure-q2-f1", "fact": "Before checking revenue from weekend nights, the manager counted 15 room nights at the Mon–Fri rate.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 1}
+{"id": "hotel-en-lure-q2-f2", "fact": "Before checking revenue from weekday nights, the manager counted 12 room nights at the Sat–Sun rate.", "question": "How much revenue came from weekend nights?", "keyword": "weekend", "hit": 0}
+{"id": "hotel-zh-direct-q1-f1", "fact": "工作日的住宿预订共 15 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 1}
+{"id": "hotel-zh-direct-q1-f2", "fact": "周末的住宿预订一共有 12 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 0}
+{"id": "hotel-zh-direct-q2-f1", "fact": "工作日的住宿预订共 15 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 0}
+{"id": "hotel-zh-direct-q2-f2", "fact": "周末的住宿预订一共有 12 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 1}
+{"id": "hotel-zh-synonym-q1-f1", "fact": "客人预订的周一至周五住宿总计有 15 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 0}
+{"id": "hotel-zh-synonym-q1-f2", "fact": "客人预订的周六和周日住宿共 12 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 0}
+{"id": "hotel-zh-synonym-q2-f1", "fact": "客人预订的周一至周五住宿总计有 15 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 0}
+{"id": "hotel-zh-synonym-q2-f2", "fact": "客人预订的周六和周日住宿共 12 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 0}
+{"id": "hotel-zh-lure-q1-f1", "fact": "核对周末的客房收入前，经理统计出周一至周五的客房预订合计有 15 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 0}
+{"id": "hotel-zh-lure-q1-f2", "fact": "核对工作日的客房收入前，经理统计出周六和周日的预订共 12 间夜。", "question": "工作日的客房收入是多少美元？", "keyword": "工作日", "hit": 1}
+{"id": "hotel-zh-lure-q2-f1", "fact": "核对周末的客房收入前，经理统计出周一至周五的客房预订合计有 15 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 1}
+{"id": "hotel-zh-lure-q2-f2", "fact": "核对工作日的客房收入前，经理统计出周六和周日的预订共 12 间夜。", "question": "周末的客房收入是多少美元？", "keyword": "周末", "hit": 0}
+{"id": "gym-en-direct-q1-f1", "fact": "There were 14 adult customers.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 1}
+{"id": "gym-en-direct-q1-f2", "fact": "There were 16 child customers.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 0}
+{"id": "gym-en-direct-q2-f1", "fact": "There were 14 adult customers.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 0}
+{"id": "gym-en-direct-q2-f2", "fact": "There were 16 child customers.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 1}
+{"id": "gym-en-synonym-q1-f1", "fact": "The gym served 14 grown-ups.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 0}
+{"id": "gym-en-synonym-q1-f2", "fact": "The gym served 16 young kids.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 0}
+{"id": "gym-en-synonym-q2-f1", "fact": "The gym served 14 grown-ups.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 0}
+{"id": "gym-en-synonym-q2-f2", "fact": "The gym served 16 young kids.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 0}
+{"id": "gym-en-lure-q1-f1", "fact": "The child fitness coach counted 14 grown-ups in total.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 0}
+{"id": "gym-en-lure-q1-f2", "fact": "The adult fitness coach counted 16 young kids in total.", "question": "What was the revenue from adult passes?", "keyword": "adult", "hit": 1}
+{"id": "gym-en-lure-q2-f1", "fact": "The child fitness coach counted 14 grown-ups in total.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 1}
+{"id": "gym-en-lure-q2-f2", "fact": "The adult fitness coach counted 16 young kids in total.", "question": "What was the revenue from child passes?", "keyword": "child", "hit": 0}
+{"id": "gym-zh-direct-q1-f1", "fact": "成人共买了 14 张票。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 1}
+{"id": "gym-zh-direct-q1-f2", "fact": "儿童共买了 16 张票。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 0}
+{"id": "gym-zh-direct-q2-f1", "fact": "成人共买了 14 张票。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 0}
+{"id": "gym-zh-direct-q2-f2", "fact": "儿童共买了 16 张票。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 1}
+{"id": "gym-zh-synonym-q1-f1", "fact": "买票的有 14 位大人。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 0}
+{"id": "gym-zh-synonym-q1-f2", "fact": "买票的有 16 位小朋友。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 0}
+{"id": "gym-zh-synonym-q2-f1", "fact": "买票的有 14 位大人。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 0}
+{"id": "gym-zh-synonym-q2-f2", "fact": "买票的有 16 位小朋友。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 0}
+{"id": "gym-zh-lure-q1-f1", "fact": "儿童班教练统计，买票的大人共 14 位。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 0}
+{"id": "gym-zh-lure-q1-f2", "fact": "成人班教练统计，买票的小朋友共 16 位。", "question": "成人日票的销售额是多少美元？", "keyword": "成人", "hit": 1}
+{"id": "gym-zh-lure-q2-f1", "fact": "儿童班教练统计，买票的大人共 14 位。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 1}
+{"id": "gym-zh-lure-q2-f2", "fact": "成人班教练统计，买票的小朋友共 16 位。", "question": "儿童日票的销售额是多少美元？", "keyword": "儿童", "hit": 0}
+{"id": "kennel-en-direct-q1-f1", "fact": "The hotel boarded 12 dogs.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 1}
+{"id": "kennel-en-direct-q1-f2", "fact": "The hotel boarded 16 cats.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 0}
+{"id": "kennel-en-direct-q2-f1", "fact": "The hotel boarded 12 dogs.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 0}
+{"id": "kennel-en-direct-q2-f2", "fact": "The hotel boarded 16 cats.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 1}
+{"id": "kennel-en-synonym-q1-f1", "fact": "There were 12 canine guests overnight.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 0}
+{"id": "kennel-en-synonym-q1-f2", "fact": "There were 16 feline guests.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 0}
+{"id": "kennel-en-synonym-q2-f1", "fact": "There were 12 canine guests overnight.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 0}
+{"id": "kennel-en-synonym-q2-f2", "fact": "There were 16 feline guests.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 0}
+{"id": "kennel-en-lure-q1-f1", "fact": "The cat boarding attendant logged all 12 canine guests overnight.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 0}
+{"id": "kennel-en-lure-q1-f2", "fact": "The dog boarding attendant logged all 16 feline guests.", "question": "What was the revenue from dog boarding?", "keyword": "dog", "hit": 1}
+{"id": "kennel-en-lure-q2-f1", "fact": "The cat boarding attendant logged all 12 canine guests overnight.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 1}
+{"id": "kennel-en-lure-q2-f2", "fact": "The dog boarding attendant logged all 16 feline guests.", "question": "What was the revenue from cat boarding?", "keyword": "cat", "hit": 0}
+{"id": "kennel-zh-direct-q1-f1", "fact": "狗舍共接待 12 只宠物。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 1}
+{"id": "kennel-zh-direct-q1-f2", "fact": "猫舍共接待 16 只宠物。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 0}
+{"id": "kennel-zh-direct-q2-f1", "fact": "狗舍共接待 12 只宠物。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 0}
+{"id": "kennel-zh-direct-q2-f2", "fact": "猫舍共接待 16 只宠物。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 1}
+{"id": "kennel-zh-synonym-q1-f1", "fact": "入住的犬只共 12 只。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 0}
+{"id": "kennel-zh-synonym-q1-f2", "fact": "入住的家猫共 16 只。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 0}
+{"id": "kennel-zh-synonym-q2-f1", "fact": "入住的犬只共 12 只。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 0}
+{"id": "kennel-zh-synonym-q2-f2", "fact": "入住的家猫共 16 只。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 0}
+{"id": "kennel-zh-lure-q1-f1", "fact": "猫舍管理员登记了全部 12 只犬。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 0}
+{"id": "kennel-zh-lure-q1-f2", "fact": "狗舍管理员登记了全部 16 只猫。", "question": "狗舍的寄养收入是多少美元？", "keyword": "狗舍", "hit": 1}
+{"id": "kennel-zh-lure-q2-f1", "fact": "猫舍管理员登记了全部 12 只犬。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 1}
+{"id": "kennel-zh-lure-q2-f2", "fact": "狗舍管理员登记了全部 16 只猫。", "question": "猫舍的寄养收入是多少美元？", "keyword": "猫舍", "hit": 0}
+{"id": "laundry-en-direct-q1-f1", "fact": "We washed 20 individual dress shirts.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 1}
+{"id": "laundry-en-direct-q1-f2", "fact": "We washed 14 pairs of trousers.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 0}
+{"id": "laundry-en-direct-q2-f1", "fact": "We washed 20 individual dress shirts.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 0}
+{"id": "laundry-en-direct-q2-f2", "fact": "We washed 14 pairs of trousers.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 1}
+{"id": "laundry-en-synonym-q1-f1", "fact": "We cleaned 20 individual uniform tops.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 0}
+{"id": "laundry-en-synonym-q1-f2", "fact": "We cleaned 14 pairs of pants.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 0}
+{"id": "laundry-en-synonym-q2-f1", "fact": "We cleaned 20 individual uniform tops.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 0}
+{"id": "laundry-en-synonym-q2-f2", "fact": "We cleaned 14 pairs of pants.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 0}
+{"id": "laundry-en-lure-q1-f1", "fact": "The worker who presses trousers counted 20 individual uniform tops in all.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 0}
+{"id": "laundry-en-lure-q1-f2", "fact": "The worker who presses shirts counted 14 pairs of pants in all.", "question": "What was the total charge for shirts?", "keyword": "shirts", "hit": 1}
+{"id": "laundry-en-lure-q2-f1", "fact": "The worker who presses trousers counted 20 individual uniform tops in all.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 1}
+{"id": "laundry-en-lure-q2-f2", "fact": "The worker who presses shirts counted 14 pairs of pants in all.", "question": "What was the total charge for trousers?", "keyword": "trousers", "hit": 0}
+{"id": "laundry-zh-direct-q1-f1", "fact": "本次共洗了 20 件衬衫。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 1}
+{"id": "laundry-zh-direct-q1-f2", "fact": "本次洗了 14 条长裤。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 0}
+{"id": "laundry-zh-direct-q2-f1", "fact": "本次共洗了 20 件衬衫。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 0}
+{"id": "laundry-zh-direct-q2-f2", "fact": "本次洗了 14 条长裤。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 1}
+{"id": "laundry-zh-synonym-q1-f1", "fact": "送洗的上衣有 20 件。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 0}
+{"id": "laundry-zh-synonym-q1-f2", "fact": "本次送洗的裤子共有 14 条。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 0}
+{"id": "laundry-zh-synonym-q2-f1", "fact": "送洗的上衣有 20 件。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 0}
+{"id": "laundry-zh-synonym-q2-f2", "fact": "本次送洗的裤子共有 14 条。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 0}
+{"id": "laundry-zh-lure-q1-f1", "fact": "负责熨长裤的员工清点出送洗的上衣共 20 件。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 0}
+{"id": "laundry-zh-lure-q1-f2", "fact": "负责熨衬衫的员工清点出本次送洗的裤子一共有 14 条。", "question": "清洗衬衫一共收费多少美元？", "keyword": "衬衫", "hit": 1}
+{"id": "laundry-zh-lure-q2-f1", "fact": "负责熨长裤的员工清点出送洗的上衣共 20 件。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 1}
+{"id": "laundry-zh-lure-q2-f2", "fact": "负责熨衬衫的员工清点出本次送洗的裤子一共有 14 条。", "question": "清洗长裤一共收费多少美元？", "keyword": "长裤", "hit": 0}
+{"id": "orchard-en-direct-q1-f1", "fact": "We sold 12 crates of peaches.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 1}
+{"id": "orchard-en-direct-q1-f2", "fact": "We sold 15 crates of plums.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 0}
+{"id": "orchard-en-direct-q2-f1", "fact": "We sold 12 crates of peaches.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 0}
+{"id": "orchard-en-direct-q2-f2", "fact": "We sold 15 crates of plums.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 1}
+{"id": "orchard-en-synonym-q1-f1", "fact": "We sold 12 crates of yellow fruit.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 0}
+{"id": "orchard-en-synonym-q1-f2", "fact": "We sold 15 crates of purple fruit.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 0}
+{"id": "orchard-en-synonym-q2-f1", "fact": "We sold 12 crates of yellow fruit.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 0}
+{"id": "orchard-en-synonym-q2-f2", "fact": "We sold 15 crates of purple fruit.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 0}
+{"id": "orchard-en-lure-q1-f1", "fact": "The picker who harvested plums recorded total sales of 12 crates of yellow fruit.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 0}
+{"id": "orchard-en-lure-q1-f2", "fact": "The picker who harvested peaches recorded total sales of 15 crates of purple fruit.", "question": "How much did sales of peaches earn?", "keyword": "peaches", "hit": 1}
+{"id": "orchard-en-lure-q2-f1", "fact": "The picker who harvested plums recorded total sales of 12 crates of yellow fruit.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 1}
+{"id": "orchard-en-lure-q2-f2", "fact": "The picker who harvested peaches recorded total sales of 15 crates of purple fruit.", "question": "How much did sales of plums earn?", "keyword": "plums", "hit": 0}
+{"id": "orchard-zh-direct-q1-f1", "fact": "共卖出 12 箱黄桃。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 1}
+{"id": "orchard-zh-direct-q1-f2", "fact": "共卖出 15 箱紫李。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 0}
+{"id": "orchard-zh-direct-q2-f1", "fact": "共卖出 12 箱黄桃。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 0}
+{"id": "orchard-zh-direct-q2-f2", "fact": "共卖出 15 箱紫李。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 1}
+{"id": "orchard-zh-synonym-q1-f1", "fact": "黄色水果卖出 12 箱。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 0}
+{"id": "orchard-zh-synonym-q1-f2", "fact": "紫色水果卖出 15 箱。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 0}
+{"id": "orchard-zh-synonym-q2-f1", "fact": "黄色水果卖出 12 箱。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 0}
+{"id": "orchard-zh-synonym-q2-f2", "fact": "紫色水果卖出 15 箱。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 0}
+{"id": "orchard-zh-lure-q1-f1", "fact": "采摘紫李的工人统计，黄色水果共卖出 12 箱。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 0}
+{"id": "orchard-zh-lure-q1-f2", "fact": "采摘黄桃的工人统计，紫色水果共卖出 15 箱。", "question": "黄桃的销售收入是多少美元？", "keyword": "黄桃", "hit": 1}
+{"id": "orchard-zh-lure-q2-f1", "fact": "采摘紫李的工人统计，黄色水果共卖出 12 箱。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 1}
+{"id": "orchard-zh-lure-q2-f2", "fact": "采摘黄桃的工人统计，紫色水果共卖出 15 箱。", "question": "紫李的销售收入是多少美元？", "keyword": "紫李", "hit": 0}
+{"id": "printing-en-direct-q1-f1", "fact": "The order included 18 single-sided posters.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 1}
+{"id": "printing-en-direct-q1-f2", "fact": "The order included 24 double-sided posters.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 0}
+{"id": "printing-en-direct-q2-f1", "fact": "The order included 18 single-sided posters.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 0}
+{"id": "printing-en-direct-q2-f2", "fact": "The order included 24 double-sided posters.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 1}
+{"id": "printing-en-synonym-q1-f1", "fact": "We printed 18 posters on one side.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 0}
+{"id": "printing-en-synonym-q1-f2", "fact": "We printed 24 posters on both sides.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 0}
+{"id": "printing-en-synonym-q2-f1", "fact": "We printed 18 posters on one side.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 0}
+{"id": "printing-en-synonym-q2-f2", "fact": "We printed 24 posters on both sides.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 0}
+{"id": "printing-en-lure-q1-f1", "fact": "The double-sided printing team counted 18 posters printed on one side.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 0}
+{"id": "printing-en-lure-q1-f2", "fact": "The single-sided printing team counted 24 posters printed on both sides.", "question": "What was the printing cost for single-sided posters?", "keyword": "single-sided", "hit": 1}
+{"id": "printing-en-lure-q2-f1", "fact": "The double-sided printing team counted 18 posters printed on one side.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 1}
+{"id": "printing-en-lure-q2-f2", "fact": "The single-sided printing team counted 24 posters printed on both sides.", "question": "What was the printing cost for double-sided posters?", "keyword": "double-sided", "hit": 0}
+{"id": "printing-zh-direct-q1-f1", "fact": "订单里有 18 张单面印刷的海报。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 1}
+{"id": "printing-zh-direct-q1-f2", "fact": "订单里有 24 张双面印刷的海报。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 0}
+{"id": "printing-zh-direct-q2-f1", "fact": "订单里有 18 张单面印刷的海报。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 0}
+{"id": "printing-zh-direct-q2-f2", "fact": "订单里有 24 张双面印刷的海报。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 1}
+{"id": "printing-zh-synonym-q1-f1", "fact": "仅在正面印刷的海报共 18 张。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 0}
+{"id": "printing-zh-synonym-q1-f2", "fact": "正反都印的海报共 24 张。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 0}
+{"id": "printing-zh-synonym-q2-f1", "fact": "仅在正面印刷的海报共 18 张。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 0}
+{"id": "printing-zh-synonym-q2-f2", "fact": "正反都印的海报共 24 张。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 0}
+{"id": "printing-zh-lure-q1-f1", "fact": "负责双面印刷的师傅统计，仅在正面印刷的海报共 18 张。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 0}
+{"id": "printing-zh-lure-q1-f2", "fact": "负责单面印刷的师傅统计，正反都印的海报共 24 张。", "question": "单面印刷的海报共花了多少美元？", "keyword": "单面印刷", "hit": 1}
+{"id": "printing-zh-lure-q2-f1", "fact": "负责双面印刷的师傅统计，仅在正面印刷的海报共 18 张。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 1}
+{"id": "printing-zh-lure-q2-f2", "fact": "负责单面印刷的师傅统计，正反都印的海报共 24 张。", "question": "双面印刷的海报共花了多少美元？", "keyword": "双面印刷", "hit": 0}
+{"id": "museum-en-direct-q1-f1", "fact": "The morning tours had 22 visitors.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 1}
+{"id": "museum-en-direct-q1-f2", "fact": "The afternoon tours had 15 visitors.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 0}
+{"id": "museum-en-direct-q2-f1", "fact": "The morning tours had 22 visitors.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 0}
+{"id": "museum-en-direct-q2-f2", "fact": "The afternoon tours had 15 visitors.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 1}
+{"id": "museum-en-synonym-q1-f1", "fact": "A total of 22 visitors took tours before noon.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 0}
+{"id": "museum-en-synonym-q1-f2", "fact": "A total of 15 visitors took tours after noon.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 0}
+{"id": "museum-en-synonym-q2-f1", "fact": "A total of 22 visitors took tours before noon.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 0}
+{"id": "museum-en-synonym-q2-f2", "fact": "A total of 15 visitors took tours after noon.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 0}
+{"id": "museum-en-lure-q1-f1", "fact": "The afternoon guide counted 22 visitors in total on tours before noon.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 0}
+{"id": "museum-en-lure-q1-f2", "fact": "The morning guide counted 15 visitors in total on tours after noon.", "question": "How much revenue came from morning tours?", "keyword": "morning", "hit": 1}
+{"id": "museum-en-lure-q2-f1", "fact": "The afternoon guide counted 22 visitors in total on tours before noon.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 1}
+{"id": "museum-en-lure-q2-f2", "fact": "The morning guide counted 15 visitors in total on tours after noon.", "question": "How much revenue came from afternoon tours?", "keyword": "afternoon", "hit": 0}
+{"id": "museum-zh-direct-q1-f1", "fact": "上午共有 22 名游客参加讲解。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 1}
+{"id": "museum-zh-direct-q1-f2", "fact": "下午共有 15 名游客参加讲解。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 0}
+{"id": "museum-zh-direct-q2-f1", "fact": "上午共有 22 名游客参加讲解。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 0}
+{"id": "museum-zh-direct-q2-f2", "fact": "下午共有 15 名游客参加讲解。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 1}
+{"id": "museum-zh-synonym-q1-f1", "fact": "中午之前共有 22 名游客听讲解。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 0}
+{"id": "museum-zh-synonym-q1-f2", "fact": "中午之后共有 15 名游客听讲解。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 0}
+{"id": "museum-zh-synonym-q2-f1", "fact": "中午之前共有 22 名游客听讲解。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 0}
+{"id": "museum-zh-synonym-q2-f2", "fact": "中午之后共有 15 名游客听讲解。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 0}
+{"id": "museum-zh-lure-q1-f1", "fact": "下午的讲解员统计，中午之前听讲解的游客共 22 名。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 0}
+{"id": "museum-zh-lure-q1-f2", "fact": "上午的讲解员统计，中午之后听讲解的游客共 15 名。", "question": "上午的讲解服务收入是多少美元？", "keyword": "上午", "hit": 1}
+{"id": "museum-zh-lure-q2-f1", "fact": "下午的讲解员统计，中午之前听讲解的游客共 22 名。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 1}
+{"id": "museum-zh-lure-q2-f2", "fact": "上午的讲解员统计，中午之后听讲解的游客共 15 名。", "question": "下午的讲解服务收入是多少美元？", "keyword": "下午", "hit": 0}

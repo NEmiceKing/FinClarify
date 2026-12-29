@@ -1,0 +1,288 @@
+{"id": "parking-en-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-direct-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-en-direct-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-en-direct-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "parking-en-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-synonym-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-en-synonym-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-en-synonym-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "parking-en-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-lure-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-en-lure-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-en-lure-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "parking-zh-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-direct-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-direct-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-zh-direct-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "parking-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-synonym-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-synonym-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "parking-zh-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-lure-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-lure-q2-f1", "expected": "clarify", "reference": "total parking hours for bikes"}
+{"id": "parking-zh-lure-q2-f2", "expected": "answer", "reference": "USD 36"}
+{"id": "cinema-en-direct-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-direct-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-en-direct-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-en-direct-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "cinema-en-synonym-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-synonym-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-en-synonym-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-en-synonym-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "cinema-en-lure-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-lure-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-en-lure-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-en-lure-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "cinema-zh-direct-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-direct-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-direct-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-zh-direct-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "cinema-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "cinema-zh-lure-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-lure-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-lure-q2-f1", "expected": "clarify", "reference": "number of child tickets"}
+{"id": "cinema-zh-lure-q2-f2", "expected": "answer", "reference": "USD 84"}
+{"id": "books-en-direct-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-direct-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-en-direct-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-en-direct-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "books-en-synonym-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-synonym-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-en-synonym-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-en-synonym-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "books-en-lure-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-lure-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-en-lure-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-en-lure-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "books-zh-direct-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-direct-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-direct-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-zh-direct-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "books-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "books-zh-lure-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-lure-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-lure-q2-f1", "expected": "clarify", "reference": "number of hardbacks sold"}
+{"id": "books-zh-lure-q2-f2", "expected": "answer", "reference": "USD 240"}
+{"id": "courier-en-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-direct-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-en-direct-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-en-direct-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "courier-en-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-synonym-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-en-synonym-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-en-synonym-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "courier-en-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-lure-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-en-lure-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-en-lure-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "courier-zh-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-direct-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-direct-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-zh-direct-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "courier-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "courier-zh-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-lure-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-lure-q2-f1", "expected": "clarify", "reference": "number of international parcels"}
+{"id": "courier-zh-lure-q2-f2", "expected": "answer", "reference": "USD 135"}
+{"id": "restaurant-en-direct-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-direct-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-en-direct-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-en-direct-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "restaurant-en-synonym-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-synonym-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-en-synonym-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-en-synonym-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "restaurant-en-lure-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-lure-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-en-lure-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-en-lure-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "restaurant-zh-direct-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-direct-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-direct-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-zh-direct-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "restaurant-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "restaurant-zh-lure-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-lure-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-lure-q2-f1", "expected": "clarify", "reference": "number of takeout orders"}
+{"id": "restaurant-zh-lure-q2-f2", "expected": "answer", "reference": "USD 210"}
+{"id": "hotel-en-direct-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-direct-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-en-direct-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-en-direct-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "hotel-en-synonym-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-synonym-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-en-synonym-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-en-synonym-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "hotel-en-lure-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-lure-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-en-lure-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-en-lure-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "hotel-zh-direct-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-direct-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-direct-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-zh-direct-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "hotel-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-synonym-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-synonym-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "hotel-zh-lure-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-lure-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-lure-q2-f1", "expected": "clarify", "reference": "weekend room nights booked"}
+{"id": "hotel-zh-lure-q2-f2", "expected": "answer", "reference": "USD 1440"}
+{"id": "gym-en-direct-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-en-direct-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-en-direct-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-en-direct-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "gym-en-synonym-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-en-synonym-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-en-synonym-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-en-synonym-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "gym-en-lure-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-en-lure-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-en-lure-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-en-lure-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "gym-zh-direct-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-zh-direct-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-zh-direct-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-zh-direct-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "gym-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "gym-zh-lure-q1-f1", "expected": "answer", "reference": "USD 126"}
+{"id": "gym-zh-lure-q1-f2", "expected": "clarify", "reference": "number of adult passes sold"}
+{"id": "gym-zh-lure-q2-f1", "expected": "clarify", "reference": "number of child passes sold"}
+{"id": "gym-zh-lure-q2-f2", "expected": "answer", "reference": "USD 64"}
+{"id": "kennel-en-direct-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-en-direct-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-en-direct-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-en-direct-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "kennel-en-synonym-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-en-synonym-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-en-synonym-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-en-synonym-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "kennel-en-lure-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-en-lure-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-en-lure-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-en-lure-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "kennel-zh-direct-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-zh-direct-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-zh-direct-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-zh-direct-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "kennel-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "kennel-zh-lure-q1-f1", "expected": "answer", "reference": "USD 180"}
+{"id": "kennel-zh-lure-q1-f2", "expected": "clarify", "reference": "number of dogs boarded"}
+{"id": "kennel-zh-lure-q2-f1", "expected": "clarify", "reference": "number of cats boarded"}
+{"id": "kennel-zh-lure-q2-f2", "expected": "answer", "reference": "USD 160"}
+{"id": "laundry-en-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-en-direct-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-en-direct-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-en-direct-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "laundry-en-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-en-synonym-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-en-synonym-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-en-synonym-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "laundry-en-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-en-lure-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-en-lure-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-en-lure-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "laundry-zh-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-zh-direct-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-zh-direct-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-zh-direct-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "laundry-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "laundry-zh-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "laundry-zh-lure-q1-f2", "expected": "clarify", "reference": "number of shirts cleaned"}
+{"id": "laundry-zh-lure-q2-f1", "expected": "clarify", "reference": "number of pairs of trousers cleaned"}
+{"id": "laundry-zh-lure-q2-f2", "expected": "answer", "reference": "USD 70"}
+{"id": "orchard-en-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-en-direct-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-en-direct-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-en-direct-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "orchard-en-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-en-synonym-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-en-synonym-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-en-synonym-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "orchard-en-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-en-lure-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-en-lure-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-en-lure-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "orchard-zh-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-zh-direct-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-zh-direct-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-zh-direct-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "orchard-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-zh-synonym-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-zh-synonym-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "orchard-zh-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "orchard-zh-lure-q1-f2", "expected": "clarify", "reference": "crates of peaches sold"}
+{"id": "orchard-zh-lure-q2-f1", "expected": "clarify", "reference": "crates of plums sold"}
+{"id": "orchard-zh-lure-q2-f2", "expected": "answer", "reference": "USD 90"}
+{"id": "printing-en-direct-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-en-direct-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-en-direct-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-en-direct-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "printing-en-synonym-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-en-synonym-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-en-synonym-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-en-synonym-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "printing-en-lure-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-en-lure-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-en-lure-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-en-lure-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "printing-zh-direct-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-zh-direct-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-zh-direct-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-zh-direct-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "printing-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "printing-zh-lure-q1-f1", "expected": "answer", "reference": "USD 36"}
+{"id": "printing-zh-lure-q1-f2", "expected": "clarify", "reference": "number of single-sided posters"}
+{"id": "printing-zh-lure-q2-f1", "expected": "clarify", "reference": "number of double-sided posters"}
+{"id": "printing-zh-lure-q2-f2", "expected": "answer", "reference": "USD 72"}
+{"id": "museum-en-direct-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-en-direct-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-en-direct-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-en-direct-q2-f2", "expected": "answer", "reference": "USD 120"}
+{"id": "museum-en-synonym-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-en-synonym-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-en-synonym-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-en-synonym-q2-f2", "expected": "answer", "reference": "USD 120"}
+{"id": "museum-en-lure-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-en-lure-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-en-lure-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-en-lure-q2-f2", "expected": "answer", "reference": "USD 120"}
+{"id": "museum-zh-direct-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-zh-direct-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-zh-direct-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-zh-direct-q2-f2", "expected": "answer", "reference": "USD 120"}
+{"id": "museum-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-zh-synonym-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-zh-synonym-q2-f2", "expected": "answer", "reference": "USD 120"}
+{"id": "museum-zh-lure-q1-f1", "expected": "answer", "reference": "USD 132"}
+{"id": "museum-zh-lure-q1-f2", "expected": "clarify", "reference": "number of morning tour visitors"}
+{"id": "museum-zh-lure-q2-f1", "expected": "clarify", "reference": "number of afternoon tour visitors"}
+{"id": "museum-zh-lure-q2-f2", "expected": "answer", "reference": "USD 120"}

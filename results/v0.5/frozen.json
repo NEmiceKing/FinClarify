@@ -1,0 +1,13 @@
+{
+  "data/v0.5/scenarios.json": "ff58e93942db9a5b67db9b769e47d7418b9158460be74d8219494c73bf190441",
+  "data/v0.5/prompts.jsonl": "1e66d37134141a5d4995a560b44ef97c463e13a95ec100266772945e5106066a",
+  "data/v0.5/key.jsonl": "1f9c0310e3f86d94940eddd95297b3615380d0c0973bdb90bed2d90c02dea50b",
+  "data/v0.5/cues.jsonl": "502293b093ef61b3f21835a8d520fc910fac7d932438bf00b7f9cba46420040d",
+  "results/v0.5/PROTOCOL.md": "ab891a40aaaedf3a265621f91acee17a89c56ac589819a688556de9406d32c31",
+  "results/v0.6/PROTOCOL.md": "1f6ea65b69369283d241d55aa50845f8d2285324aace040ea56bfb1bbe491b91",
+  "protocol.py": "960d484166fe610604659636f56a2c52513b9c103828bb92c470621ea83d826a",
+  "results/v0.4/hidden.npy": "09b9f89841fe30abd0a75ef5a7aae5b14106e0fd8de192cb943cbe79c23e4a0f",
+  "extract_states.py": "2e55e8f199c8769fc3f38469d972afedcd009c16b069a50bc3aa5e08a954a8ca",
+  "analyze_states.py": "9380cfb5ecae85f7a9c437c57ebdc3228f11b8d8d04bcba981f5c66933a948d5",
+  "analyze_matched.py": "4bb1baff8d977dea9594a6e4d953fee1fc6d7e08d3658cc8aab6e23d1f55105c"
+}

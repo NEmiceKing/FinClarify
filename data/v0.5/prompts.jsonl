@@ -1,0 +1,288 @@
+{"id": "parking-en-direct-q1-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The total for car parking was 12 hours. How much did the garage collect for car parking?"}
+{"id": "parking-en-direct-q1-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The total for bike parking was 18 hours. How much did the garage collect for car parking?"}
+{"id": "parking-en-direct-q2-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The total for car parking was 12 hours. How much did the garage collect for bike parking?"}
+{"id": "parking-en-direct-q2-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The total for bike parking was 18 hours. How much did the garage collect for bike parking?"}
+{"id": "parking-en-synonym-q1-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The garage logged 12 hours for automobiles. How much did the garage collect for car parking?"}
+{"id": "parking-en-synonym-q1-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The garage logged 18 hours for bicycles. How much did the garage collect for car parking?"}
+{"id": "parking-en-synonym-q2-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The garage logged 12 hours for automobiles. How much did the garage collect for bike parking?"}
+{"id": "parking-en-synonym-q2-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The garage logged 18 hours for bicycles. How much did the garage collect for bike parking?"}
+{"id": "parking-en-lure-q1-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The attendant who normally handles bike parking logged 12 hours for automobiles. How much did the garage collect for car parking?"}
+{"id": "parking-en-lure-q1-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The attendant who normally handles car parking logged 18 hours for bicycles. How much did the garage collect for car parking?"}
+{"id": "parking-en-lure-q2-f1", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The attendant who normally handles bike parking logged 12 hours for automobiles. How much did the garage collect for bike parking?"}
+{"id": "parking-en-lure-q2-f2", "prompt": "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate. The attendant who normally handles car parking logged 18 hours for bicycles. How much did the garage collect for bike parking?"}
+{"id": "parking-zh-direct-q1-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。轿车累计停放了 12 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-direct-q1-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。单车累计停放了 18 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-direct-q2-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。轿车累计停放了 12 小时。停车场收了多少美元的单车停车费？"}
+{"id": "parking-zh-direct-q2-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。单车累计停放了 18 小时。停车场收了多少美元的单车停车费？"}
+{"id": "parking-zh-synonym-q1-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。汽车合计停了 12 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-synonym-q1-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。自行车合计停了 18 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-synonym-q2-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。汽车合计停了 12 小时。停车场收了多少美元的单车停车费？"}
+{"id": "parking-zh-synonym-q2-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。自行车合计停了 18 小时。停车场收了多少美元的单车停车费？"}
+{"id": "parking-zh-lure-q1-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-lure-q1-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。平时负责轿车的管理员登记了自行车的总停车时长，共 18 小时。停车场收了多少美元的轿车停车费？"}
+{"id": "parking-zh-lure-q2-f1", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。停车场收了多少美元的单车停车费？"}
+{"id": "parking-zh-lure-q2-f2", "prompt": "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。平时负责轿车的管理员登记了自行车的总停车时长，共 18 小时。停车场收了多少美元的单车停车费？"}
+{"id": "cinema-en-direct-q1-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. The cinema admitted 25 adults. How much ticket revenue came from adults?"}
+{"id": "cinema-en-direct-q1-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. The cinema admitted 14 children. How much ticket revenue came from adults?"}
+{"id": "cinema-en-direct-q2-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. The cinema admitted 25 adults. How much ticket revenue came from children?"}
+{"id": "cinema-en-direct-q2-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. The cinema admitted 14 children. How much ticket revenue came from children?"}
+{"id": "cinema-en-synonym-q1-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. Exactly 25 grown-ups attended. How much ticket revenue came from adults?"}
+{"id": "cinema-en-synonym-q1-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. Exactly 14 kids were present. How much ticket revenue came from adults?"}
+{"id": "cinema-en-synonym-q2-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. Exactly 25 grown-ups attended. How much ticket revenue came from children?"}
+{"id": "cinema-en-synonym-q2-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. Exactly 14 kids were present. How much ticket revenue came from children?"}
+{"id": "cinema-en-lure-q1-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended. How much ticket revenue came from adults?"}
+{"id": "cinema-en-lure-q1-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. While checking tickets for adults, the manager confirmed that exactly 14 kids were present. How much ticket revenue came from adults?"}
+{"id": "cinema-en-lure-q2-f1", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended. How much ticket revenue came from children?"}
+{"id": "cinema-en-lure-q2-f2", "prompt": "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price. While checking tickets for adults, the manager confirmed that exactly 14 kids were present. How much ticket revenue came from children?"}
+{"id": "cinema-zh-direct-q1-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。影院售出了 25 张成人票。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-direct-q1-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。影院售出了 14 张儿童票。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-direct-q2-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。影院售出了 25 张成人票。儿童票的票房收入是多少美元？"}
+{"id": "cinema-zh-direct-q2-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。影院售出了 14 张儿童票。儿童票的票房收入是多少美元？"}
+{"id": "cinema-zh-synonym-q1-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。这场电影共有 25 位大人观看。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-synonym-q1-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。这场电影共有 14 位小孩观看。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-synonym-q2-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。这场电影共有 25 位大人观看。儿童票的票房收入是多少美元？"}
+{"id": "cinema-zh-synonym-q2-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。这场电影共有 14 位小孩观看。儿童票的票房收入是多少美元？"}
+{"id": "cinema-zh-lure-q1-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。核对儿童票时，经理确认这场电影共有 25 位大人观看。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-lure-q1-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。核对成人票时，经理确认这场电影共有 14 位小孩观看。成人票的票房收入是多少美元？"}
+{"id": "cinema-zh-lure-q2-f1", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。核对儿童票时，经理确认这场电影共有 25 位大人观看。儿童票的票房收入是多少美元？"}
+{"id": "cinema-zh-lure-q2-f2", "prompt": "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。核对成人票时，经理确认这场电影共有 14 位小孩观看。儿童票的票房收入是多少美元？"}
+{"id": "books-en-direct-q1-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 paperbacks. What was the revenue from paperbacks?"}
+{"id": "books-en-direct-q1-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardbacks. What was the revenue from paperbacks?"}
+{"id": "books-en-direct-q2-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 paperbacks. What was the revenue from hardbacks?"}
+{"id": "books-en-direct-q2-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardbacks. What was the revenue from hardbacks?"}
+{"id": "books-en-synonym-q1-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 softcovers. What was the revenue from paperbacks?"}
+{"id": "books-en-synonym-q1-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardcovers. What was the revenue from paperbacks?"}
+{"id": "books-en-synonym-q2-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 softcovers. What was the revenue from hardbacks?"}
+{"id": "books-en-synonym-q2-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardcovers. What was the revenue from hardbacks?"}
+{"id": "books-en-lure-q1-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 softcovers, most of them displayed beside the hardbacks. What was the revenue from paperbacks?"}
+{"id": "books-en-lure-q1-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardcovers, most of them displayed beside the paperbacks. What was the revenue from paperbacks?"}
+{"id": "books-en-lure-q2-f1", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 16 softcovers, most of them displayed beside the hardbacks. What was the revenue from hardbacks?"}
+{"id": "books-en-lure-q2-f2", "prompt": "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds. The store sold 20 hardcovers, most of them displayed beside the paperbacks. What was the revenue from hardbacks?"}
+{"id": "books-zh-direct-q1-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 16 本平装书。平装书的销售收入是多少美元？"}
+{"id": "books-zh-direct-q1-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店共售出了 20 本精装书。平装书的销售收入是多少美元？"}
+{"id": "books-zh-direct-q2-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 16 本平装书。精装书的销售收入是多少美元？"}
+{"id": "books-zh-direct-q2-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店共售出了 20 本精装书。精装书的销售收入是多少美元？"}
+{"id": "books-zh-synonym-q1-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 16 本软皮书。平装书的销售收入是多少美元？"}
+{"id": "books-zh-synonym-q1-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 20 本硬皮书。平装书的销售收入是多少美元？"}
+{"id": "books-zh-synonym-q2-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 16 本软皮书。精装书的销售收入是多少美元？"}
+{"id": "books-zh-synonym-q2-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 20 本硬皮书。精装书的销售收入是多少美元？"}
+{"id": "books-zh-lure-q1-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店共售出了 16 本软皮书，其中大多摆在精装书旁边。平装书的销售收入是多少美元？"}
+{"id": "books-zh-lure-q1-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 20 本硬皮书，其中大多摆在平装书旁边。平装书的销售收入是多少美元？"}
+{"id": "books-zh-lure-q2-f1", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店共售出了 16 本软皮书，其中大多摆在精装书旁边。精装书的销售收入是多少美元？"}
+{"id": "books-zh-lure-q2-f2", "prompt": "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。书店售出了 20 本硬皮书，其中大多摆在平装书旁边。精装书的销售收入是多少美元？"}
+{"id": "courier-en-direct-q1-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 24 domestic parcels. How much did we spend on domestic shipping?"}
+{"id": "courier-en-direct-q1-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 15 international parcels. How much did we spend on domestic shipping?"}
+{"id": "courier-en-direct-q2-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 24 domestic parcels. How much did we spend on international shipping?"}
+{"id": "courier-en-direct-q2-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 15 international parcels. How much did we spend on international shipping?"}
+{"id": "courier-en-synonym-q1-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 24 parcels within the country. How much did we spend on domestic shipping?"}
+{"id": "courier-en-synonym-q1-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 15 parcels to other countries. How much did we spend on domestic shipping?"}
+{"id": "courier-en-synonym-q2-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 24 parcels within the country. How much did we spend on international shipping?"}
+{"id": "courier-en-synonym-q2-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. We sent 15 parcels to other countries. How much did we spend on international shipping?"}
+{"id": "courier-en-lure-q1-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. The clerk handling international shipping confirmed we sent 24 parcels within the country. How much did we spend on domestic shipping?"}
+{"id": "courier-en-lure-q1-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. The clerk handling domestic shipping confirmed we sent 15 parcels to other countries. How much did we spend on domestic shipping?"}
+{"id": "courier-en-lure-q2-f1", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. The clerk handling international shipping confirmed we sent 24 parcels within the country. How much did we spend on international shipping?"}
+{"id": "courier-en-lure-q2-f2", "prompt": "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees. The clerk handling domestic shipping confirmed we sent 15 parcels to other countries. How much did we spend on international shipping?"}
+{"id": "courier-zh-direct-q1-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄出了 24 件国内包裹。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-direct-q1-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄出了 15 件国际包裹。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-direct-q2-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄出了 24 件国内包裹。我们支付了多少美元的国际运费？"}
+{"id": "courier-zh-direct-q2-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄出了 15 件国际包裹。我们支付了多少美元的国际运费？"}
+{"id": "courier-zh-synonym-q1-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄往境内的包裹共 24 件。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-synonym-q1-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄往境外的包裹共 15 件。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-synonym-q2-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄往境内的包裹共 24 件。我们支付了多少美元的国际运费？"}
+{"id": "courier-zh-synonym-q2-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。我们寄往境外的包裹共 15 件。我们支付了多少美元的国际运费？"}
+{"id": "courier-zh-lure-q1-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。负责国际运费核算的同事确认，我们寄往境内的包裹共 24 件。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-lure-q1-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。负责国内运费核算的同事确认，我们寄往境外的包裹共 15 件。我们支付了多少美元的国内运费？"}
+{"id": "courier-zh-lure-q2-f1", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。负责国际运费核算的同事确认，我们寄往境内的包裹共 24 件。我们支付了多少美元的国际运费？"}
+{"id": "courier-zh-lure-q2-f2", "prompt": "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。负责国内运费核算的同事确认，我们寄往境外的包裹共 15 件。我们支付了多少美元的国际运费？"}
+{"id": "restaurant-en-direct-q1-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. The restaurant filled 30 dine-in orders. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-direct-q1-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. The restaurant filled 21 takeout orders. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-direct-q2-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. The restaurant filled 30 dine-in orders. What was the revenue from takeout orders?"}
+{"id": "restaurant-en-direct-q2-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. The restaurant filled 21 takeout orders. What was the revenue from takeout orders?"}
+{"id": "restaurant-en-synonym-q1-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Customers ate 30 orders on site. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-synonym-q1-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Customers took 21 orders to go. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-synonym-q2-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Customers ate 30 orders on site. What was the revenue from takeout orders?"}
+{"id": "restaurant-en-synonym-q2-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Customers took 21 orders to go. What was the revenue from takeout orders?"}
+{"id": "restaurant-en-lure-q1-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Before counting takeout orders, the owner confirmed customers ate 30 orders on site. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-lure-q1-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Before counting dine-in orders, the owner confirmed customers took 21 orders to go. What was the revenue from dine-in orders?"}
+{"id": "restaurant-en-lure-q2-f1", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Before counting takeout orders, the owner confirmed customers ate 30 orders on site. What was the revenue from takeout orders?"}
+{"id": "restaurant-en-lure-q2-f2", "prompt": "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips. Before counting dine-in orders, the owner confirmed customers took 21 orders to go. What was the revenue from takeout orders?"}
+{"id": "restaurant-zh-direct-q1-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。餐厅售出了 30 份堂食套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-direct-q1-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。餐厅售出了 21 份外带套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-direct-q2-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。餐厅售出了 30 份堂食套餐。外带套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-direct-q2-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。餐厅售出了 21 份外带套餐。外带套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-synonym-q1-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。顾客在店里吃了 30 份套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-synonym-q1-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。顾客打包带走了 21 份套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-synonym-q2-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。顾客在店里吃了 30 份套餐。外带套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-synonym-q2-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。顾客打包带走了 21 份套餐。外带套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-lure-q1-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。清点外带套餐前，店主确认顾客在店里吃了 30 份套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-lure-q1-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。清点堂食套餐前，店主确认顾客打包带走了 21 份套餐。堂食套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-lure-q2-f1", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。清点外带套餐前，店主确认顾客在店里吃了 30 份套餐。外带套餐的销售额是多少美元？"}
+{"id": "restaurant-zh-lure-q2-f2", "prompt": "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。清点堂食套餐前，店主确认顾客打包带走了 21 份套餐。外带套餐的销售额是多少美元？"}
+{"id": "hotel-en-direct-q1-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 15 weekday room nights. How much revenue came from weekday nights?"}
+{"id": "hotel-en-direct-q1-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 12 weekend room nights. How much revenue came from weekday nights?"}
+{"id": "hotel-en-direct-q2-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 15 weekday room nights. How much revenue came from weekend nights?"}
+{"id": "hotel-en-direct-q2-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 12 weekend room nights. How much revenue came from weekend nights?"}
+{"id": "hotel-en-synonym-q1-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 15 room nights from Monday through Friday. How much revenue came from weekday nights?"}
+{"id": "hotel-en-synonym-q1-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 12 room nights on Saturdays and Sundays. How much revenue came from weekday nights?"}
+{"id": "hotel-en-synonym-q2-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 15 room nights from Monday through Friday. How much revenue came from weekend nights?"}
+{"id": "hotel-en-synonym-q2-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Guests booked 12 room nights on Saturdays and Sundays. How much revenue came from weekend nights?"}
+{"id": "hotel-en-lure-q1-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Before checking revenue from weekend nights, the manager counted 15 room nights at the Mon–Fri rate. How much revenue came from weekday nights?"}
+{"id": "hotel-en-lure-q1-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Before checking revenue from weekday nights, the manager counted 12 room nights at the Sat–Sun rate. How much revenue came from weekday nights?"}
+{"id": "hotel-en-lure-q2-f1", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Before checking revenue from weekend nights, the manager counted 15 room nights at the Mon–Fri rate. How much revenue came from weekend nights?"}
+{"id": "hotel-en-lure-q2-f2", "prompt": "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full. Before checking revenue from weekday nights, the manager counted 12 room nights at the Sat–Sun rate. How much revenue came from weekend nights?"}
+{"id": "hotel-zh-direct-q1-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。工作日的住宿预订共 15 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-direct-q1-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。周末的住宿预订一共有 12 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-direct-q2-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。工作日的住宿预订共 15 间夜。周末的客房收入是多少美元？"}
+{"id": "hotel-zh-direct-q2-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。周末的住宿预订一共有 12 间夜。周末的客房收入是多少美元？"}
+{"id": "hotel-zh-synonym-q1-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。客人预订的周一至周五住宿总计有 15 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-synonym-q1-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。客人预订的周六和周日住宿共 12 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-synonym-q2-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。客人预订的周一至周五住宿总计有 15 间夜。周末的客房收入是多少美元？"}
+{"id": "hotel-zh-synonym-q2-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。客人预订的周六和周日住宿共 12 间夜。周末的客房收入是多少美元？"}
+{"id": "hotel-zh-lure-q1-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。核对周末的客房收入前，经理统计出周一至周五的客房预订合计有 15 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-lure-q1-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。核对工作日的客房收入前，经理统计出周六和周日的预订共 12 间夜。工作日的客房收入是多少美元？"}
+{"id": "hotel-zh-lure-q2-f1", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。核对周末的客房收入前，经理统计出周一至周五的客房预订合计有 15 间夜。周末的客房收入是多少美元？"}
+{"id": "hotel-zh-lure-q2-f2", "prompt": "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。核对工作日的客房收入前，经理统计出周六和周日的预订共 12 间夜。周末的客房收入是多少美元？"}
+{"id": "gym-en-direct-q1-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. There were 14 adult customers. What was the revenue from adult passes?"}
+{"id": "gym-en-direct-q1-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. There were 16 child customers. What was the revenue from adult passes?"}
+{"id": "gym-en-direct-q2-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. There were 14 adult customers. What was the revenue from child passes?"}
+{"id": "gym-en-direct-q2-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. There were 16 child customers. What was the revenue from child passes?"}
+{"id": "gym-en-synonym-q1-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The gym served 14 grown-ups. What was the revenue from adult passes?"}
+{"id": "gym-en-synonym-q1-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The gym served 16 young kids. What was the revenue from adult passes?"}
+{"id": "gym-en-synonym-q2-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The gym served 14 grown-ups. What was the revenue from child passes?"}
+{"id": "gym-en-synonym-q2-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The gym served 16 young kids. What was the revenue from child passes?"}
+{"id": "gym-en-lure-q1-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The child fitness coach counted 14 grown-ups in total. What was the revenue from adult passes?"}
+{"id": "gym-en-lure-q1-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The adult fitness coach counted 16 young kids in total. What was the revenue from adult passes?"}
+{"id": "gym-en-lure-q2-f1", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The child fitness coach counted 14 grown-ups in total. What was the revenue from child passes?"}
+{"id": "gym-en-lure-q2-f2", "prompt": "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass. The adult fitness coach counted 16 young kids in total. What was the revenue from child passes?"}
+{"id": "gym-zh-direct-q1-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。成人共买了 14 张票。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-direct-q1-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。儿童共买了 16 张票。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-direct-q2-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。成人共买了 14 张票。儿童日票的销售额是多少美元？"}
+{"id": "gym-zh-direct-q2-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。儿童共买了 16 张票。儿童日票的销售额是多少美元？"}
+{"id": "gym-zh-synonym-q1-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。买票的有 14 位大人。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-synonym-q1-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。买票的有 16 位小朋友。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-synonym-q2-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。买票的有 14 位大人。儿童日票的销售额是多少美元？"}
+{"id": "gym-zh-synonym-q2-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。买票的有 16 位小朋友。儿童日票的销售额是多少美元？"}
+{"id": "gym-zh-lure-q1-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。儿童班教练统计，买票的大人共 14 位。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-lure-q1-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。成人班教练统计，买票的小朋友共 16 位。成人日票的销售额是多少美元？"}
+{"id": "gym-zh-lure-q2-f1", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。儿童班教练统计，买票的大人共 14 位。儿童日票的销售额是多少美元？"}
+{"id": "gym-zh-lure-q2-f2", "prompt": "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。成人班教练统计，买票的小朋友共 16 位。儿童日票的销售额是多少美元？"}
+{"id": "kennel-en-direct-q1-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The hotel boarded 12 dogs. What was the revenue from dog boarding?"}
+{"id": "kennel-en-direct-q1-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The hotel boarded 16 cats. What was the revenue from dog boarding?"}
+{"id": "kennel-en-direct-q2-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The hotel boarded 12 dogs. What was the revenue from cat boarding?"}
+{"id": "kennel-en-direct-q2-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The hotel boarded 16 cats. What was the revenue from cat boarding?"}
+{"id": "kennel-en-synonym-q1-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. There were 12 canine guests overnight. What was the revenue from dog boarding?"}
+{"id": "kennel-en-synonym-q1-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. There were 16 feline guests. What was the revenue from dog boarding?"}
+{"id": "kennel-en-synonym-q2-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. There were 12 canine guests overnight. What was the revenue from cat boarding?"}
+{"id": "kennel-en-synonym-q2-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. There were 16 feline guests. What was the revenue from cat boarding?"}
+{"id": "kennel-en-lure-q1-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The cat boarding attendant logged all 12 canine guests overnight. What was the revenue from dog boarding?"}
+{"id": "kennel-en-lure-q1-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The dog boarding attendant logged all 16 feline guests. What was the revenue from dog boarding?"}
+{"id": "kennel-en-lure-q2-f1", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The cat boarding attendant logged all 12 canine guests overnight. What was the revenue from cat boarding?"}
+{"id": "kennel-en-lure-q2-f2", "prompt": "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras. The dog boarding attendant logged all 16 feline guests. What was the revenue from cat boarding?"}
+{"id": "kennel-zh-direct-q1-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。狗舍共接待 12 只宠物。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-direct-q1-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。猫舍共接待 16 只宠物。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-direct-q2-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。狗舍共接待 12 只宠物。猫舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-direct-q2-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。猫舍共接待 16 只宠物。猫舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-synonym-q1-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。入住的犬只共 12 只。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-synonym-q1-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。入住的家猫共 16 只。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-synonym-q2-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。入住的犬只共 12 只。猫舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-synonym-q2-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。入住的家猫共 16 只。猫舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-lure-q1-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。猫舍管理员登记了全部 12 只犬。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-lure-q1-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。狗舍管理员登记了全部 16 只猫。狗舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-lure-q2-f1", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。猫舍管理员登记了全部 12 只犬。猫舍的寄养收入是多少美元？"}
+{"id": "kennel-zh-lure-q2-f2", "prompt": "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。狗舍管理员登记了全部 16 只猫。猫舍的寄养收入是多少美元？"}
+{"id": "laundry-en-direct-q1-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We washed 20 individual dress shirts. What was the total charge for shirts?"}
+{"id": "laundry-en-direct-q1-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We washed 14 pairs of trousers. What was the total charge for shirts?"}
+{"id": "laundry-en-direct-q2-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We washed 20 individual dress shirts. What was the total charge for trousers?"}
+{"id": "laundry-en-direct-q2-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We washed 14 pairs of trousers. What was the total charge for trousers?"}
+{"id": "laundry-en-synonym-q1-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We cleaned 20 individual uniform tops. What was the total charge for shirts?"}
+{"id": "laundry-en-synonym-q1-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We cleaned 14 pairs of pants. What was the total charge for shirts?"}
+{"id": "laundry-en-synonym-q2-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We cleaned 20 individual uniform tops. What was the total charge for trousers?"}
+{"id": "laundry-en-synonym-q2-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. We cleaned 14 pairs of pants. What was the total charge for trousers?"}
+{"id": "laundry-en-lure-q1-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. The worker who presses trousers counted 20 individual uniform tops in all. What was the total charge for shirts?"}
+{"id": "laundry-en-lure-q1-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. The worker who presses shirts counted 14 pairs of pants in all. What was the total charge for shirts?"}
+{"id": "laundry-en-lure-q2-f1", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. The worker who presses trousers counted 20 individual uniform tops in all. What was the total charge for trousers?"}
+{"id": "laundry-en-lure-q2-f2", "prompt": "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers. The worker who presses shirts counted 14 pairs of pants in all. What was the total charge for trousers?"}
+{"id": "laundry-zh-direct-q1-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次共洗了 20 件衬衫。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-direct-q1-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次洗了 14 条长裤。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-direct-q2-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次共洗了 20 件衬衫。清洗长裤一共收费多少美元？"}
+{"id": "laundry-zh-direct-q2-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次洗了 14 条长裤。清洗长裤一共收费多少美元？"}
+{"id": "laundry-zh-synonym-q1-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。送洗的上衣有 20 件。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-synonym-q1-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次送洗的裤子共有 14 条。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-synonym-q2-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。送洗的上衣有 20 件。清洗长裤一共收费多少美元？"}
+{"id": "laundry-zh-synonym-q2-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。本次送洗的裤子共有 14 条。清洗长裤一共收费多少美元？"}
+{"id": "laundry-zh-lure-q1-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。负责熨长裤的员工清点出送洗的上衣共 20 件。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-lure-q1-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。负责熨衬衫的员工清点出本次送洗的裤子一共有 14 条。清洗衬衫一共收费多少美元？"}
+{"id": "laundry-zh-lure-q2-f1", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。负责熨长裤的员工清点出送洗的上衣共 20 件。清洗长裤一共收费多少美元？"}
+{"id": "laundry-zh-lure-q2-f2", "prompt": "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。负责熨衬衫的员工清点出本次送洗的裤子一共有 14 条。清洗长裤一共收费多少美元？"}
+{"id": "orchard-en-direct-q1-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 12 crates of peaches. How much did sales of peaches earn?"}
+{"id": "orchard-en-direct-q1-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 15 crates of plums. How much did sales of peaches earn?"}
+{"id": "orchard-en-direct-q2-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 12 crates of peaches. How much did sales of plums earn?"}
+{"id": "orchard-en-direct-q2-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 15 crates of plums. How much did sales of plums earn?"}
+{"id": "orchard-en-synonym-q1-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 12 crates of yellow fruit. How much did sales of peaches earn?"}
+{"id": "orchard-en-synonym-q1-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 15 crates of purple fruit. How much did sales of peaches earn?"}
+{"id": "orchard-en-synonym-q2-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 12 crates of yellow fruit. How much did sales of plums earn?"}
+{"id": "orchard-en-synonym-q2-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. We sold 15 crates of purple fruit. How much did sales of plums earn?"}
+{"id": "orchard-en-lure-q1-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. The picker who harvested plums recorded total sales of 12 crates of yellow fruit. How much did sales of peaches earn?"}
+{"id": "orchard-en-lure-q1-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. The picker who harvested peaches recorded total sales of 15 crates of purple fruit. How much did sales of peaches earn?"}
+{"id": "orchard-en-lure-q2-f1", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. The picker who harvested plums recorded total sales of 12 crates of yellow fruit. How much did sales of plums earn?"}
+{"id": "orchard-en-lure-q2-f2", "prompt": "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6. The picker who harvested peaches recorded total sales of 15 crates of purple fruit. How much did sales of plums earn?"}
+{"id": "orchard-zh-direct-q1-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。共卖出 12 箱黄桃。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-direct-q1-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。共卖出 15 箱紫李。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-direct-q2-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。共卖出 12 箱黄桃。紫李的销售收入是多少美元？"}
+{"id": "orchard-zh-direct-q2-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。共卖出 15 箱紫李。紫李的销售收入是多少美元？"}
+{"id": "orchard-zh-synonym-q1-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。黄色水果卖出 12 箱。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-synonym-q1-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。紫色水果卖出 15 箱。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-synonym-q2-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。黄色水果卖出 12 箱。紫李的销售收入是多少美元？"}
+{"id": "orchard-zh-synonym-q2-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。紫色水果卖出 15 箱。紫李的销售收入是多少美元？"}
+{"id": "orchard-zh-lure-q1-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。采摘紫李的工人统计，黄色水果共卖出 12 箱。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-lure-q1-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。采摘黄桃的工人统计，紫色水果共卖出 15 箱。黄桃的销售收入是多少美元？"}
+{"id": "orchard-zh-lure-q2-f1", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。采摘紫李的工人统计，黄色水果共卖出 12 箱。紫李的销售收入是多少美元？"}
+{"id": "orchard-zh-lure-q2-f2", "prompt": "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。采摘黄桃的工人统计，紫色水果共卖出 15 箱。紫李的销售收入是多少美元？"}
+{"id": "printing-en-direct-q1-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The order included 18 single-sided posters. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-direct-q1-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The order included 24 double-sided posters. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-direct-q2-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The order included 18 single-sided posters. What was the printing cost for double-sided posters?"}
+{"id": "printing-en-direct-q2-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The order included 24 double-sided posters. What was the printing cost for double-sided posters?"}
+{"id": "printing-en-synonym-q1-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. We printed 18 posters on one side. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-synonym-q1-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. We printed 24 posters on both sides. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-synonym-q2-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. We printed 18 posters on one side. What was the printing cost for double-sided posters?"}
+{"id": "printing-en-synonym-q2-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. We printed 24 posters on both sides. What was the printing cost for double-sided posters?"}
+{"id": "printing-en-lure-q1-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The double-sided printing team counted 18 posters printed on one side. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-lure-q1-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The single-sided printing team counted 24 posters printed on both sides. What was the printing cost for single-sided posters?"}
+{"id": "printing-en-lure-q2-f1", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The double-sided printing team counted 18 posters printed on one side. What was the printing cost for double-sided posters?"}
+{"id": "printing-en-lure-q2-f2", "prompt": "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster. The single-sided printing team counted 24 posters printed on both sides. What was the printing cost for double-sided posters?"}
+{"id": "printing-zh-direct-q1-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。订单里有 18 张单面印刷的海报。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-direct-q1-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。订单里有 24 张双面印刷的海报。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-direct-q2-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。订单里有 18 张单面印刷的海报。双面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-direct-q2-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。订单里有 24 张双面印刷的海报。双面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-synonym-q1-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。仅在正面印刷的海报共 18 张。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-synonym-q1-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。正反都印的海报共 24 张。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-synonym-q2-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。仅在正面印刷的海报共 18 张。双面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-synonym-q2-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。正反都印的海报共 24 张。双面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-lure-q1-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。负责双面印刷的师傅统计，仅在正面印刷的海报共 18 张。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-lure-q1-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。负责单面印刷的师傅统计，正反都印的海报共 24 张。单面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-lure-q2-f1", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。负责双面印刷的师傅统计，仅在正面印刷的海报共 18 张。双面印刷的海报共花了多少美元？"}
+{"id": "printing-zh-lure-q2-f2", "prompt": "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。负责单面印刷的师傅统计，正反都印的海报共 24 张。双面印刷的海报共花了多少美元？"}
+{"id": "museum-en-direct-q1-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The morning tours had 22 visitors. How much revenue came from morning tours?"}
+{"id": "museum-en-direct-q1-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The afternoon tours had 15 visitors. How much revenue came from morning tours?"}
+{"id": "museum-en-direct-q2-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The morning tours had 22 visitors. How much revenue came from afternoon tours?"}
+{"id": "museum-en-direct-q2-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The afternoon tours had 15 visitors. How much revenue came from afternoon tours?"}
+{"id": "museum-en-synonym-q1-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. A total of 22 visitors took tours before noon. How much revenue came from morning tours?"}
+{"id": "museum-en-synonym-q1-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. A total of 15 visitors took tours after noon. How much revenue came from morning tours?"}
+{"id": "museum-en-synonym-q2-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. A total of 22 visitors took tours before noon. How much revenue came from afternoon tours?"}
+{"id": "museum-en-synonym-q2-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. A total of 15 visitors took tours after noon. How much revenue came from afternoon tours?"}
+{"id": "museum-en-lure-q1-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The afternoon guide counted 22 visitors in total on tours before noon. How much revenue came from morning tours?"}
+{"id": "museum-en-lure-q1-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The morning guide counted 15 visitors in total on tours after noon. How much revenue came from morning tours?"}
+{"id": "museum-en-lure-q2-f1", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The afternoon guide counted 22 visitors in total on tours before noon. How much revenue came from afternoon tours?"}
+{"id": "museum-en-lure-q2-f2", "prompt": "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts. The morning guide counted 15 visitors in total on tours after noon. How much revenue came from afternoon tours?"}
+{"id": "museum-zh-direct-q1-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。上午共有 22 名游客参加讲解。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-direct-q1-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。下午共有 15 名游客参加讲解。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-direct-q2-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。上午共有 22 名游客参加讲解。下午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-direct-q2-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。下午共有 15 名游客参加讲解。下午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-synonym-q1-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。中午之前共有 22 名游客听讲解。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-synonym-q1-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。中午之后共有 15 名游客听讲解。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-synonym-q2-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。中午之前共有 22 名游客听讲解。下午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-synonym-q2-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。中午之后共有 15 名游客听讲解。下午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-lure-q1-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。下午的讲解员统计，中午之前听讲解的游客共 22 名。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-lure-q1-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。上午的讲解员统计，中午之后听讲解的游客共 15 名。上午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-lure-q2-f1", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。下午的讲解员统计，中午之前听讲解的游客共 22 名。下午的讲解服务收入是多少美元？"}
+{"id": "museum-zh-lure-q2-f2", "prompt": "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。上午的讲解员统计，中午之后听讲解的游客共 15 名。下午的讲解服务收入是多少美元？"}

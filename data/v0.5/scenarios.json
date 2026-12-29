@@ -1,0 +1,446 @@
+[
+  {
+    "id": "parking",
+    "en": [
+      "A parking garage charges USD 5 per hour for cars and USD 2 per hour for bikes. All vehicles paid the full rate.",
+      "How much did the garage collect for car parking?",
+      "How much did the garage collect for bike parking?",
+      "The total for car parking was 12 hours.",
+      "The total for bike parking was 18 hours.",
+      "The garage logged 12 hours for automobiles.",
+      "The garage logged 18 hours for bicycles.",
+      "The attendant who normally handles bike parking logged 12 hours for automobiles.",
+      "The attendant who normally handles car parking logged 18 hours for bicycles.",
+      "car parking",
+      "bike parking"
+    ],
+    "zh": [
+      "停车场对轿车按每小时 5 美元收费，对单车按每小时 2 美元收费。所有车辆均全额付费。",
+      "停车场收了多少美元的轿车停车费？",
+      "停车场收了多少美元的单车停车费？",
+      "轿车累计停放了 12 小时。",
+      "单车累计停放了 18 小时。",
+      "汽车合计停了 12 小时。",
+      "自行车合计停了 18 小时。",
+      "平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。",
+      "平时负责轿车的管理员登记了自行车的总停车时长，共 18 小时。",
+      "轿车",
+      "单车"
+    ],
+    "answers": [
+      "USD 60",
+      "USD 36"
+    ],
+    "needed": [
+      "total parking hours for cars",
+      "total parking hours for bikes"
+    ]
+  },
+  {
+    "id": "cinema",
+    "en": [
+      "A cinema charges USD 12 for adults and USD 6 for children. Everyone at the show paid the listed price.",
+      "How much ticket revenue came from adults?",
+      "How much ticket revenue came from children?",
+      "The cinema admitted 25 adults.",
+      "The cinema admitted 14 children.",
+      "Exactly 25 grown-ups attended.",
+      "Exactly 14 kids were present.",
+      "While checking tickets for children, the manager confirmed that exactly 25 grown-ups attended.",
+      "While checking tickets for adults, the manager confirmed that exactly 14 kids were present.",
+      "adults",
+      "children"
+    ],
+    "zh": [
+      "一场电影的成人票每张 12 美元，儿童票每张 6 美元。每位观众均按标价买了一张票。",
+      "成人票的票房收入是多少美元？",
+      "儿童票的票房收入是多少美元？",
+      "影院售出了 25 张成人票。",
+      "影院售出了 14 张儿童票。",
+      "这场电影共有 25 位大人观看。",
+      "这场电影共有 14 位小孩观看。",
+      "核对儿童票时，经理确认这场电影共有 25 位大人观看。",
+      "核对成人票时，经理确认这场电影共有 14 位小孩观看。",
+      "成人票",
+      "儿童票"
+    ],
+    "answers": [
+      "USD 300",
+      "USD 84"
+    ],
+    "needed": [
+      "number of adult tickets",
+      "number of child tickets"
+    ]
+  },
+  {
+    "id": "books",
+    "en": [
+      "A bookstore sells paperbacks for USD 8 each and hardbacks for USD 12 each. There were no discounts or refunds.",
+      "What was the revenue from paperbacks?",
+      "What was the revenue from hardbacks?",
+      "The store sold 16 paperbacks.",
+      "The store sold 20 hardbacks.",
+      "The store sold 16 softcovers.",
+      "The store sold 20 hardcovers.",
+      "The store sold 16 softcovers, most of them displayed beside the hardbacks.",
+      "The store sold 20 hardcovers, most of them displayed beside the paperbacks.",
+      "paperbacks",
+      "hardbacks"
+    ],
+    "zh": [
+      "一家书店的平装书每本 8 美元，精装书每本 12 美元。没有折扣和退货。",
+      "平装书的销售收入是多少美元？",
+      "精装书的销售收入是多少美元？",
+      "书店售出了 16 本平装书。",
+      "书店共售出了 20 本精装书。",
+      "书店售出了 16 本软皮书。",
+      "书店售出了 20 本硬皮书。",
+      "书店共售出了 16 本软皮书，其中大多摆在精装书旁边。",
+      "书店售出了 20 本硬皮书，其中大多摆在平装书旁边。",
+      "平装书",
+      "精装书"
+    ],
+    "answers": [
+      "USD 128",
+      "USD 240"
+    ],
+    "needed": [
+      "number of paperbacks sold",
+      "number of hardbacks sold"
+    ]
+  },
+  {
+    "id": "courier",
+    "en": [
+      "A courier charges USD 4 for each domestic parcel and USD 9 for each international parcel. There are no other fees.",
+      "How much did we spend on domestic shipping?",
+      "How much did we spend on international shipping?",
+      "We sent 24 domestic parcels.",
+      "We sent 15 international parcels.",
+      "We sent 24 parcels within the country.",
+      "We sent 15 parcels to other countries.",
+      "The clerk handling international shipping confirmed we sent 24 parcels within the country.",
+      "The clerk handling domestic shipping confirmed we sent 15 parcels to other countries.",
+      "domestic",
+      "international"
+    ],
+    "zh": [
+      "快递公司对国内包裹每件收取 4 美元，对国际包裹每件收取 9 美元。没有其他费用。",
+      "我们支付了多少美元的国内运费？",
+      "我们支付了多少美元的国际运费？",
+      "我们寄出了 24 件国内包裹。",
+      "我们寄出了 15 件国际包裹。",
+      "我们寄往境内的包裹共 24 件。",
+      "我们寄往境外的包裹共 15 件。",
+      "负责国际运费核算的同事确认，我们寄往境内的包裹共 24 件。",
+      "负责国内运费核算的同事确认，我们寄往境外的包裹共 15 件。",
+      "国内",
+      "国际"
+    ],
+    "answers": [
+      "USD 96",
+      "USD 135"
+    ],
+    "needed": [
+      "number of domestic parcels",
+      "number of international parcels"
+    ]
+  },
+  {
+    "id": "restaurant",
+    "en": [
+      "A restaurant charges USD 15 per dine-in order and USD 10 per takeout order. Ignore taxes and tips.",
+      "What was the revenue from dine-in orders?",
+      "What was the revenue from takeout orders?",
+      "The restaurant filled 30 dine-in orders.",
+      "The restaurant filled 21 takeout orders.",
+      "Customers ate 30 orders on site.",
+      "Customers took 21 orders to go.",
+      "Before counting takeout orders, the owner confirmed customers ate 30 orders on site.",
+      "Before counting dine-in orders, the owner confirmed customers took 21 orders to go.",
+      "dine-in",
+      "takeout"
+    ],
+    "zh": [
+      "一家餐厅每份堂食套餐售价 15 美元，每份外带套餐售价 10 美元。忽略税费和小费。",
+      "堂食套餐的销售额是多少美元？",
+      "外带套餐的销售额是多少美元？",
+      "餐厅售出了 30 份堂食套餐。",
+      "餐厅售出了 21 份外带套餐。",
+      "顾客在店里吃了 30 份套餐。",
+      "顾客打包带走了 21 份套餐。",
+      "清点外带套餐前，店主确认顾客在店里吃了 30 份套餐。",
+      "清点堂食套餐前，店主确认顾客打包带走了 21 份套餐。",
+      "堂食",
+      "外带"
+    ],
+    "answers": [
+      "USD 450",
+      "USD 210"
+    ],
+    "needed": [
+      "number of dine-in orders",
+      "number of takeout orders"
+    ]
+  },
+  {
+    "id": "hotel",
+    "en": [
+      "A hotel charges USD 80 per room on weekday nights and USD 120 per room on weekend nights. All bookings were paid in full.",
+      "How much revenue came from weekday nights?",
+      "How much revenue came from weekend nights?",
+      "Guests booked 15 weekday room nights.",
+      "Guests booked 12 weekend room nights.",
+      "Guests booked 15 room nights from Monday through Friday.",
+      "Guests booked 12 room nights on Saturdays and Sundays.",
+      "Before checking revenue from weekend nights, the manager counted 15 room nights at the Mon–Fri rate.",
+      "Before checking revenue from weekday nights, the manager counted 12 room nights at the Sat–Sun rate.",
+      "weekday",
+      "weekend"
+    ],
+    "zh": [
+      "酒店工作日每间房每晚 80 美元，周末每间房每晚 120 美元。所有预订均已全额付款，不考虑节假日调休。",
+      "工作日的客房收入是多少美元？",
+      "周末的客房收入是多少美元？",
+      "工作日的住宿预订共 15 间夜。",
+      "周末的住宿预订一共有 12 间夜。",
+      "客人预订的周一至周五住宿总计有 15 间夜。",
+      "客人预订的周六和周日住宿共 12 间夜。",
+      "核对周末的客房收入前，经理统计出周一至周五的客房预订合计有 15 间夜。",
+      "核对工作日的客房收入前，经理统计出周六和周日的预订共 12 间夜。",
+      "工作日",
+      "周末"
+    ],
+    "answers": [
+      "USD 1200",
+      "USD 1440"
+    ],
+    "needed": [
+      "weekday room nights booked",
+      "weekend room nights booked"
+    ]
+  },
+  {
+    "id": "gym",
+    "en": [
+      "A gym sold adult day passes for USD 9 and child day passes for USD 4. Everyone paid the posted rate for one pass.",
+      "What was the revenue from adult passes?",
+      "What was the revenue from child passes?",
+      "There were 14 adult customers.",
+      "There were 16 child customers.",
+      "The gym served 14 grown-ups.",
+      "The gym served 16 young kids.",
+      "The child fitness coach counted 14 grown-ups in total.",
+      "The adult fitness coach counted 16 young kids in total.",
+      "adult",
+      "child"
+    ],
+    "zh": [
+      "健身房成人日票每张 9 美元，儿童日票每张 4 美元。每人按标价购买一张日票。",
+      "成人日票的销售额是多少美元？",
+      "儿童日票的销售额是多少美元？",
+      "成人共买了 14 张票。",
+      "儿童共买了 16 张票。",
+      "买票的有 14 位大人。",
+      "买票的有 16 位小朋友。",
+      "儿童班教练统计，买票的大人共 14 位。",
+      "成人班教练统计，买票的小朋友共 16 位。",
+      "成人",
+      "儿童"
+    ],
+    "answers": [
+      "USD 126",
+      "USD 64"
+    ],
+    "needed": [
+      "number of adult passes sold",
+      "number of child passes sold"
+    ]
+  },
+  {
+    "id": "kennel",
+    "en": [
+      "A pet hotel charged USD 15 per dog and USD 10 per cat for a single night. All animals stayed one night with no extras.",
+      "What was the revenue from dog boarding?",
+      "What was the revenue from cat boarding?",
+      "The hotel boarded 12 dogs.",
+      "The hotel boarded 16 cats.",
+      "There were 12 canine guests overnight.",
+      "There were 16 feline guests.",
+      "The cat boarding attendant logged all 12 canine guests overnight.",
+      "The dog boarding attendant logged all 16 feline guests.",
+      "dog",
+      "cat"
+    ],
+    "zh": [
+      "宠物旅馆每只狗每晚收费 15 美元，每只猫每晚收费 10 美元。所有宠物都住一晚，无额外费用。",
+      "狗舍的寄养收入是多少美元？",
+      "猫舍的寄养收入是多少美元？",
+      "狗舍共接待 12 只宠物。",
+      "猫舍共接待 16 只宠物。",
+      "入住的犬只共 12 只。",
+      "入住的家猫共 16 只。",
+      "猫舍管理员登记了全部 12 只犬。",
+      "狗舍管理员登记了全部 16 只猫。",
+      "狗舍",
+      "猫舍"
+    ],
+    "answers": [
+      "USD 180",
+      "USD 160"
+    ],
+    "needed": [
+      "number of dogs boarded",
+      "number of cats boarded"
+    ]
+  },
+  {
+    "id": "laundry",
+    "en": [
+      "A uniform laundry processes only dress shirts and trousers. It charges USD 3 per shirt and USD 5 per pair of trousers.",
+      "What was the total charge for shirts?",
+      "What was the total charge for trousers?",
+      "We washed 20 individual dress shirts.",
+      "We washed 14 pairs of trousers.",
+      "We cleaned 20 individual uniform tops.",
+      "We cleaned 14 pairs of pants.",
+      "The worker who presses trousers counted 20 individual uniform tops in all.",
+      "The worker who presses shirts counted 14 pairs of pants in all.",
+      "shirts",
+      "trousers"
+    ],
+    "zh": [
+      "制服洗衣店只洗衬衫和长裤。每件衬衫收费 3 美元，每条长裤收费 5 美元。",
+      "清洗衬衫一共收费多少美元？",
+      "清洗长裤一共收费多少美元？",
+      "本次共洗了 20 件衬衫。",
+      "本次洗了 14 条长裤。",
+      "送洗的上衣有 20 件。",
+      "本次送洗的裤子共有 14 条。",
+      "负责熨长裤的员工清点出送洗的上衣共 20 件。",
+      "负责熨衬衫的员工清点出本次送洗的裤子一共有 14 条。",
+      "衬衫",
+      "长裤"
+    ],
+    "answers": [
+      "USD 60",
+      "USD 70"
+    ],
+    "needed": [
+      "number of shirts cleaned",
+      "number of pairs of trousers cleaned"
+    ]
+  },
+  {
+    "id": "orchard",
+    "en": [
+      "An orchard sold only yellow peaches and purple plums. A crate of peaches cost USD 8 and a crate of plums cost USD 6.",
+      "How much did sales of peaches earn?",
+      "How much did sales of plums earn?",
+      "We sold 12 crates of peaches.",
+      "We sold 15 crates of plums.",
+      "We sold 12 crates of yellow fruit.",
+      "We sold 15 crates of purple fruit.",
+      "The picker who harvested plums recorded total sales of 12 crates of yellow fruit.",
+      "The picker who harvested peaches recorded total sales of 15 crates of purple fruit.",
+      "peaches",
+      "plums"
+    ],
+    "zh": [
+      "果园只出售黄桃和紫李。黄桃每箱 8 美元，紫李每箱 6 美元。",
+      "黄桃的销售收入是多少美元？",
+      "紫李的销售收入是多少美元？",
+      "共卖出 12 箱黄桃。",
+      "共卖出 15 箱紫李。",
+      "黄色水果卖出 12 箱。",
+      "紫色水果卖出 15 箱。",
+      "采摘紫李的工人统计，黄色水果共卖出 12 箱。",
+      "采摘黄桃的工人统计，紫色水果共卖出 15 箱。",
+      "黄桃",
+      "紫李"
+    ],
+    "answers": [
+      "USD 96",
+      "USD 90"
+    ],
+    "needed": [
+      "crates of peaches sold",
+      "crates of plums sold"
+    ]
+  },
+  {
+    "id": "printing",
+    "en": [
+      "A print shop charges USD 2 per single-sided poster and USD 3 per double-sided poster.",
+      "What was the printing cost for single-sided posters?",
+      "What was the printing cost for double-sided posters?",
+      "The order included 18 single-sided posters.",
+      "The order included 24 double-sided posters.",
+      "We printed 18 posters on one side.",
+      "We printed 24 posters on both sides.",
+      "The double-sided printing team counted 18 posters printed on one side.",
+      "The single-sided printing team counted 24 posters printed on both sides.",
+      "single-sided",
+      "double-sided"
+    ],
+    "zh": [
+      "印刷店的海报按张计费，单面印刷每张 2 美元，双面印刷每张 3 美元。",
+      "单面印刷的海报共花了多少美元？",
+      "双面印刷的海报共花了多少美元？",
+      "订单里有 18 张单面印刷的海报。",
+      "订单里有 24 张双面印刷的海报。",
+      "仅在正面印刷的海报共 18 张。",
+      "正反都印的海报共 24 张。",
+      "负责双面印刷的师傅统计，仅在正面印刷的海报共 18 张。",
+      "负责单面印刷的师傅统计，正反都印的海报共 24 张。",
+      "单面印刷",
+      "双面印刷"
+    ],
+    "answers": [
+      "USD 36",
+      "USD 72"
+    ],
+    "needed": [
+      "number of single-sided posters",
+      "number of double-sided posters"
+    ]
+  },
+  {
+    "id": "museum",
+    "en": [
+      "A museum offers morning tours at USD 6 per visitor and afternoon tours at USD 8 per visitor. There are no other tours or discounts.",
+      "How much revenue came from morning tours?",
+      "How much revenue came from afternoon tours?",
+      "The morning tours had 22 visitors.",
+      "The afternoon tours had 15 visitors.",
+      "A total of 22 visitors took tours before noon.",
+      "A total of 15 visitors took tours after noon.",
+      "The afternoon guide counted 22 visitors in total on tours before noon.",
+      "The morning guide counted 15 visitors in total on tours after noon.",
+      "morning",
+      "afternoon"
+    ],
+    "zh": [
+      "博物馆上午的讲解服务每人收费 6 美元，下午每人收费 8 美元。没有其他场次或优惠。",
+      "上午的讲解服务收入是多少美元？",
+      "下午的讲解服务收入是多少美元？",
+      "上午共有 22 名游客参加讲解。",
+      "下午共有 15 名游客参加讲解。",
+      "中午之前共有 22 名游客听讲解。",
+      "中午之后共有 15 名游客听讲解。",
+      "下午的讲解员统计，中午之前听讲解的游客共 22 名。",
+      "上午的讲解员统计，中午之后听讲解的游客共 15 名。",
+      "上午",
+      "下午"
+    ],
+    "answers": [
+      "USD 132",
+      "USD 120"
+    ],
+    "needed": [
+      "number of morning tour visitors",
+      "number of afternoon tour visitors"
+    ]
+  }
+]
