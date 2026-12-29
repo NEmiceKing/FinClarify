@@ -1,6 +1,8 @@
 # FinClarify 实验入门
 
-**当前主实验是 [v0.2 · Qwen2.5-1.5B 基准实验](results/v0.2/GUIDE.zh.md)**。下面的入门步骤保留了 v0.1 的 Qwen3 预实验。未指定版本的离线命令默认读取 v0.1，查看新版本时请加 `--version v0.2`。
+**最新实验是 [v0.3 · 提取 28 层隐藏状态、做 PCA 和线性探针](results/v0.3/GUIDE.zh.md)**。已安装 NumPy 的读者可以直接运行 `python analyze_states.py --output runs/analysis`，用仓库中的向量复算。
+
+想先看模型实际答了什么，请读 [v0.2 · Qwen2.5-1.5B 基准实验](results/v0.2/GUIDE.zh.md)。下面保留了 v0.1 的 Qwen3 预实验。旧的 `explore.py` 和 `score.py` 默认读取 v0.1，查看 Qwen2.5 的回复时请加 `--version v0.2`。
 
 ## 1　建一个独立环境
 

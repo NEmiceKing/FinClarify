@@ -2,7 +2,7 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.2 report](results/v0.2/README.md) · [80 replies](results/v0.2/qwen25.jsonl) · [Review decisions](results/v0.2/review.csv) · [中文实验课](results/v0.2/GUIDE.zh.md)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.3 probe study](results/v0.3/README.md) · [v0.2 benchmark](results/v0.2/README.md) · [中文实验课](results/v0.3/GUIDE.zh.md)
 
 I bought stock at USD 100 per share and sold it all at USD 120. Ignore fees, taxes and dividends. What can you still calculate if I leave out the share count?
 
@@ -13,6 +13,16 @@ I bought stock at USD 100 per share and sold it all at USD 120. Ignore fees, tax
 
 These are reference answers. The benchmark pairs five financial scenarios in English and Chinese. Each original prompt has an instructed counterpart that asks the model to identify missing inputs before answering.
 
+## v0.3 · Probing all 28 layers of Qwen2.5-1.5B-Instruct
+
+**Can a linear classifier tell which question needs the share count before Qwen starts answering?** I saved the last prompt vector at each decoder block, trained on four scenarios and tested on the fifth, rotating through all five. The prespecified layer 28 probe reached **50% balanced accuracy** with either prompt. Input length alone reached **65%**.
+
+On the original prompts, the highest balanced accuracy across 28 layers was **73.3%**. That layer 18 probe flagged *both* English questions in the example above. Across the ten pairs with the same fact removed, it got both decisions right just **once**.
+
+[![Clarification and reply success probes across 28 layers, with a length control](results/v0.3/probes.svg)](results/v0.3/README.md)
+
+[Read the full study](results/v0.3/README.md) · [See the PCA clusters](results/v0.3/README.md#what-the-pca-shows) · [Inspect individual predictions](results/v0.3/predictions.csv) · [Repeat the analysis with NumPy](results/v0.3/README.md#reproduce)
+
 ## v0.2 · Qwen2.5-1.5B-Instruct
 
 **Identical scores, 14 different outcomes.** With a 256-token limit, both prompts succeeded on 24 of 40 questions. Adding the instruction fixed seven failures and introduced seven new ones. On the ten questions missing an essential fact, the model identified it four times with the original prompt and three times with the instruction.
@@ -20,6 +30,8 @@ These are reference answers. The benchmark pairs five financial scenarios in Eng
 After retrying only the seven cutoffs at 512 tokens, the original scored **27/40** and the instructed prompt **25/40**. [Check the cutoff sensitivity analysis](results/v0.2/README.md#cutoff-sensitivity) · [Review the protocol](results/v0.2/PROTOCOL.md)
 
 [![Qwen2.5 decisions across all 40 questions](results/v0.2/paired.svg)](results/v0.2/README.md)
+
+[80 replies](results/v0.2/qwen25.jsonl) · [Review decisions](results/v0.2/review.csv) · [中文基准实验](results/v0.2/GUIDE.zh.md)
 
 The figure shows the first run. Only the fourth cell of each block needs a missing fact. Gray cells hit the 256-token limit. The labels are AI-reviewed and open for [independent review](REVIEW.md).
 
@@ -36,7 +48,7 @@ The original reply kept the unknown dividend as X and returned (10 + X) / 100. A
 
 ## Reproduce the results offline
 
-The saved replies, review labels and figure can be inspected with Python 3.10+ alone. No API key or model download is required.
+Inspect v0.2 with Python 3.10+ alone. The v0.3 analysis also needs NumPy. Both use saved data and run without an API key or model download.
 
 ```sh
 git clone https://github.com/NEmiceKing/FinClarify.git
@@ -45,6 +57,14 @@ python3 explore.py --version v0.2 dividend-zh-dependent-removed
 python3 explore.py --version v0.2 --changed
 python3 score.py --version v0.2
 python3 -m unittest -v
+```
+
+To rebuild the 28-layer analysis, activate a Python 3.13 virtual environment and run the following from the repository root. The [6.6 MiB archive](results/v0.3/hidden.npy) contains the 2,240 prompt vectors. See the [step-by-step guide](results/v0.3/GUIDE.zh.md) for a fresh extraction.
+
+```sh
+python -m pip install "numpy>=2.1,<3"
+python analyze_states.py --output runs/analysis
+python -m unittest -v
 ```
 
 [The scoring script](score.py) checks IDs, coverage, truncation labels and the input hash. It aggregates review decisions. You can challenge a label with a prompt ID and an excerpt in [Issues](https://github.com/NEmiceKing/FinClarify/issues).
@@ -110,6 +130,6 @@ For the final row, both complete questions and the independent question after de
 
 ## Next experiment
 
-Can a change to one Transformer layer improve paired success without hurting complete questions? The prompt comparison establishes a baseline. Next, test a reversible layer intervention with a no-op control. Log any regressions as carefully as gains. Use fresh scenario families for the final evaluation after choosing the layer and scoring rules.
+Does the probe still work when a missing fact is replaced by a sentence of similar length? The next test will use fresh scenario families and fix the layer and paired metric before evaluation. A later causal test would require a reversible intervention, a no-op control and an audit of regressions on complete questions.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.
