@@ -1,0 +1,59 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "snapshot_sha256": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+  },
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "torch": "2.16.0",
+  "transformers": "4.57.6",
+  "device": "mps",
+  "seed": 42,
+  "prompts_sha256": "51768dcb7e30a8c9cc2f4e65ed0eb90fdfcb9233cf035987b0de9d38a3e379d6",
+  "block": 18,
+  "step": 3.7503746069841246,
+  "branches": [
+    "base",
+    "plus",
+    "ablate",
+    "random_plus",
+    "noop"
+  ],
+  "stored_arms": [
+    "base",
+    "plus",
+    "ablate",
+    "random_plus"
+  ],
+  "input_condition": "instruction",
+  "intervention_position": "last prompt token only",
+  "dtype": "float16",
+  "layer_site": "block residual before final RMSNorm",
+  "per_arm_shape": [
+    104,
+    28,
+    1536
+  ],
+  "decoding": "greedy",
+  "max_new_tokens": 256,
+  "repetition_penalty": 1,
+  "eos": [
+    151645,
+    151643
+  ],
+  "noop_equals_base": true,
+  "sha256": {
+    "responses.jsonl": "ead80a4c5ba606937d2c437d151bd06adaca37eb9f4745d1c441582bb8a827bf",
+    "base.npy": "7967ce68b61ee90e928c6d11ecb5dd2dc55231a00f6262aafc04eaf4cb4e63b1",
+    "plus.npy": "d38e3301757265d54fb77cbc57d48981961ff782cb0f38060210f0d5d79fca04",
+    "ablate.npy": "23f310a448ac34c7251346058045c0ad413f40dbe65bc0fbe395da81ff57770a",
+    "random_plus.npy": "fcb96b82c56bc5763f04913aecfe1ce79a753394b9139c62f111492a85316493"
+  }
+}
