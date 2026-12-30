@@ -1,0 +1,104 @@
+{"id": "bakery-en-fresh-q1-f1", "expected": "answer", "reference": "USD 115"}
+{"id": "bakery-en-fresh-q1-f2", "expected": "clarify", "reference": "the amount of cake sales this morning"}
+{"id": "bakery-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 115"}
+{"id": "bakery-zh-fresh-q1-f2", "expected": "clarify", "reference": "今天上午蛋糕的销售额"}
+{"id": "instruments-en-fresh-q1-f1", "expected": "answer", "reference": "USD 54"}
+{"id": "instruments-en-fresh-q1-f2", "expected": "clarify", "reference": "the number of days the violin was rented"}
+{"id": "instruments-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 54"}
+{"id": "instruments-zh-fresh-q1-f2", "expected": "clarify", "reference": "小提琴的租赁天数"}
+{"id": "theatre-en-fresh-q1-f1", "expected": "answer", "reference": "USD 280"}
+{"id": "theatre-en-fresh-q1-f2", "expected": "clarify", "reference": "the number of unsold balcony seats at the first show"}
+{"id": "theatre-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 280"}
+{"id": "theatre-zh-fresh-q1-f2", "expected": "clarify", "reference": "第一场未售出的楼座票数"}
+{"id": "training-en-fresh-q1-f1", "expected": "answer", "reference": "USD 30"}
+{"id": "training-en-fresh-q1-f2", "expected": "clarify", "reference": "the number of members in the first team"}
+{"id": "training-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 30"}
+{"id": "training-zh-fresh-q1-f2", "expected": "clarify", "reference": "第一组的总人数"}
+{"id": "greenhouse-en-fresh-q1-f1", "expected": "answer", "reference": "USD 112"}
+{"id": "greenhouse-en-fresh-q1-f2", "expected": "clarify", "reference": "the number of tomato seedlings purchased"}
+{"id": "greenhouse-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 112"}
+{"id": "greenhouse-zh-fresh-q1-f2", "expected": "clarify", "reference": "购入的番茄苗株数"}
+{"id": "furniture-en-fresh-q1-f1", "expected": "answer", "reference": "USD 83"}
+{"id": "furniture-en-fresh-q1-f2", "expected": "clarify", "reference": "the deposit paid for the desk repair"}
+{"id": "furniture-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 83"}
+{"id": "furniture-zh-fresh-q1-f2", "expected": "clarify", "reference": "书桌维修的预付款金额"}
+{"id": "recycling-en-fresh-q1-f1", "expected": "answer", "reference": "USD 72"}
+{"id": "recycling-en-fresh-q1-f2", "expected": "clarify", "reference": "the weight of copper delivered in kilograms"}
+{"id": "recycling-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 72"}
+{"id": "recycling-zh-fresh-q1-f2", "expected": "clarify", "reference": "卖出的废铜重量（千克）"}
+{"id": "shuttle-en-fresh-q1-f1", "expected": "answer", "reference": "USD 90"}
+{"id": "shuttle-en-fresh-q1-f2", "expected": "clarify", "reference": "today's total fares on the airport route"}
+{"id": "shuttle-zh-fresh-q1-f1", "expected": "answer", "reference": "USD 90"}
+{"id": "shuttle-zh-fresh-q1-f2", "expected": "clarify", "reference": "今天机场线的票款总额"}
+{"id": "parking-en-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-direct-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-en-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-synonym-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-en-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-en-lure-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-direct-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-direct-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-synonym-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "parking-zh-lure-q1-f1", "expected": "answer", "reference": "USD 60"}
+{"id": "parking-zh-lure-q1-f2", "expected": "clarify", "reference": "total parking hours for cars"}
+{"id": "cinema-en-direct-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-direct-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-en-synonym-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-synonym-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-en-lure-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-en-lure-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-direct-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-direct-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "cinema-zh-lure-q1-f1", "expected": "answer", "reference": "USD 300"}
+{"id": "cinema-zh-lure-q1-f2", "expected": "clarify", "reference": "number of adult tickets"}
+{"id": "books-en-direct-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-direct-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-en-synonym-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-synonym-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-en-lure-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-en-lure-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-direct-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-direct-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "books-zh-lure-q1-f1", "expected": "answer", "reference": "USD 128"}
+{"id": "books-zh-lure-q1-f2", "expected": "clarify", "reference": "number of paperbacks sold"}
+{"id": "courier-en-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-direct-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-en-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-synonym-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-en-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-en-lure-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-direct-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-direct-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "courier-zh-lure-q1-f1", "expected": "answer", "reference": "USD 96"}
+{"id": "courier-zh-lure-q1-f2", "expected": "clarify", "reference": "number of domestic parcels"}
+{"id": "restaurant-en-direct-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-direct-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-en-synonym-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-synonym-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-en-lure-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-en-lure-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-direct-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-direct-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-synonym-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "restaurant-zh-lure-q1-f1", "expected": "answer", "reference": "USD 450"}
+{"id": "restaurant-zh-lure-q1-f2", "expected": "clarify", "reference": "number of dine-in orders"}
+{"id": "hotel-en-direct-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-direct-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-en-synonym-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-synonym-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-en-lure-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-en-lure-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-direct-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-direct-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-synonym-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-synonym-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}
+{"id": "hotel-zh-lure-q1-f1", "expected": "answer", "reference": "USD 1200"}
+{"id": "hotel-zh-lure-q1-f2", "expected": "clarify", "reference": "weekday room nights booked"}

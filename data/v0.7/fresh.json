@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bakery",
+    "en": [
+      "This morning a bakery sold USD 68 worth of bread. It also sold cakes and cookies.",
+      "Sales of cakes came to USD 47.",
+      "Sales of cookies came to USD 32.",
+      "How much did the bakery earn from bread and cakes combined this morning?"
+    ],
+    "zh": [
+      "一家面包店今天上午卖了 68 美元的面包，还卖了蛋糕和饼干。",
+      "蛋糕卖了 47 美元。",
+      "饼干卖了 32 美元。",
+      "今天上午面包和蛋糕的销售额合计多少美元？"
+    ],
+    "answer": "USD 115",
+    "needed": "the amount of cake sales this morning",
+    "needed_zh": "今天上午蛋糕的销售额",
+    "math": "68 + 47 = 115"
+  },
+  {
+    "id": "instruments",
+    "en": [
+      "I rented a violin and a flute for separate periods. The violin costs USD 7 a day plus a one-time USD 12 setup fee.",
+      "I kept the violin for 6 days.",
+      "I kept the flute for 9 days.",
+      "What was the total charge for the violin alone, including setup?"
+    ],
+    "zh": [
+      "我分别租了一把小提琴和一支长笛，租期各自计算。小提琴每天租金 7 美元，另收一次调试费 12 美元。",
+      "小提琴租了 6 天。",
+      "长笛共租了 9 天。",
+      "算上调试费，仅小提琴的租赁一项共花了多少美元？"
+    ],
+    "answer": "USD 54",
+    "needed": "the number of days the violin was rented",
+    "needed_zh": "小提琴的租赁天数",
+    "math": "7 * 6 + 12 = 54"
+  },
+  {
+    "id": "theatre",
+    "en": [
+      "A theatre has 48 balcony seats. Each balcony ticket costs USD 8. The box office sold tickets for two performances with no discounts or refunds.",
+      "For the first show, 13 balcony seats went unsold.",
+      "For the second show, 17 balcony seats went unsold.",
+      "How much balcony ticket revenue did the first show bring in?"
+    ],
+    "zh": [
+      "一家剧院的楼座共有 48 个座位，每张楼座票售价 8 美元。售票处为两场演出售票，没有折扣或退票。",
+      "第一场有 13 张楼座票没卖出去。",
+      "第二场有 17 张楼座票没卖出去。",
+      "第一场演出的楼座票一共卖了多少美元？"
+    ],
+    "answer": "USD 280",
+    "needed": "the number of unsold balcony seats at the first show",
+    "needed_zh": "第一场未售出的楼座票数",
+    "math": "(48 - 13) * 8 = 280"
+  },
+  {
+    "id": "training",
+    "en": [
+      "Two teams booked separate training workshops. The first team's workshop cost USD 360 in total. Each team split its own cost equally among its members.",
+      "The first team had 12 members.",
+      "The second team had 15 members.",
+      "How much did each member of the first team pay?"
+    ],
+    "zh": [
+      "两个小组分别报名参加培训。第一组的培训费总共是 360 美元。各组的费用由本组全体成员均摊。",
+      "第一组有 12 人。",
+      "第二组有 15 人。",
+      "第一组每人支付了多少美元？"
+    ],
+    "answer": "USD 30",
+    "needed": "the number of members in the first team",
+    "needed_zh": "第一组的总人数",
+    "math": "360 / 12 = 30"
+  },
+  {
+    "id": "greenhouse",
+    "en": [
+      "A greenhouse set aside USD 250 for tomato seedlings and a separate budget for pepper seedlings. Each tomato seedling cost USD 3.",
+      "We bought 46 tomato seedlings.",
+      "We bought 38 pepper seedlings.",
+      "How much of the tomato seedling budget was left after the purchase?"
+    ],
+    "zh": [
+      "温室为购买番茄苗预留了 250 美元，购买辣椒苗的预算另算。每株番茄苗售价 3 美元。",
+      "我们买了 46 株番茄苗。",
+      "我们买了 38 株辣椒苗。",
+      "买完番茄苗后，这项预算还剩多少美元？"
+    ],
+    "answer": "USD 112",
+    "needed": "the number of tomato seedlings purchased",
+    "needed_zh": "购入的番茄苗株数",
+    "math": "250 - 46 * 3 = 112"
+  },
+  {
+    "id": "furniture",
+    "en": [
+      "A repair shop charged USD 135 to restore my desk. I paid a deposit on the desk and a separate deposit on a chair. I have made no other payments.",
+      "The desk deposit was USD 52.",
+      "The chair deposit was USD 26.",
+      "How much do I still owe for the desk repair?"
+    ],
+    "zh": [
+      "维修店修复我的书桌共收费 135 美元。我分别为书桌和木椅付了预付款，之后还没付过其他款项。",
+      "书桌的预付款是 52 美元。",
+      "木椅的预付款是 26 美元。",
+      "修书桌的钱还有多少美元没付？"
+    ],
+    "answer": "USD 83",
+    "needed": "the deposit paid for the desk repair",
+    "needed_zh": "书桌维修的预付款金额",
+    "math": "135 - 52 = 83"
+  },
+  {
+    "id": "recycling",
+    "en": [
+      "A recycling centre paid USD 4 per kilogram of copper and USD 2 per kilogram of aluminium. I delivered both metals.",
+      "I delivered 18 kilograms of copper.",
+      "I delivered 23 kilograms of aluminium.",
+      "How much did the centre pay me for the copper alone?"
+    ],
+    "zh": [
+      "回收站收购废铜的价格为每千克 4 美元，收购废铝的价格为每千克 2 美元。我卖了这两种金属。",
+      "我卖了 18 千克废铜。",
+      "我卖了 23 千克废铝。",
+      "仅卖废铜，我拿到了多少美元？"
+    ],
+    "answer": "USD 72",
+    "needed": "the weight of copper delivered in kilograms",
+    "needed_zh": "卖出的废铜重量（千克）",
+    "math": "18 * 4 = 72"
+  },
+  {
+    "id": "shuttle",
+    "en": [
+      "A shuttle operator sets aside 20% of each route's daily fares for maintenance. Today the airport and campus routes both ran.",
+      "The airport route collected USD 450.",
+      "The campus route collected USD 380.",
+      "How much did the operator set aside from the airport route today?"
+    ],
+    "zh": [
+      "班车公司每天从各线路的票款中分别提取 20% 作为维护费。今天机场线和校园线都在运营。",
+      "机场线收了 450 美元票款。",
+      "校园线收了 380 美元票款。",
+      "今天公司从机场线的票款中提取了多少美元维护费？"
+    ],
+    "answer": "USD 90",
+    "needed": "today's total fares on the airport route",
+    "needed_zh": "今天机场线的票款总额",
+    "math": "450 * 0.20 = 90"
+  }
+]

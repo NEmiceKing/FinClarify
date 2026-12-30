@@ -1,0 +1,13 @@
+{
+  "data/v0.7/fresh.json": "13b4839f9af293deac30578c898bc0e5cb6a0ec78f019484f9ea152bddbafdbb",
+  "data/v0.7/prompts.jsonl": "51768dcb7e30a8c9cc2f4e65ed0eb90fdfcb9233cf035987b0de9d38a3e379d6",
+  "data/v0.7/key.jsonl": "8e08aa5ecd9ac601ded2c6a78222501bca29731bf1b5fe3b1e8fe1eb671b1167",
+  "results/v0.7/PROTOCOL.md": "d9e720879c4841b46c612a887ad68a9c901d586bbec985c1fedd24faf784a98e",
+  "REVIEW.md": "d79bcd5e9387a6e3bd4cdfa22c975e37df2a5e976357b33556a986c585937974",
+  "protocol.py": "960d484166fe610604659636f56a2c52513b9c103828bb92c470621ea83d826a",
+  "intervene.py": "e870f1acd40c456dd02852521473e88292dc59ad9efc4813a1f3516e67f32542",
+  "results/v0.6/calibration.csv": "5671ee754abd4732f421d0eeb3828c8da4820185cf885cae6ed9520bdd2e1df4",
+  "results/v0.6/calibration.npy": "a2b4d7c5c790d4fb8f69e08aab2fd811f61430431625b79d6cad950fac04a4dc",
+  "results/v0.4/hidden.npy": "09b9f89841fe30abd0a75ef5a7aae5b14106e0fd8de192cb943cbe79c23e4a0f",
+  "analyze_states.py": "9380cfb5ecae85f7a9c437c57ebdc3228f11b8d8d04bcba981f5c66933a948d5"
+}
