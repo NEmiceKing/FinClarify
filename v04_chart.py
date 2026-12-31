@@ -20,7 +20,7 @@ class StudyFigure(Figure):
             '<g font-family="Arial, Helvetica, sans-serif">',
         ]
         self.text(28, 39, title, 25, INK, "start", 700)
-        self.text(WIDTH - 28, 37, "Qwen2.5 1.5B  /  FinClarify v0.4", 15, MUTED, "end", 600)
+        self.text(WIDTH - 28, 37, "Qwen2.5 1.5B  /  LLM Clarify v0.4", 15, MUTED, "end", 600)
 
 
 class ProbeFigure(StudyFigure):

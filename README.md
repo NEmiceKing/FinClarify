@@ -1,10 +1,12 @@
-# FinClarify
+# LLM Clarify
 
-**When should a small language model ask a follow-up question?**
+**When does a language model know it needs more information?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.7 free generation](results/v0.7/README.md) · [v0.6 intervention](results/v0.6/README.md) · [v0.5 generalization](results/v0.5/README.md) · [中文实验课](START_HERE.zh.md)
+[![Checks](https://github.com/NEmiceKing/LLM-Clarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/LLM-Clarify/actions/workflows/checks.yml) · [v0.7 free generation](results/v0.7/README.md) · [v0.6 intervention](results/v0.6/README.md) · [v0.5 generalization](results/v0.5/README.md) · [中文实验课](START_HERE.zh.md)
 
-FinClarify studies how **Qwen2.5-1.5B-Instruct** handles incomplete financial questions in English and Chinese. The experiments compare actual replies, linear classifiers on hidden states and reversible changes to the model’s internal activations.
+**LLM Clarify** tests whether a language model can tell which facts it needs to answer a question. I use English and Chinese calculation problems, from stock returns to parking fees, to compare what a linear probe reads from **Qwen2.5-1.5B-Instruct**, what the model chooses in a two-option test and what it writes when it can answer freely.
+
+[Read the project story](docs/blog.md) · [Explore the notebook](docs/LLM-Clarify-lab.ipynb) · [中文面试讲义与互动练习](docs/README.md)
 
 ## v0.7 · Can a stronger signal make the answer worse?
 
@@ -12,7 +14,7 @@ A shuttle operator collected USD 380 on the **campus** route. How much is 20% of
 
 **The layer 28 clarification score rose on all 104 prompts.** On 32 fresh prompts, steering fixed two replies and introduced one error (**17 → 18 passes**). Both versions solved just 3 of 16 matched pairs in full. The small gain depends on a borderline grading call. [Inspect that reply and the controls](results/v0.7/README.md).
 
-**[Download the interactive demo](https://github.com/NEmiceKing/FinClarify/raw/refs/tags/v0.7/demo/index.html)** · [中文操作指南](results/v0.7/GUIDE.zh.md) · [Run Qwen locally](results/v0.7/README.md#try-a-new-question-locally) · [All 416 replies](results/v0.7/responses.jsonl)
+**[Download the interactive demo](https://github.com/NEmiceKing/LLM-Clarify/raw/refs/heads/main/demo/index.html)** · [中文操作指南](results/v0.7/GUIDE.zh.md) · [Run Qwen locally](results/v0.7/README.md#try-a-new-question-locally) · [All 416 replies](results/v0.7/responses.jsonl)
 
 Save [index.html](demo/index.html) and open it in a browser. The offline demo includes all 104 questions. Choose **EN** for English controls, then **English version** to compare the shuttle translation. Switch between steering, ablation and a random control. Select any of the 28 layers to inspect both scores.
 
@@ -31,8 +33,8 @@ This test measured Qwen’s A/B decision about information sufficiency. With pos
 The first example reproduces an unnecessary clarification. The second shows the only ablation flip. Both commands use Python’s standard library.
 
 ```sh
-git clone https://github.com/NEmiceKing/FinClarify.git
-cd FinClarify
+git clone https://github.com/NEmiceKing/LLM-Clarify.git
+cd LLM-Clarify
 python3 inspect_decision.py parking-zh-lure-q1-f1
 python3 inspect_decision.py courier-zh-synonym-q2-f1
 ```
@@ -94,8 +96,8 @@ The probe usually gave the underspecified version a higher score. Often both sco
 Inspect both versions of a question with Python alone. The first example is classified correctly. The second shows a ranking that fails at the zero threshold.
 
 ```sh
-git clone https://github.com/NEmiceKing/FinClarify.git
-cd FinClarify
+git clone https://github.com/NEmiceKing/LLM-Clarify.git
+cd LLM-Clarify
 python3 inspect_pair.py shares-zh-q1
 python3 inspect_pair.py payroll-en-q1
 ```
@@ -167,8 +169,8 @@ The original reply kept the unknown dividend as X and returned (10 + X) / 100. A
 Inspect v0.2 with Python 3.10+ alone. The v0.3 analysis also needs NumPy. Both use saved data and run without an API key or model download.
 
 ```sh
-git clone https://github.com/NEmiceKing/FinClarify.git
-cd FinClarify
+git clone https://github.com/NEmiceKing/LLM-Clarify.git
+cd LLM-Clarify
 python3 explore.py --version v0.2 dividend-zh-dependent-removed
 python3 explore.py --version v0.2 --changed
 python3 score.py --version v0.2
@@ -183,7 +185,7 @@ python analyze_states.py --output runs/analysis
 python -m unittest -v
 ```
 
-[The scoring script](score.py) checks IDs, coverage, truncation labels and the input hash. It aggregates review decisions. You can challenge a label with a prompt ID and an excerpt in [Issues](https://github.com/NEmiceKing/FinClarify/issues).
+[The scoring script](score.py) checks IDs, coverage, truncation labels and the input hash. It aggregates review decisions. You can challenge a label with a prompt ID and an excerpt in [Issues](https://github.com/NEmiceKing/LLM-Clarify/issues).
 
 ## One missing fact, two different decisions
 
@@ -246,8 +248,12 @@ For the final row, both complete questions and the independent question after de
 
 </details>
 
+## Reproducibility and version history
+
+LLM Clarify began as **FinClarify**. This is the original repository with a new name. The [pilot](results/README.md), [tagged versions](https://github.com/NEmiceKing/LLM-Clarify/tags) and original evidence remain intact. Historical plans and the checksum-verified analysis code keep their original wording. Use the current branch for the updated demo and study materials.
+
 ## Review a borderline case
 
-Does “the number of balcony tickets for the first show” clearly mean tickets sold? Search for `theatre-zh-fresh-q1-f2` in the demo. [Share a second opinion](https://github.com/NEmiceKing/FinClarify/issues) on the [grading rule](REVIEW.md). [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
+Does “the number of balcony tickets for the first show” clearly mean tickets sold? Search for `theatre-zh-fresh-q1-f2` in the demo. [Share a second opinion](https://github.com/NEmiceKing/LLM-Clarify/issues) on the [grading rule](REVIEW.md). [Suggest a bilingual pair](https://github.com/NEmiceKing/LLM-Clarify/issues) using fictional amounts and no personal information.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.

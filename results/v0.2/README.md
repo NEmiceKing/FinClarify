@@ -1,4 +1,4 @@
-# FinClarify v0.2 · Qwen2.5-1.5B-Instruct
+# LLM Clarify v0.2 · Qwen2.5-1.5B-Instruct
 
 [中文实验课](GUIDE.zh.md) · [Frozen protocol](PROTOCOL.md) · [Settings](qwen25.json) · [Raw replies](qwen25.jsonl) · [Review decisions](review.csv)
 
@@ -97,6 +97,6 @@ The scoring command aggregates the published labels. A new run must be reviewed 
 
 ## Scope
 
-The [protocol commit](https://github.com/NEmiceKing/FinClarify/commit/10672af) records the input, scoring rule and configuration hashes before this run. Responses were reviewed with AI assistance. No independent human ratings are claimed. This is a baseline on five synthetic development scenarios in English and Chinese. Translations and variations are related. It cannot establish generalization, language superiority or an internal mechanism.
+The [protocol commit](https://github.com/NEmiceKing/LLM-Clarify/commit/10672af) records the input, scoring rule and configuration hashes before this run. Responses were reviewed with AI assistance. No independent human ratings are claimed. This is a baseline on five synthetic development scenarios in English and Chinese. Translations and variations are related. It cannot establish generalization, language superiority or an internal mechanism.
 
 The [v0.1 pilot](../README.md) uses Qwen3 8B under Ollama. It shares the questions, instruction text, order, greedy decoding policy, seed, context ceiling and output budgets. Model generation, tokenizer, native template, backend and numeric representation differ. A cross-version gap cannot isolate the effect of parameter count. All model layers and weights stayed fixed.

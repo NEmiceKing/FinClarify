@@ -1,4 +1,6 @@
-# FinClarify 实验入门
+# LLM Clarify 实验入门
+
+从股票收益到停车费，LLM Clarify 用中英文配对题研究模型能否判断哪些信息是解题必需的。可以先看[项目博客](docs/blog.md)，再打开[互动讲义和可运行的 Notebook](docs/README.md)。各版本实验记录、原始回答和隐藏向量保持不变。
 
 **最新实验 [v0.7 · 自由生成验证和交互式 Demo](results/v0.7/GUIDE.zh.md)**。打开 [离线回放](demo/index.html)，先看班车票款题，再点题目下方的“英文版”。同一项干预让中文版改对、英文版改错。已有本地 Qwen 时，运行 `python serve_demo.py --live` 就能输入自己的题目。
 
@@ -17,14 +19,14 @@
 第一次在新电脑上运行以下命令。已有本地仓库时，从进入项目目录开始。已有 `.venv` 时，直接激活它。
 
 ```bash
-git clone https://github.com/NEmiceKing/FinClarify.git
-cd FinClarify
+git clone https://github.com/NEmiceKing/LLM-Clarify.git
+cd LLM-Clarify
 python3 -m venv .venv
 source .venv/bin/activate
 python -c 'import sys; print(sys.executable)'
 ```
 
-输出路径中应有 `FinClarify/.venv/bin/python`。以后每次打开新终端，进入项目目录后重新执行 `source .venv/bin/activate`。用 `deactivate` 退出。项目依赖只会安装在这个虚拟环境中。
+输出路径中应有 `LLM-Clarify/.venv/bin/python`。以后每次打开新终端，进入项目目录后重新执行 `source .venv/bin/activate`。用 `deactivate` 退出。项目依赖只会安装在这个虚拟环境中。
 
 ## 2　先算一道题
 
@@ -107,4 +109,4 @@ python score.py
 
 **读懂两张表**　第一张表把 256 个 token 之内没答完的情况单独列为截断。第二张只替换这 8 条回答，其他 72 条保持不变。两组的排名翻转了。想想为什么单看第一张表会把“表达更简短”和“判断更准确”混在一起。
 
-**自己动手**　打开[评分规则](REVIEW.md)，再运行 `python explore.py dividend-en-dependent-removed`。回答把“一次现金股息”当成了“一美元股息”。在 [评分记录](results/review.csv) 中找到这一行，写下你选择的标签及原因。想讨论时可以在 [Issues](https://github.com/NEmiceKing/FinClarify/issues) 提交题号、引用原文和建议规则，勿填写私人账户数据。
+**自己动手**　打开[评分规则](REVIEW.md)，再运行 `python explore.py dividend-en-dependent-removed`。回答把“一次现金股息”当成了“一美元股息”。在 [评分记录](results/review.csv) 中找到这一行，写下你选择的标签及原因。想讨论时可以在 [Issues](https://github.com/NEmiceKing/LLM-Clarify/issues) 提交题号、引用原文和建议规则，勿填写私人账户数据。

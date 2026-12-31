@@ -5,7 +5,7 @@
 ## 1　先读三道题
 
 ```bash
-cd "$HOME/Desktop/Quantitative Finance/FinClarify"
+cd "$HOME/Desktop/Quantitative Finance/LLM-Clarify"
 source .venv/bin/activate
 grep -E 'parking-zh-.*-q1-f1' data/v0.5/prompts.jsonl
 ```

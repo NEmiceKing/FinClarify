@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 565" role="img">
-<title>Layer 18 · Steering and ablation · FinClarify v0.6 · Qwen2.5 1.5B</title>
+<title>Layer 18 · Steering and ablation · LLM Clarify v0.6 · Qwen2.5 1.5B</title>
 <desc>Balanced accuracy and counts of corrected and newly incorrect decisions, relative to the unmodified model. The three styles are pooled.</desc>
 <rect width="1080" height="565" rx="14" fill="#f8fafc"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="28.00" y="40.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Layer 18 · Steering and ablation</text>
-<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.6</text>
+<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  LLM Clarify v0.6</text>
 <line x1="30.00" y1="71.00" x2="64.00" y2="71.00" stroke="#496079" stroke-width="1.6" stroke-dasharray="6 5"/>
 <text x="77.00" y="77.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">No intervention  51.0%</text>
 <text x="1052.00" y="77.00" text-anchor="end" font-size="16" font-weight="600" fill="#496079">All wordings combined</text>

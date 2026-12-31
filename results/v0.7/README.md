@@ -1,6 +1,6 @@
 # Does a stronger clarification signal lead to better answers?
 
-[Download offline demo](https://github.com/NEmiceKing/FinClarify/raw/refs/tags/v0.7/demo/index.html) · [中文分步教程](GUIDE.zh.md) · [Locked protocol](PROTOCOL.md) · [Raw replies](responses.jsonl) · [Both reviews](review.csv) · [Per-item signals](signals.csv)
+[Download offline demo](https://github.com/NEmiceKing/LLM-Clarify/raw/refs/heads/main/demo/index.html) · [中文分步教程](GUIDE.zh.md) · [Locked protocol](PROTOCOL.md) · [Raw replies](responses.jsonl) · [Both reviews](review.csv) · [Per-item signals](signals.csv)
 
 **Steering raised the layer 28 probe score on all 104 questions.** On the 32 fresh questions, Qwen2.5-1.5B-Instruct corrected two replies and spoiled one. Just 3 of the 16 pairs passed on both facts, with or without steering. The evidence for better replies is weak.
 

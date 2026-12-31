@@ -26,7 +26,7 @@ class Figure:
             '<g font-family="Arial, Helvetica, sans-serif">',
         ]
         self.text(28, 39, title, 25, INK, "start", 700)
-        self.text(WIDTH - 28, 37, "Qwen2.5 1.5B  /  FinClarify v0.3", 15, MUTED, "end", 600)
+        self.text(WIDTH - 28, 37, "Qwen2.5 1.5B  /  LLM Clarify v0.3", 15, MUTED, "end", 600)
 
     def text(self, x, y, value, size=15, color=MUTED, anchor="middle", weight=400):
         self.elements.append(f'<text x="{x:.2f}" y="{y:.2f}" text-anchor="{anchor}" '

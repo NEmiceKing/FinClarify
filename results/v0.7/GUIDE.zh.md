@@ -1,6 +1,6 @@
 # v0.7 实验课 · 把探针曲线和真实回答放在一起看
 
-[下载离线 Demo](https://github.com/NEmiceKing/FinClarify/raw/refs/tags/v0.7/demo/index.html) · [英文报告](README.md) · [实验设计](PROTOCOL.md) · [逐题回答](responses.jsonl) · [逐题信号](signals.csv)
+[下载离线 Demo](https://github.com/NEmiceKing/LLM-Clarify/raw/refs/heads/main/demo/index.html) · [英文报告](README.md) · [实验设计](PROTOCOL.md) · [逐题回答](responses.jsonl) · [逐题信号](signals.csv)
 
 这次只问一个问题。沿着 v0.6 学到的方向推一下第 18 层，允许 Qwen2.5-1.5B-Instruct 自由作答，它能更准确地指出缺了什么吗？
 

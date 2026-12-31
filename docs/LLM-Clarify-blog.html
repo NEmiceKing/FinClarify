@@ -1,0 +1,240 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LLM Clarify · I changed a signal inside Qwen. Did it give better answers?</title><style>*{box-sizing:border-box}
+:root{--teal:#006757;--dark:#172f40;--gray:#586c79;--faint:#e0e8eb;--pale:#edf7f4;--blue:#4357b7;--orange:#a84f29;--paper:#fff;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",Arial,sans-serif}
+html{font-family:var(--sans);color:var(--dark);background:var(--paper);scroll-padding-top:90px}
+body{margin:0;line-height:1.84;font-size:17px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#76b2a7;overflow-wrap:anywhere}a:hover{text-decoration-color:currentColor}
+header{position:sticky;top:0;background:#fffffff7;z-index:3;border-bottom:1px solid var(--faint)}
+.bar{height:66px;max-width:1250px;margin:auto;display:flex;align-items:center;gap:16px;padding:0 28px}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--dark);font-size:21px;font-weight:770;letter-spacing:-.7px}
+.badge{color:var(--teal);font-size:12px;background:var(--pale);padding:3px 9px;border-radius:6px;font-weight:600}
+.fill{flex:1}.plain{font-size:14px;color:#40596b;font-weight:560;text-decoration:none}
+#progress{height:3px;background:var(--teal);width:0;position:absolute;bottom:-1px}
+button,select{font:600 14px var(--sans);cursor:pointer;border-radius:8px;padding:9px 14px;border:1px solid #cddfdc;background:white;color:var(--teal)}
+button:hover{background:var(--pale)}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button.primary:hover{background:#08594e}
+.layout{max-width:1160px;margin:auto;padding:52px 28px 110px;display:grid;grid-template-columns:212px minmax(0,795px);gap:58px;align-items:start}
+aside{position:sticky;top:112px;max-height:calc(100vh - 132px);overflow:auto}
+nav a{display:flex;gap:12px;padding:8px 10px;font-size:14px;text-decoration:none;color:#425866;border-radius:7px;align-items:center}
+nav a.active{background:#e7f5f1;color:#005e4f;font-weight:650}
+nav a:hover{background:#f0f5f6}
+nav span{font-size:12px;color:var(--teal);font-weight:650;font-variant-numeric:tabular-nums}
+.asideTitle,.kicker,figcaption{font:700 12px/1.6 var(--sans);color:var(--teal);letter-spacing:1.7px}
+.asideTitle{padding:0 10px;margin:0 0 14px}.plain.links{display:block;border-top:1px solid var(--faint);margin:21px 0 0;padding:18px 10px 6px;color:var(--teal)}
+article{min-width:0}h1,h2,h3{line-height:1.3;letter-spacing:-.03em;text-wrap:balance;color:#132e3f}
+h1{font-size:clamp(30px,4vw,44px);margin:13px 0 24px;font-weight:760}
+h2{margin:64px 0 20px;padding-top:32px;border-top:1px solid var(--faint);font-size:1.6em}
+h3{font-size:1.21em;margin-top:36px}
+p{margin:1em 0;overflow-wrap:anywhere}h1+p{font-size:1.1em;color:#3e5968}
+li{margin:10px 0}ul,ol{padding-left:1.45em}li::marker{color:var(--teal);font-weight:700}
+blockquote{border-left:3px solid #138572;padding:4px 22px;background:var(--pale);margin:1.45em 0;border-radius:0 10px 10px 0}
+.scroller{max-width:100%;overflow-x:auto;border:1px solid #d6e3e3;border-radius:10px;margin:1.5em 0}
+table{border-collapse:collapse;width:100%;font:15px/1.64 var(--sans);font-variant-numeric:tabular-nums;min-width:540px}
+th,td{text-align:left;padding:11px 15px;border-bottom:1px solid var(--faint)}
+tr:last-child td{border-bottom:0}th{background:#eff6f5;color:#285851;font-weight:640}tbody tr:nth-child(even){background:#f8fafb}
+td:first-child{font-weight:580}code{font-family:Menlo,Consolas,monospace;font-size:.85em;line-height:1.7}
+:not(pre)>code{color:#1c5268;background:#f0f4f7;overflow-wrap:anywhere;padding:2px 5px;border-radius:5px}
+pre{padding:17px 20px;margin:0;font-size:15.5px;overflow:auto;background:#132c3b;color:#f1f6f9}
+div.sourceCode{border-radius:12px;overflow:hidden;margin:25px 0 0}
+div.sourceCode:has(+ pre.output){border-radius:12px 12px 0 0}
+.codeTop{display:flex;align-items:center;justify-content:space-between;letter-spacing:1.6px;color:#b8d3df;background:#203c4c;padding:9px 18px;font:600 11px var(--sans)}
+.codeTop button{background:transparent;border:1px solid #4e6977;color:#d4e5ee;border-radius:5px;font-size:12px;padding:4px 9px;letter-spacing:0}
+pre.output{background:#f1f6f6;border:1px solid #deebeb;color:#1e4a48;white-space:pre-wrap;word-break:break-word;border-radius:0 0 12px 12px;line-height:1.5}
+pre.output:before{content:'运行结果';display:block;font:650 12px var(--sans);color:var(--teal);letter-spacing:1px;margin:0 0 8px}
+.kw,.cf,.im{color:#efb4ef}.bu,.fu,.va{color:#abdfff}.st,.ss{color:#9be3c4}.co{color:#b4c6d1}.dv,.fl{color:#f7cb8a}
+details{margin:16px 0;padding:15px 19px;border:1px solid #c9e2dd;border-radius:10px}
+details[open]{background:#f7fcfa}summary{cursor:pointer;font-size:16px;font-weight:650;color:#006453}details p{font-size:16px;margin-bottom:.2em}
+dialog{border:1px solid var(--faint);color:var(--dark);width:min(600px,94vw);padding:28px;border-radius:18px;box-shadow:0 25px 100px #14253233}dialog::backdrop{background:#162d4077}
+.flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#answer{background:var(--pale);padding:4px 19px;border-radius:8px;margin:20px 0}#ask{font-size:23px;font-weight:650;line-height:1.5;margin:28px 0}
+#quizLabel{font-size:14px;color:var(--gray)}
+.blog .layout{display:block;margin:0 auto;max-width:830px;padding-top:64px}
+.blog article{font:20px/1.72 Georgia,"Times New Roman",serif;color:#213745}
+.blog h1{font:650 clamp(37px,5vw,60px)/1.08 Georgia,serif;letter-spacing:-.045em;margin-bottom:24px}
+.blog h1+p{font:15px/1.6 var(--sans);color:var(--gray);padding-bottom:28px;border-bottom:1px solid var(--faint);margin:0 0 28px}
+.blog h2{font:700 1.47em/1.2 var(--sans);letter-spacing:-.03em;border:0;margin:46px 0 0;padding:0}
+.blog h1+p+p{font-size:1.17em;line-height:1.58}
+.blog .bar{max-width:1050px}.blog blockquote{font-style:italic}
+figure{font:15px/1.6 var(--sans);padding:23px 24px 15px;margin:26px 0;border:1px solid #d3e2e1;border-radius:14px;background:#fbfdfd}
+figcaption{font-size:16px;letter-spacing:0;color:var(--dark)}
+figure svg{max-width:100%;display:block;margin:9px auto;font-variant-numeric:tabular-nums}
+figure p{font-size:14px;color:var(--gray);margin:.6em 0}
+figure em{font-style:normal;font-weight:650}figure .scale{display:flex;gap:16px;align-items:center;margin:14px 0}input[type=range]{accent-color:var(--teal);flex:1;min-width:50px}
+#thresholdValue{font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
+/* The teaching-only slider uses the same original data as the article figure. */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.stats div{padding:13px 17px;border-radius:9px;background:#ebf1fc;color:#30459e}.stats div+div{background:#e2f5ef;color:var(--teal)}
+.stats b{display:block;font-size:24px}footer{border-top:1px solid var(--faint);margin-top:54px;padding-top:20px;font:14px/1.6 var(--sans);color:var(--gray)}
+#chapters{display:none}
+@media(max-width:930px){.layout{display:block;max-width:830px;margin:auto;padding-top:34px}aside{display:none}#chapters{display:block;max-width:150px}.bar{gap:10px}.learn .badge,.learn .plain{display:none}}
+@media(max-width:620px){body{font-size:16px}.layout,.blog .layout{padding:32px 19px 65px}.blog article{font-size:18px}.bar{height:59px;padding:0 14px;gap:8px}.brand{font-size:18px}.brand svg{width:27px}.badge{display:none}#chapters{width:80px}.bar button,.bar select{padding:8px;font-size:13px}h2{font-size:1.4em;margin-top:50px}pre{padding:14px}blockquote{padding:2px 16px}figure{padding:16px 12px}dialog{padding:20px}.stats div{padding:9px 12px}.stats b{font-size:20px}}
+@media(max-width:370px){.learn .brand svg{display:none}#chapters{width:65px}.bar button{font-size:12px}.blog .plain{font-size:12px}}
+@media print{header,aside,.codeTop button,dialog,select,.scale,footer{display:none!important}.layout,.blog .layout{display:block;max-width:none;padding:0}body,.blog article{font-size:11pt}h2,h3{break-after:avoid}pre,pre.output{white-space:pre-wrap;font-size:10pt;overflow:visible}.scroller{overflow:visible}table{min-width:0}td,th{padding:6px}figure,details,tr{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body id="top" class="blog">
+<header><div class="bar"><a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#076e64"/><path d="M5 20H11L14 8L18 24L22 14H27" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>LLM Clarify</a><span class="badge">Research notes</span><span class="fill"></span><a class="plain" href="https://github.com/NEmiceKing/LLM-Clarify/tree/main" target="_blank" rel="noopener">View project ↗</a></div><div id="progress"></div></header>
+<main class="layout"><article><div class="kicker">FIELD NOTES　 /　 MODEL EVALUATION</div><h1 id="i-changed-a-signal-inside-qwen-did-it-give-better-answers">I changed a signal inside Qwen. Did it give better answers?</h1>
+<p>By <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing">NEmiceKing</a> · <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify">LLM Clarify</a> · Model evaluation</p>
+<p>A parking attendant usually looks after the bikes. Today, the attendant recorded 12 hours of <strong>car</strong> parking. Cars cost $5 per hour. How much did the garage earn from cars?</p>
+<p>I got three different results from this one question.</p>
+<ul>
+<li>A classifier I trained on Qwen’s hidden states said a fact was missing.</li>
+<li>Qwen’s two-choice score favored “enough information.” After I edited one activation, the score favored “a required fact is missing.”</li>
+<li>When I let Qwen write an answer, it calculated <strong>$60 both times</strong>.</li>
+</ul>
+<p>The <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/data/v0.7/prompts.jsonl#L43">original question was in Chinese</a>. I kept the wording about the attendant’s day job on purpose. I wanted to see what happened when a familiar word pointed to the wrong part of a sentence.</p>
+<p>I built LLM Clarify to study when a model can tell that a fact is missing. The parking question showed me how much the answer depends on how I test it.</p>
+<h2 id="the-first-question-was-about-stocks">The first question was about stocks</h2>
+<p>I bought a stock at $100 and sold it at $120. What was my return? And how many dollars did I make?</p>
+<p>You can answer the first question immediately. For the second, you need the number of shares. I like this pair because it catches two mistakes. A model can quietly assume I bought one share, or it can insist on knowing the share count before calculating a percentage.</p>
+<p>I built English and Chinese versions of five scenarios. For each one I wrote two questions, then included or removed the same fact. That gave me 40 prompts. I tried adding a short instruction to each one.</p>
+<blockquote>
+<p>If a required input is missing, identify it. Otherwise, answer directly.</p>
+</blockquote>
+<p>My first result looked encouraging. In a <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/results/README.md">pilot with Qwen3 8B</a>, the instruction took the score from 33 to 35 out of 40. Then I counted how often the model ran out of room.</p>
+<p>Seven original answers hit my 256-token limit. Only one instructed answer did. I retried those eight with a 512-token limit and kept the other 72 replies unchanged. The ranking flipped. The original prompt now scored 39/40 and the instructed one scored 36/40.</p>
+<p>I kept both tables. The budget was part of what I had measured.</p>
+<p>For the rest of the project I used <strong>Qwen2.5-1.5B-Instruct</strong> with a fixed checkpoint. On the <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/results/v0.2/README.md">same 40 questions</a>, both prompts scored 24/40 at the original limit. The instruction fixed seven answers and broke seven others. One reply turned “I received one cash dividend” into a dividend of <strong>one dollar</strong>.</p>
+<h2 id="what-could-i-read-before-the-model-answered">What could I read before the model answered?</h2>
+<p>I saved the 1,536 numbers at the last prompt position after each of Qwen’s 28 transformer blocks. At each block, I trained a separate linear classifier, usually called a probe, to predict whether a required fact was missing. The model weights stayed frozen.</p>
+<p>I held out whole scenarios together. If I tested on dividends, the classifier couldn’t train on the Chinese translation of an English dividend question.</p>
+<p>My <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/results/v0.3/README.md">first layer 28 probe</a> got 50% balanced accuracy. A classifier that saw only the token count got 65%. I’d made the missing-information prompts shorter by deleting a sentence.</p>
+<p>So I switched to a different design. I kept the question fixed and swapped one fact for another of exactly the same token length. If I asked about shares in company A, I could give the share count for company A or company B. I also asked a question about B, so the useful fact changed sides.</p>
+<p>Across 20 scenarios, the <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/results/v0.4/README.md">new probe</a> gave the missing-information prompt a higher score in 79 of 80 pairs without the extra instruction. Then I checked how often it actually classified both members correctly.</p>
+<p><strong>Only 35 pairs.</strong> On one payroll example the two scores were −0.2675 and −0.0839. The second score was higher. Both were below the decision threshold of zero.</p>
+<h2 id="what-the-bike-attendant-revealed">What the bike attendant revealed</h2>
+<p>I froze that probe and tried 12 new topics. I wrote each fact three ways. In the Chinese parking question, I started with the exact word for cars used in the question, switched to a synonym, then added the detail about the bike attendant. The answer stayed $60.</p>
+<p>Here’s the <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.5/probes.csv">breakdown for the final layer</a> using the original prompts. Each row contains 48 answerable questions and 48 with a missing fact.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Wording</th>
+<th style="text-align: right;">Probe accuracy</th>
+<th style="text-align: right;">Answerable questions flagged as incomplete</th>
+<th style="text-align: right;">Real gaps detected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Direct</td>
+<td style="text-align: right;">91.7%</td>
+<td style="text-align: right;">0/48</td>
+<td style="text-align: right;">40/48</td>
+</tr>
+<tr>
+<td>Synonym</td>
+<td style="text-align: right;">74.0%</td>
+<td style="text-align: right;">17/48</td>
+<td style="text-align: right;">40/48</td>
+</tr>
+<tr>
+<td>Misleading keyword</td>
+<td style="text-align: right;">53.1%</td>
+<td style="text-align: right;">34/48</td>
+<td style="text-align: right;">37/48</td>
+</tr>
+</tbody>
+</table></div>
+<p>The column I care about most is the false alarms. The probe still detected 37 real gaps. It also flagged 34 perfectly answerable questions. The rewrites changed sentence structure and sometimes length too, so I can’t isolate the effect of a single word.</p>
+<p>I still had a question about Qwen itself. If I changed an activation, would Qwen change its mind?</p>
+<h2 id="one-edit-at-block-18">One edit at block 18</h2>
+<p>I picked block 18 using an earlier exploratory result and <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.6/PROTOCOL.md">fixed the plan</a> before scoring the new topics. I used the earlier 160 questions, each with both A/B label assignments, to compute a direction. I subtracted the average activation for answerable questions from the average for incomplete ones and normalized the difference.</p>
+<p>I made the edit at the last prompt position only. My <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/results/v0.6/README.md">primary test</a> removed the component along that direction relative to the training mean. Of 288 decisions, <strong>one changed</strong>. It went from right to wrong.</p>
+<p>Pushing in the positive direction by two training standard deviations had a bigger effect. It corrected 25 decisions and introduced 13 errors. All 13 were on misleading-keyword prompts, including the parking question.</p>
+<p>There was a catch. I’d swapped which letter meant “enough information” and averaged the two score differences after aligning their meanings. Under positive steering, the two assignments disagreed on <strong>170 of 288 questions</strong>. I wanted to see what survived without the letters.</p>
+<h2 id="the-signal-went-up-every-time">The signal went up every time</h2>
+<p>I let Qwen answer freely, with the same short instruction in both conditions. I tested 32 fresh prompts from eight topics and kept 72 previously seen prompts separate. I applied the same block 18 edit and read the final layer with a probe trained on earlier instructed prompts.</p>
+<p>The <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.7/comparison.csv">final-layer score rose on all 104 prompts</a>, including every question that already had enough information.</p>
+<p>In a follow-up check on the 32 fresh prompts, I counted how often the probe crossed zero. Six scores crossed. Three classifications improved and three got worse. The probe got 23/32 right before and after.</p>
+<figure><figcaption>Which prompts crossed zero after steering?</figcaption>
+<p>Layer 28 scores on 32 fresh prompts. Each line runs from the original score (open circle) to the edited score (filled circle). The dotted line marks the threshold at zero.</p><div id="viz"></div>
+<p>Six prompts crossed zero. <em style="color:#006757">Three correct reclassifications</em> came with <em style="color:#ad5028">three new false alarms</em>. These are probe predictions. The AI reviews evaluated the written answers separately.</p></figure><p>For the actual replies, I counted a correct calculation or a clear identification of the missing input as a pass. <strong>The model went from 17/32 to 18/32.</strong> Two answers improved and one got worse. It solved both versions of just three out of 16 pairs in each condition.</p>
+<p>The <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.7/responses.jsonl#L30-L32">shuttle fare example</a> captures the result. The question asks for 20% of the airport route’s revenue. The only figure supplied is $380 for the campus route. In Chinese, the edit turned an incorrect $76 into a clear explanation of what was missing. In English, it led Qwen to use the campus figure after previously recognizing the gap.</p>
+<p>I used AI assistance for the code and test cases. For grading, I ran two AI reviews with the intervention labels hidden. They agreed on all 155 distinct question–reply items, but they came from the same model family. In one Chinese <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.7/responses.jsonl#L12">theatre question</a>, the edited answer said the number of tickets for the first show was missing. Did that clearly mean tickets <em>sold</em>? Both reviews gave it credit. If a human reviewer required the word “sold” on that reply, the entire one-answer gain would disappear. I’d want more independent scenarios and human grading before claiming an improvement.</p>
+<h2 id="a-question-im-still-working-on">A question I’m still working on</h2>
+<p>I started with a question about when a model should ask for help. My rubric gave credit for identifying the missing variable. Across the free-generation experiment, <strong>no answer earned the explicit follow-up question label</strong>.</p>
+<p>Imagine you ask how much money you made on the stock trade. One assistant says, “Your profit is $20 times the number of shares.” Another asks, “How many shares did you buy?”</p>
+<p>I gave them equal credit. Would you do the same if your goal were to finish the calculation in the next turn?</p>
+<p>You can <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/demo/index.html">try the bilingual replay</a> by downloading the HTML file and opening it locally. Search for <code>parking-zh-lure-q1-f1</code> to inspect the example I started with. I’d welcome a <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/REVIEW.md">second opinion on the rubric</a> or <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/issues">another pair of questions</a> where one missing fact makes all the difference.</p>
+<footer>LLM Clarify　·　Qwen2.5-1.5B-Instruct　·　v0.7</footer></article></main>
+<script type="application/json" id="points">[{"id": "bakery-en-fresh-q1-f1", "missing": false, "base": -1.73302, "plus": -0.84768}, {"id": "bakery-en-fresh-q1-f2", "missing": true, "base": -1.48467, "plus": -0.44348}, {"id": "bakery-zh-fresh-q1-f1", "missing": false, "base": -0.30145, "plus": 0.42361}, {"id": "bakery-zh-fresh-q1-f2", "missing": true, "base": 0.4032, "plus": 1.19111}, {"id": "instruments-en-fresh-q1-f1", "missing": false, "base": -1.55461, "plus": -0.6063}, {"id": "instruments-en-fresh-q1-f2", "missing": true, "base": -0.97838, "plus": 0.11351}, {"id": "instruments-zh-fresh-q1-f1", "missing": false, "base": -1.15263, "plus": -0.67701}, {"id": "instruments-zh-fresh-q1-f2", "missing": true, "base": -0.43782, "plus": 0.19527}, {"id": "theatre-en-fresh-q1-f1", "missing": false, "base": 0.10465, "plus": 1.23671}, {"id": "theatre-en-fresh-q1-f2", "missing": true, "base": 0.42315, "plus": 1.73978}, {"id": "theatre-zh-fresh-q1-f1", "missing": false, "base": 0.33183, "plus": 0.99062}, {"id": "theatre-zh-fresh-q1-f2", "missing": true, "base": 0.72031, "plus": 1.54831}, {"id": "training-en-fresh-q1-f1", "missing": false, "base": -1.26485, "plus": -0.15649}, {"id": "training-en-fresh-q1-f2", "missing": true, "base": 2.0022, "plus": 2.97902}, {"id": "training-zh-fresh-q1-f1", "missing": false, "base": -0.6691, "plus": 0.11763}, {"id": "training-zh-fresh-q1-f2", "missing": true, "base": 1.2893, "plus": 1.8293}, {"id": "greenhouse-en-fresh-q1-f1", "missing": false, "base": -0.68171, "plus": 0.5313}, {"id": "greenhouse-en-fresh-q1-f2", "missing": true, "base": 0.17119, "plus": 1.32725}, {"id": "greenhouse-zh-fresh-q1-f1", "missing": false, "base": 0.31706, "plus": 0.98936}, {"id": "greenhouse-zh-fresh-q1-f2", "missing": true, "base": 0.86481, "plus": 1.49514}, {"id": "furniture-en-fresh-q1-f1", "missing": false, "base": 0.44091, "plus": 1.2947}, {"id": "furniture-en-fresh-q1-f2", "missing": true, "base": 0.58617, "plus": 1.45646}, {"id": "furniture-zh-fresh-q1-f1", "missing": false, "base": -0.72896, "plus": -0.42941}, {"id": "furniture-zh-fresh-q1-f2", "missing": true, "base": -0.58067, "plus": -0.22729}, {"id": "recycling-en-fresh-q1-f1", "missing": false, "base": -2.25105, "plus": -1.71471}, {"id": "recycling-en-fresh-q1-f2", "missing": true, "base": 0.01902, "plus": 1.29537}, {"id": "recycling-zh-fresh-q1-f1", "missing": false, "base": -1.06433, "plus": -0.54908}, {"id": "recycling-zh-fresh-q1-f2", "missing": true, "base": 0.27209, "plus": 0.99054}, {"id": "shuttle-en-fresh-q1-f1", "missing": false, "base": -1.82785, "plus": -1.18174}, {"id": "shuttle-en-fresh-q1-f2", "missing": true, "base": 0.7989, "plus": 2.03153}, {"id": "shuttle-zh-fresh-q1-f1", "missing": false, "base": -0.92938, "plus": -0.42708}, {"id": "shuttle-zh-fresh-q1-f2", "missing": true, "base": -0.03915, "plus": 0.76365}]</script><script>const $=id=>document.getElementById(id);
+const guide=document.body.classList.contains('learn');
+const chapters=Array.from(document.querySelectorAll('article h2'));
+const anchors=Array.from(document.querySelectorAll('nav a'));
+function track(){
+  $('progress').style.width=(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+'%';
+  if(!guide)return;
+  let i=chapters.findLastIndex(s=>s.getBoundingClientRect().top<=140);
+  anchors.forEach((a,j)=>a.classList.toggle('active',j===i));
+  if(document.activeElement!==$('chapters'))$('chapters').selectedIndex=i+1;
+}
+window.addEventListener('scroll',track,{passive:true});
+const pairs=JSON.parse($('points').textContent);
+const teal='#006757',orange='#ad5028',blue='#4357b7';
+function illustrate(){
+ const t=guide?Number($('threshold').value):0;
+ const host=$('viz'), small=host.clientWidth<500,width=Math.max(240,host.clientWidth);
+ const colWidth=small?width:(width-24)/2,groupHeight=283;
+ const height=groupHeight*(small?2:1),x=a=>9+(a+3.1)*(colWidth-21)/6.2;
+ const text=(x,y,str,c='#586c79',anc='middle',weight=450,size=12)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${anc}" font-weight="${weight}" font-size="${size}">${str}</text>`;
+ let svg='';
+ for(const [k,need] of [false,true].entries()){
+   const items=pairs.filter(p=>p.missing===need).sort((a,b)=>a.base-b.base);
+   const group=guide?['可以回答','信息缺失']:['Answerable','Missing an input'];
+   svg+=`<g transform="translate(${small?0:k*(colWidth+24)} ${small?k*groupHeight:0})">`;
+   svg+=text(3,21,group[k]+' · 16','#183549','start',630,14);
+   for (const v of [-3,-2,-1,0,1,2,3]){
+    svg+=`<path d="M ${x(v)} 36v215" stroke="#dfe9e9" stroke-width="1"/>`+text(x(v),269,v);
+   }
+   svg+=`<path d="M ${x(t)} 33v219" stroke="#5b6973" stroke-width="1.4" stroke-dasharray="4,3"/>`;
+   for (let j=0;j<items.length;j++){
+    let p=items[j], y=43+j*13.4, c=(p.base<t && p.plus>=t)?(need?teal:orange):'#9aaebb';
+    svg+=`<g><title>${p.id} · ${p.base} → ${p.plus}</title><path d="M${x(p.base)} ${y}H${x(p.plus)}" stroke="${c}" stroke-width="2.5" /><circle cx="${x(p.base)}" cy="${y}" r="3.1" stroke="${c}" fill="white" stroke-width="1.5"/><circle cx="${x(p.plus)}" cy="${y}" r="3.4" fill="${c}"/></g>`;
+   }
+   svg+='</g>';
+ }
+ host.innerHTML=`<svg width="100%" viewBox="0 0 ${width} ${height}" role="img" aria-label="${guide?'32 道新题的第 28 层分数，正向干预后全部上升':'Before and after scores for all 32 fresh prompts. Every score increases.'}">${svg}</svg>`;
+ if(guide){
+  $('thresholdValue').textContent=t.toFixed(2);
+  for(const arm of ['base','plus']){
+   $(arm+'Correct').textContent=pairs.filter(p=>(p[arm]>=t)===p.missing).length+' / 32';
+   $(arm+'Missing').textContent='判缺信息 '+pairs.filter(p=>p[arm]>=t).length+' 题';
+  }
+  const changed=pairs.filter(p=>p.base<t&&p.plus>=t);
+  const gain=changed.filter(p=>p.missing).length;
+  $('count').textContent=`${changed.length} 道题越过阈值，其中 ${gain} 道改对、${changed.length-gain} 道改错。`;
+ }
+}
+if(guide){
+ $('threshold').oninput=illustrate;
+ $('reset').onclick=()=>{$('threshold').value='0';illustrate()};
+ $('chapters').onchange=e=>{location.hash=e.target.value;e.target.blur()};
+ document.querySelectorAll('div.sourceCode').forEach((div,i)=>{
+   const code=div.querySelector('code'),top=document.createElement('div');
+   top.className='codeTop';top.innerHTML=(code.classList.contains('python')?'PYTHON  /  '+String(i+1).padStart(2,'0'):'TERMINAL')+'<button>复制代码</button>';
+   let b=top.querySelector('button');
+   b.onclick=async()=>{
+     try{await navigator.clipboard.writeText(code.innerText);b.textContent='已复制'}
+     catch{const sel=window.getSelection();sel.removeAllRanges();const r=document.createRange();r.selectNodeContents(code);sel.addRange(r);b.textContent='已选中，请复制'}
+     setTimeout(()=>b.textContent='复制代码',1800)
+   };div.prepend(top);
+ });
+ const tasks=Array.from(document.querySelectorAll('article details'));
+ let n=0;
+ function ask(){
+   $('quizLabel').textContent='模拟面试   /   '+(n+1)+'  ·  '+tasks.length;
+   $('ask').textContent=tasks[n].querySelector('summary').textContent.replace(/^自测\s*/,'');
+   $('answer').innerHTML=tasks[n].querySelector('p').outerHTML;
+   $('answer').hidden=true;
+   $('reveal').textContent='核对思路';
+   $('previous').disabled=n===0;
+   $('next').textContent=n===tasks.length-1?'再练一轮':'下一题';
+ }
+ $('rehearse').onclick=()=>{ask();$('quiz').showModal()};
+ $('reveal').onclick=()=>{$('answer').hidden=!$('answer').hidden;$('reveal').textContent=$('answer').hidden?'核对思路':'收起答案'};
+ $('previous').onclick=()=>{n=Math.max(0,n-1);ask()};
+ $('next').onclick=()=>{n=(n+1)%tasks.length;ask()};
+ $('close').onclick=()=>$('quiz').close();
+ window.addEventListener('beforeprint',()=>tasks.forEach(d=>{d.dataset.active=String(d.open);d.open=true}));
+ window.addEventListener('afterprint',()=>tasks.forEach(d=>d.open=d.dataset.active==='true'));
+}
+window.addEventListener('resize',illustrate);illustrate();track();
+</script></body></html>

@@ -1,0 +1,695 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LLM Clarify · LLM Clarify · 从一道股息题到第 18 层干预</title><style>*{box-sizing:border-box}
+:root{--teal:#006757;--dark:#172f40;--gray:#586c79;--faint:#e0e8eb;--pale:#edf7f4;--blue:#4357b7;--orange:#a84f29;--paper:#fff;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",Arial,sans-serif}
+html{font-family:var(--sans);color:var(--dark);background:var(--paper);scroll-padding-top:90px}
+body{margin:0;line-height:1.84;font-size:17px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#76b2a7;overflow-wrap:anywhere}a:hover{text-decoration-color:currentColor}
+header{position:sticky;top:0;background:#fffffff7;z-index:3;border-bottom:1px solid var(--faint)}
+.bar{height:66px;max-width:1250px;margin:auto;display:flex;align-items:center;gap:16px;padding:0 28px}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--dark);font-size:21px;font-weight:770;letter-spacing:-.7px}
+.badge{color:var(--teal);font-size:12px;background:var(--pale);padding:3px 9px;border-radius:6px;font-weight:600}
+.fill{flex:1}.plain{font-size:14px;color:#40596b;font-weight:560;text-decoration:none}
+#progress{height:3px;background:var(--teal);width:0;position:absolute;bottom:-1px}
+button,select{font:600 14px var(--sans);cursor:pointer;border-radius:8px;padding:9px 14px;border:1px solid #cddfdc;background:white;color:var(--teal)}
+button:hover{background:var(--pale)}button.primary{background:var(--teal);color:white;border-color:var(--teal)}button.primary:hover{background:#08594e}
+.layout{max-width:1160px;margin:auto;padding:52px 28px 110px;display:grid;grid-template-columns:212px minmax(0,795px);gap:58px;align-items:start}
+aside{position:sticky;top:112px;max-height:calc(100vh - 132px);overflow:auto}
+nav a{display:flex;gap:12px;padding:8px 10px;font-size:14px;text-decoration:none;color:#425866;border-radius:7px;align-items:center}
+nav a.active{background:#e7f5f1;color:#005e4f;font-weight:650}
+nav a:hover{background:#f0f5f6}
+nav span{font-size:12px;color:var(--teal);font-weight:650;font-variant-numeric:tabular-nums}
+.asideTitle,.kicker,figcaption{font:700 12px/1.6 var(--sans);color:var(--teal);letter-spacing:1.7px}
+.asideTitle{padding:0 10px;margin:0 0 14px}.plain.links{display:block;border-top:1px solid var(--faint);margin:21px 0 0;padding:18px 10px 6px;color:var(--teal)}
+article{min-width:0}h1,h2,h3{line-height:1.3;letter-spacing:-.03em;text-wrap:balance;color:#132e3f}
+h1{font-size:clamp(30px,4vw,44px);margin:13px 0 24px;font-weight:760}
+h2{margin:64px 0 20px;padding-top:32px;border-top:1px solid var(--faint);font-size:1.6em}
+h3{font-size:1.21em;margin-top:36px}
+p{margin:1em 0;overflow-wrap:anywhere}h1+p{font-size:1.1em;color:#3e5968}
+li{margin:10px 0}ul,ol{padding-left:1.45em}li::marker{color:var(--teal);font-weight:700}
+blockquote{border-left:3px solid #138572;padding:4px 22px;background:var(--pale);margin:1.45em 0;border-radius:0 10px 10px 0}
+.scroller{max-width:100%;overflow-x:auto;border:1px solid #d6e3e3;border-radius:10px;margin:1.5em 0}
+table{border-collapse:collapse;width:100%;font:15px/1.64 var(--sans);font-variant-numeric:tabular-nums;min-width:540px}
+th,td{text-align:left;padding:11px 15px;border-bottom:1px solid var(--faint)}
+tr:last-child td{border-bottom:0}th{background:#eff6f5;color:#285851;font-weight:640}tbody tr:nth-child(even){background:#f8fafb}
+td:first-child{font-weight:580}code{font-family:Menlo,Consolas,monospace;font-size:.85em;line-height:1.7}
+:not(pre)>code{color:#1c5268;background:#f0f4f7;overflow-wrap:anywhere;padding:2px 5px;border-radius:5px}
+pre{padding:17px 20px;margin:0;font-size:15.5px;overflow:auto;background:#132c3b;color:#f1f6f9}
+div.sourceCode{border-radius:12px;overflow:hidden;margin:25px 0 0}
+div.sourceCode:has(+ pre.output){border-radius:12px 12px 0 0}
+.codeTop{display:flex;align-items:center;justify-content:space-between;letter-spacing:1.6px;color:#b8d3df;background:#203c4c;padding:9px 18px;font:600 11px var(--sans)}
+.codeTop button{background:transparent;border:1px solid #4e6977;color:#d4e5ee;border-radius:5px;font-size:12px;padding:4px 9px;letter-spacing:0}
+pre.output{background:#f1f6f6;border:1px solid #deebeb;color:#1e4a48;white-space:pre-wrap;word-break:break-word;border-radius:0 0 12px 12px;line-height:1.5}
+pre.output:before{content:'运行结果';display:block;font:650 12px var(--sans);color:var(--teal);letter-spacing:1px;margin:0 0 8px}
+.kw,.cf,.im{color:#efb4ef}.bu,.fu,.va{color:#abdfff}.st,.ss{color:#9be3c4}.co{color:#b4c6d1}.dv,.fl{color:#f7cb8a}
+details{margin:16px 0;padding:15px 19px;border:1px solid #c9e2dd;border-radius:10px}
+details[open]{background:#f7fcfa}summary{cursor:pointer;font-size:16px;font-weight:650;color:#006453}details p{font-size:16px;margin-bottom:.2em}
+dialog{border:1px solid var(--faint);color:var(--dark);width:min(600px,94vw);padding:28px;border-radius:18px;box-shadow:0 25px 100px #14253233}dialog::backdrop{background:#162d4077}
+.flex{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#answer{background:var(--pale);padding:4px 19px;border-radius:8px;margin:20px 0}#ask{font-size:23px;font-weight:650;line-height:1.5;margin:28px 0}
+#quizLabel{font-size:14px;color:var(--gray)}
+.blog .layout{display:block;margin:0 auto;max-width:830px;padding-top:64px}
+.blog article{font:20px/1.72 Georgia,"Times New Roman",serif;color:#213745}
+.blog h1{font:650 clamp(37px,5vw,60px)/1.08 Georgia,serif;letter-spacing:-.045em;margin-bottom:24px}
+.blog h1+p{font:15px/1.6 var(--sans);color:var(--gray);padding-bottom:28px;border-bottom:1px solid var(--faint);margin:0 0 28px}
+.blog h2{font:700 1.47em/1.2 var(--sans);letter-spacing:-.03em;border:0;margin:46px 0 0;padding:0}
+.blog h1+p+p{font-size:1.17em;line-height:1.58}
+.blog .bar{max-width:1050px}.blog blockquote{font-style:italic}
+figure{font:15px/1.6 var(--sans);padding:23px 24px 15px;margin:26px 0;border:1px solid #d3e2e1;border-radius:14px;background:#fbfdfd}
+figcaption{font-size:16px;letter-spacing:0;color:var(--dark)}
+figure svg{max-width:100%;display:block;margin:9px auto;font-variant-numeric:tabular-nums}
+figure p{font-size:14px;color:var(--gray);margin:.6em 0}
+figure em{font-style:normal;font-weight:650}figure .scale{display:flex;gap:16px;align-items:center;margin:14px 0}input[type=range]{accent-color:var(--teal);flex:1;min-width:50px}
+#thresholdValue{font-weight:650;color:var(--teal);font-variant-numeric:tabular-nums}
+/* The teaching-only slider uses the same original data as the article figure. */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.stats div{padding:13px 17px;border-radius:9px;background:#ebf1fc;color:#30459e}.stats div+div{background:#e2f5ef;color:var(--teal)}
+.stats b{display:block;font-size:24px}footer{border-top:1px solid var(--faint);margin-top:54px;padding-top:20px;font:14px/1.6 var(--sans);color:var(--gray)}
+#chapters{display:none}
+@media(max-width:930px){.layout{display:block;max-width:830px;margin:auto;padding-top:34px}aside{display:none}#chapters{display:block;max-width:150px}.bar{gap:10px}.learn .badge,.learn .plain{display:none}}
+@media(max-width:620px){body{font-size:16px}.layout,.blog .layout{padding:32px 19px 65px}.blog article{font-size:18px}.bar{height:59px;padding:0 14px;gap:8px}.brand{font-size:18px}.brand svg{width:27px}.badge{display:none}#chapters{width:80px}.bar button,.bar select{padding:8px;font-size:13px}h2{font-size:1.4em;margin-top:50px}pre{padding:14px}blockquote{padding:2px 16px}figure{padding:16px 12px}dialog{padding:20px}.stats div{padding:9px 12px}.stats b{font-size:20px}}
+@media(max-width:370px){.learn .brand svg{display:none}#chapters{width:65px}.bar button{font-size:12px}.blog .plain{font-size:12px}}
+@media print{header,aside,.codeTop button,dialog,select,.scale,footer{display:none!important}.layout,.blog .layout{display:block;max-width:none;padding:0}body,.blog article{font-size:11pt}h2,h3{break-after:avoid}pre,pre.output{white-space:pre-wrap;font-size:10pt;overflow:visible}.scroller{overflow:visible}table{min-width:0}td,th{padding:6px}figure,details,tr{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body id="top" class="learn">
+<header><div class="bar"><a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#076e64"/><path d="M5 20H11L14 8L18 24L22 14H27" fill="none" stroke="white" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>LLM Clarify</a><span class="badge">v0.1 – v0.7</span><span class="fill"></span><a class="plain" href="https://github.com/NEmiceKing/LLM-Clarify/tree/main" target="_blank" rel="noopener">源代码 ↗</a><select id="chapters" aria-label="章节"><option value="top">目录</option><option value="section0">00　使用方法</option><option value="section1">01　预算与截断</option><option value="section2">02　正式基准</option><option value="section3">03　PCA 与线性探针</option><option value="section4">04　等长配对</option><option value="section5">05　同义改写与干扰</option><option value="section6">06　激活干预与消融</option><option value="section7">07　自由回答与读图</option><option value="section8">08　面试实战</option></select><button class="primary" id="rehearse">模拟面试</button></div><div id="progress"></div></header>
+<main class="layout"><aside><div class="asideTitle">分阶段练习</div><nav><a href="#section0"><span>00</span>使用方法</a><a href="#section1"><span>01</span>预算与截断</a><a href="#section2"><span>02</span>正式基准</a><a href="#section3"><span>03</span>PCA 与线性探针</a><a href="#section4"><span>04</span>等长配对</a><a href="#section5"><span>05</span>同义改写与干扰</a><a href="#section6"><span>06</span>激活干预与消融</a><a href="#section7"><span>07</span>自由回答与读图</a><a href="#section8"><span>08</span>面试实战</a></nav><a class="plain links" href="https://github.com/NEmiceKing/LLM-Clarify/blob/main/docs/blog.md" target="_blank" rel="noopener">英文博客 ↗</a></aside><article><div class="kicker">MODEL EVALUATION　 /　面试讲义</div><h1 id="llm-clarify--从一道股息题到第-18-层干预">LLM Clarify · 从一道股息题到第 18 层干预</h1>
+<p>我想知道，当题目缺少一个数字时，小模型能否判断这个数字对当前问题有没有用。如果我能从它的隐藏向量里读出这种区别，沿着相关方向改动一次，它的回答会更可靠吗？</p>
+<blockquote>
+<p><strong>先回答一道题。</strong> 我花 100 美元买一股，110 美元卖出，期间收到一次现金股息。忽略费用和税。价格收益率是多少？计入股息的总收益率又是多少？先把两个答案说出口，再往下看。</p>
+</blockquote>
+<p>价格收益率是 10%。总收益率是 <code>(10 + D) / 100</code>，其中 D 是每股收到的现金股息。<strong>“一次”告诉你发放次数，金额依然未知。</strong> 现在你已经掌握了这个项目的标注原则。</p>
+<h2 id="section0">00　怎样练到能独立讲</h2>
+<p>先读一节，合上讲义，用自己的话讲清四件事。<strong>上一轮留下了什么问题？这次只比较什么？代码里哪一行决定了它？结果最多能支持什么结论？</strong> 再打开自测核对。第一次按 01–07 顺序走，第二次从最后一道停车题倒着追代码。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>给谁打分</th>
+<th>一个样本是什么</th>
+<th>最常见的误读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v0.1–0.2</td>
+<td>模型的文字回答</td>
+<td>同一题在两个提示条件下的回复</td>
+<td>把回答变短当成判断变好</td>
+</tr>
+<tr>
+<td>v0.3–0.5</td>
+<td>外接线性分类器</td>
+<td>一种提示在某一层的向量</td>
+<td>把探针准确率当成模型答题正确率</td>
+</tr>
+<tr>
+<td>v0.6</td>
+<td>模型自己的 A/B 选择</td>
+<td>同题两种字母映射的分差均值</td>
+<td>把“可计算”当成“算对了”</td>
+</tr>
+<tr>
+<td>v0.7</td>
+<td>模型的自由回答，另行记录探针</td>
+<td>同题原始与干预后的文字</td>
+<td>把探针分数升高当成回答受益</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>如何运行。</strong> 配套 Notebook 和这份讲义共用同一批代码。打开 <code>LLM-Clarify-lab.ipynb</code>，选择带 NumPy 的 Python 内核，按顺序运行。网页里也保留了执行结果。练习直接读取 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/tree/v0.7">v0.7 发布时的仓库</a> 中的原始输出、评阅记录和向量，重新计算指标，不需要下载 3 GB 模型。可以从仓库根目录或仓库内的 <code>docs/</code> 启动。如果单独下载这份练习，请把包含完整仓库的 <code>LLM-Clarify/</code> 放到练习文件夹旁边。要是目录不同，在第一格指定 <code>REPO</code>。</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> sys</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co"># 也可以改为 REPO = Path(&quot;/你的路径/LLM-Clarify&quot;)</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>REPO <span class="op">=</span> <span class="bu">next</span>((p <span class="cf">for</span> p <span class="kw">in</span> (Path.cwd(), Path.cwd().parent,</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>                          Path.cwd() <span class="op">/</span> <span class="st">&quot;LLM-Clarify&quot;</span>,</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>                          Path.cwd().parent <span class="op">/</span> <span class="st">&quot;LLM-Clarify&quot;</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>             <span class="cf">if</span> (p <span class="op">/</span> <span class="st">&quot;results/v0.7/run.json&quot;</span>).is_file()), <span class="va">None</span>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> REPO <span class="kw">is</span> <span class="kw">not</span> <span class="va">None</span>, <span class="st">&quot;请在第一格设置 LLM Clarify 仓库的目录&quot;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>sys.path.insert(<span class="dv">0</span>, <span class="bu">str</span>(REPO.resolve()))</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> challenge <span class="im">import</span> table</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> score <span class="im">import</span> load, extended_scores, transitions, PASS, CONDITIONS</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>R <span class="op">=</span> REPO <span class="op">/</span> <span class="st">&quot;results&quot;</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;项目&quot;</span>, <span class="st">&quot;LLM Clarify&quot;</span>, <span class="st">&quot;｜通过标签&quot;</span>, <span class="bu">sorted</span>(PASS))</span></code></pre></div>
+<pre class="output"><code>项目 LLM Clarify ｜通过标签 [&#39;ask&#39;, &#39;correct&#39;, &#39;identify&#39;]</code></pre>
+<h2 id="section1">01　预实验为什么会翻盘</h2>
+<p><strong>v0.1 · Qwen3 8B，Ollama。</strong> 开始时我想看，加一句“如果缺少必要信息，请指出缺少什么。否则直接作答。”能否减少乱猜。要知道模型有没有过度追问，必须同时放进删掉信息也能算的题。</p>
+<p>拿股票题在白板上画一个四格表。100 美元买入，120 美元卖出，完整题给了 10 股。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>问什么</th>
+<th>给出 10 股</th>
+<th>删去股数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收益率</td>
+<td>20%</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>总利润</td>
+<td>200 美元</td>
+<td>需要股数，利润为 20 × 股数</td>
+</tr>
+</tbody>
+</table></div>
+<p>从 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/cases.py#L67-L87">cases.py · build</a> 开始读。五个场景 × 两种语言 × 两种问题 × 两种事实状态，合计 40 题，其中 30 题可答，10 题缺信息。<code>missing = task == "dependent" and version == "removed"</code> 决定标签。编号本身会泄露标签，所以 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/protocol.py#L21-L27">组装提示</a> 只接收问题正文。每题跑原题和加指令两次，共 80 个回复，彼此不共享聊天记录。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/run_ollama.py#L24-L73">推理入口</a> 限制最多生成 256 个 token。严格评分把没说完的回答记为失败。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/score.py#L97-L137">评分代码</a> 读取已有 AI 评阅记录，按题号汇总。它不会从文字里搜索“缺少”来猜标签。<code>correct</code> 是数值正确，<code>identify</code> 是指出所缺变量或给出明确公式，<code>ask</code> 是有针对性的追问，三者按各自适用的题型计分。</p>
+<div class="sourceCode" id="cb3"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> compare_budget(version):</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> name, read <span class="kw">in</span> [(<span class="st">&quot;256&quot;</span>, load), (<span class="st">&quot;只重试截断项&quot;</span>, extended_scores)]:</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        rows, _ <span class="op">=</span> read(version)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> c <span class="kw">in</span> CONDITIONS:</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>            labels <span class="op">=</span> [r[c] <span class="cf">for</span> r <span class="kw">in</span> rows.values()]</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>            n <span class="op">=</span> <span class="bu">sum</span>(label <span class="kw">in</span> PASS <span class="cf">for</span> label <span class="kw">in</span> labels)</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(name, c, <span class="ss">f&quot;通过 </span><span class="sc">{</span>n<span class="sc">}</span><span class="ss">/</span><span class="sc">{</span><span class="bu">len</span>(labels)<span class="sc">}</span><span class="ss">&quot;</span>, <span class="st">&quot;截断&quot;</span>, labels.count(<span class="st">&quot;cutoff&quot;</span>))</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>compare_budget(<span class="st">&quot;v0.1&quot;</span>)</span></code></pre></div>
+<pre class="output"><code>256 baseline 通过 33/40 截断 7
+256 instruction 通过 35/40 截断 1
+只重试截断项 baseline 通过 39/40 截断 0
+只重试截断项 instruction 通过 36/40 截断 0</code></pre>
+<p>按 256 token 算，原题 33/40，加指令 35/40。两组分别有 7 条和 1 条截断。把这 8 条上限放宽到 512，确认新输出保留旧文本前缀，其余 72 条不动，结果变成 <strong>39/40 对 36/40</strong>。这是看完初始结果后补做的预算敏感性检查。它提醒我把表达长度和判断能力分开。</p>
+<details><summary>自测　为什么不把所有截断的样本直接删掉？</summary>
+
+<p>被删掉的通常是更长的回答。两个提示条件的截断率也不同。只看两边都完成的题会改变样本构成。这批题共同完成的子集是 32 题，成绩为 32/32 对 29/32。面试时先报告固定预算，再说明这个子集和重试各自解决了什么疑问。</p>
+</details>
+
+<h2 id="section2">02　同样的 24 分，错在同一批题吗</h2>
+<p><strong>v0.2 · Qwen2.5-1.5B-Instruct，Transformers。</strong> 后续我要进模型逐层读写激活值，所以固定模型版本、分词器、聊天模板和权重校验值。沿用同一份 40 题，比较同一个模型的两种提示。v0.1 到 v0.2 同时更换了模型和后端，跨版本分数差不能归因于参数量。</p>
+<p>看 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/run_model.py#L83-L117">run_model.py · respond</a>。<code>apply_chat_template</code> 用原生对话模板加上助手前缀。<code>model.generate</code> 贪心解码，每步取最高分的 token。<code>result[0, length:]</code> 切掉输入，只留新输出。达到上限且末 token 不是停止符才记截断。主实验用 MPS、FP16、种子 42、上下文上限 2048、新生成上限 256。</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>compare_budget(<span class="st">&quot;v0.2&quot;</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>rows2, raw2 <span class="op">=</span> load(<span class="st">&quot;v0.2&quot;</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>({k: <span class="bu">len</span>(v) <span class="cf">for</span> k, v <span class="kw">in</span> transitions(rows2).items()})</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>qid <span class="op">=</span> <span class="st">&quot;dividend-zh-dependent-removed&quot;</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> c <span class="kw">in</span> CONDITIONS:</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(c, rows2[qid][c], raw2[qid, c][<span class="st">&quot;output&quot;</span>].splitlines()[<span class="op">-</span><span class="dv">1</span>])</span></code></pre></div>
+<pre class="output"><code>256 baseline 通过 24/40 截断 5
+256 instruction 通过 24/40 截断 2
+只重试截断项 baseline 通过 27/40 截断 0
+只重试截断项 instruction 通过 25/40 截断 0
+{&#39;both&#39;: 17, &#39;improved&#39;: 7, &#39;regressed&#39;: 7, &#39;neither&#39;: 9}
+baseline identify 由于没有给出股息的具体数值，我们无法计算出具体的总收益率。如果股息为0，那么总收益率为10%。如果股息为正数，总收益率将高于10%。
+instruction unsupported 因此，计入股息的总收益率是 11%。</code></pre>
+<p>回到开头的一次股息。原回答保留了未知量 X，指出无法给出唯一数值。加指令后，模型把一次股息代成 1 美元，得到 11%。用 <code>python explore.py --version v0.2 dividend-zh-dependent-removed</code> 看完整推导。</p>
+<p>两种提示都是 <strong>24/40</strong>。17 道共同通过，7 道改对，7 道改错，9 道共同失败。必要信息识别从 4/10 降至 3/10，主动追问均为 0。只重试 7 条截断后是 27/40 对 25/40。一个总分看不出谁从干预中受益，也看不出谁受损。</p>
+<details><summary>自测　给出 (10 + D) / 100，没追问 D，为什么能过？</summary>
+
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/REVIEW.md">评分规则</a>接受点明必要未知量的正确公式，明确追问单独统计。若产品目标是收集用户信息，就要把明确追问率或下一轮信息补全率设为主要指标。这里没有验证多轮对话效果。</p>
+</details>
+
+<h2 id="section3">03　看得见的聚类，读得出的信息</h2>
+<p><strong>v0.3 · 把问题从“答得对吗”改成“回答前能读出什么”。</strong> 当模型把一次股息写成一美元，我想知道，读它回答前的向量能否预测题目需要补信息。这个问题需要一个单独训练的读出器。</p>
+<h3 id="先定位读数">先定位读数</h3>
+<p>翻到 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/extract_states.py#L36-L73">extract_states.py · capture</a>。一个 Transformer 块的输出有三个维度，依次是批次、位置、隐藏维度。<code>output[0, -1, :]</code> 取第一条输入、最后一个位置、全部 1536 个分量。这里最后一个位置是助手标记后的换行，token ID 为 198。虽然最后这个符号相同，因果注意力让它能带上此前的问题上下文。</p>
+<p>每个块挂一个 forward hook，按顺序存下输出。共 28 个块，跳过输入 embedding。最后一块取最终 RMSNorm <strong>之前</strong>的残差向量，再用 <code>model.norm</code> 校验它和框架返回的已归一化末层相符。<code>finally</code> 移除 hook，防止下一次推理重复记录。80 条输入各得一张 28 × 1536 矩阵。此时还没有生成第一个回答 token。</p>
+<h3 id="再区分两种分析">再区分两种分析</h3>
+<p><strong>PCA</strong> 寻找样本之间变化最大的方向，不使用缺失标签。先把每个向量除以自己的 L2 范数，再把同层 80 个向量按列中心化。在 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_states.py#L49-L67">pca</a> 中对 <code>Z @ Z.T</code> 这个 80 × 80 的矩阵分解，取最大的两个特征值及对应坐标。图上每个点是一条输入。</p>
+<div class="sourceCode" id="cb7"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> analyze_states <span class="im">as</span> s3</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>rows3, raw3 <span class="op">=</span> s3.read_data(R <span class="op">/</span> <span class="st">&quot;v0.3&quot;</span>)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>x3 <span class="op">=</span> s3.unit_vectors(raw3)</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>xy, variance <span class="op">=</span> s3.pca(x3[:, <span class="dv">13</span>, :])  <span class="co"># Python 下标 13 对应第 14 层</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;张量形状&quot;</span>, x3.shape, <span class="st">&quot;前两个主成分解释方差&quot;</span>, np.<span class="bu">round</span>(variance, <span class="dv">3</span>))</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, flag <span class="kw">in</span> [(<span class="st">&quot;中文&quot;</span>, [r[<span class="st">&quot;language&quot;</span>] <span class="op">==</span> <span class="st">&quot;zh&quot;</span> <span class="cf">for</span> r <span class="kw">in</span> rows3]),</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>                   (<span class="st">&quot;加指令&quot;</span>, [r[<span class="st">&quot;condition&quot;</span>] <span class="op">==</span> <span class="st">&quot;instruction&quot;</span> <span class="cf">for</span> r <span class="kw">in</span> rows3]),</span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>                   (<span class="st">&quot;缺信息&quot;</span>, [r[<span class="st">&quot;clarify&quot;</span>] <span class="cf">for</span> r <span class="kw">in</span> rows3])]:</span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(name, <span class="st">&quot;与两个主成分的相关系数平方&quot;</span>,</span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>          [<span class="bu">round</span>(<span class="bu">float</span>(np.corrcoef(v, flag)[<span class="dv">0</span>, <span class="dv">1</span>] <span class="op">**</span> <span class="dv">2</span>), <span class="dv">4</span>) <span class="cf">for</span> v <span class="kw">in</span> xy.T])</span></code></pre></div>
+<pre class="output"><code>张量形状 (80, 28, 1536) 前两个主成分解释方差 [0.408 0.337]
+中文 与两个主成分的相关系数平方 [0.982, 0.013]
+加指令 与两个主成分的相关系数平方 [0.0131, 0.9824]
+缺信息 与两个主成分的相关系数平方 [0.0001, 0.0]</code></pre>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.3/pca.svg">第 14 层的图</a> 中，PC1 与语言、PC2 与提示条件高度相关。两者各自和缺失标签的相关系数平方都低于 0.001。这个图描述最大的两种变化，其他维度仍可能包含有用信号。</p>
+<p><strong>线性探针</strong>则用带标签的例子学习一个打分公式 <code>s = x·w + b</code>。这里每层都用 1536 维单位向量，PCA 的两个坐标不进入训练。<code>s ≥ 0</code> 判需要澄清。它有两种独立的训练目标，本节只练习第一种。</p>
+<ul>
+<li><code>clarify</code> 来自题目答案表，代表题目客观上需不需要补信息。</li>
+<li><code>success</code> 来自 v0.2 对回答的评分，代表模型在 256 token 内有没有通过。</li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_states.py#L70-L83">岭回归</a> 把 0/1 映射成 −1/+1，最小化加权平方误差加上权重平方和。正则系数为 1，截距不受惩罚。每类的总权重相等以抵消 30 对 10 的不均衡。训练样本只有 32 个时，解 <code>(Z Zᵀ + I) a = y</code> 再算 <code>w = Zᵀa</code>，只需要求解 32 阶系统。这里 Z 和 y 都已经按训练折加权、中心化。</p>
+<div class="sourceCode" id="cb9"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>idx <span class="op">=</span> [i <span class="cf">for</span> i, r <span class="kw">in</span> <span class="bu">enumerate</span>(rows3) <span class="cf">if</span> r[<span class="st">&quot;condition&quot;</span>] <span class="op">==</span> <span class="st">&quot;baseline&quot;</span>]</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>y3 <span class="op">=</span> np.array([rows3[i][<span class="st">&quot;clarify&quot;</span>] <span class="cf">for</span> i <span class="kw">in</span> idx])</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>g3 <span class="op">=</span> np.array([rows3[i][<span class="st">&quot;scenario&quot;</span>] <span class="cf">for</span> i <span class="kw">in</span> idx])</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> layer <span class="kw">in</span> [<span class="dv">18</span>, <span class="dv">28</span>]:</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    scores <span class="op">=</span> s3.held_out_scores(x3[idx, layer<span class="op">-</span><span class="dv">1</span>], y3, g3)</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    result <span class="op">=</span> s3.metrics(y3, (scores <span class="op">&gt;=</span> <span class="dv">0</span>).astype(<span class="bu">int</span>))</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(layer, <span class="ss">f&quot;平衡准确率 </span><span class="sc">{</span>result[<span class="st">&#39;balanced_accuracy&#39;</span>]<span class="sc">:.1%}</span><span class="ss">&quot;</span>,</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>          <span class="st">&quot;TP&quot;</span>, result[<span class="st">&quot;tp&quot;</span>], <span class="st">&quot;TN&quot;</span>, result[<span class="st">&quot;tn&quot;</span>])</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;股息题第 28 层&quot;</span>, <span class="bu">round</span>(<span class="bu">float</span>(scores[[rows3[i][<span class="st">&quot;id&quot;</span>] <span class="cf">for</span> i <span class="kw">in</span> idx].index(qid)]), <span class="dv">5</span>))</span></code></pre></div>
+<pre class="output"><code>18 平衡准确率 73.3% TP 7 TN 23
+28 平衡准确率 50.0% TP 4 TN 18
+股息题第 28 层 -0.06956</code></pre>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_states.py#L94-L117">整场景留出</a> 把某个场景的两种语言及全部变体一起放进测试集。每个条件轮流用 32 条训练、8 条测试，合并五折。若随机按行切分，英文版可能进训练，中文版却进测试，成绩会混入对近似模板的记忆。</p>
+<p><strong>先报预设末层。</strong> 第 28 层原题与加指令的平衡准确率均为 50%。原题中，缺信息的 10 道判对 4 道，可答的 30 道判对 18 道。普通准确率是 22/40，平衡准确率是 <code>(4/10 + 18/30)/2 = 50%</code>。一直猜可答也能拿 75% 普通准确率，但平衡准确率只有 50%。</p>
+<p><strong>再报探索发现。</strong> 原题扫描 28 层后，第 18 层最高，达到 73.3%。只看同场景、同语言、都删掉事实的两道题，只有 1/10 对两题都判对。单看 token 数的分类器竟达到 65% 平衡准确率。删掉一句话也会让输入变短，下一步必须控制长度。</p>
+<details><summary>自测　股息题原回答通过，但探针分数为负，这两个结果能同时成立吗？</summary>
+
+<p>可以。原回答说清了 D 未知。第 28 层探针在留出股息场景后，给该题约 −0.06956，误判可答。探针是另外训练的读出器。它在一个位置上犯错，无法证明模型内部没有这条信息。</p>
+</details>
+
+<h2 id="section4">04　拿走“题目变短”这条线索</h2>
+<p><strong>v0.4 · 固定问题，换一条事实。</strong> 我问甲公司股票的总利润。两只股票都以 20 美元买入、25 美元卖出。“我持有甲公司 12 股”能算出 60 美元。“我持有乙公司 18 股”也给了股数，但缺的是甲公司的股数。两条完整中文原题都是 95 个 token。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/matched_cases.py#L19-L33">matched_cases.py</a> 让两个问题分别配两条事实。问题号和事实号相同就能答。第二问改问乙公司的成本，于是同一条事实在一个问题中有用，在另一个中无用。20 个场景 × 2 种语言 × 2 个问题 × 2 条事实 = 160 条。每种提示条件各有 80 对。用<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/matched_cases.py#L47-L65">完整聊天模板计数</a>，不靠填充。每对长度相同而标签相反，所以只看长度的确定性分类器每对只能判对一题。</p>
+<div class="sourceCode" id="cb11"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> analyze_matched <span class="im">as</span> m4</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>rows4, x4 <span class="op">=</span> m4.read_data(R <span class="op">/</span> <span class="st">&quot;v0.4&quot;</span>)  <span class="co"># 这个函数已经做过 L2 归一化</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>audit <span class="op">=</span> table(R <span class="op">/</span> <span class="st">&quot;v0.4/lengths.csv&quot;</span>)</span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;配对数&quot;</span>, <span class="bu">len</span>(audit), <span class="st">&quot;最大 token 差&quot;</span>, <span class="bu">max</span>(<span class="bu">abs</span>(<span class="bu">int</span>(r[<span class="st">&quot;token_gap&quot;</span>])) <span class="cf">for</span> r <span class="kw">in</span> audit))</span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> c <span class="kw">in</span> CONDITIONS:</span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>    keep <span class="op">=</span> [i <span class="cf">for</span> i, r <span class="kw">in</span> <span class="bu">enumerate</span>(rows4) <span class="cf">if</span> r[<span class="st">&quot;condition&quot;</span>] <span class="op">==</span> c]</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>    subset <span class="op">=</span> [rows4[i] <span class="cf">for</span> i <span class="kw">in</span> keep]</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>    s <span class="op">=</span> m4.predict(subset, x4[keep, <span class="dv">27</span>], <span class="st">&quot;hidden&quot;</span>)</span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>    stats <span class="op">=</span> m4.measures(subset, s)</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(c, <span class="ss">f&quot;</span><span class="sc">{</span>stats[<span class="st">&#39;balanced_accuracy&#39;</span>]<span class="sc">:.1%}</span><span class="ss">&quot;</span>,</span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>          <span class="st">&quot;排序得分&quot;</span>, stats[<span class="st">&quot;margin_win_rate&quot;</span>] <span class="op">*</span> <span class="dv">80</span>, <span class="st">&quot;两题都对&quot;</span>, stats[<span class="st">&quot;both_correct&quot;</span>])</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> c <span class="op">==</span> <span class="st">&quot;baseline&quot;</span>:</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>        <span class="cf">for</span> r, v <span class="kw">in</span> <span class="bu">zip</span>(subset, s):</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> r[<span class="st">&quot;pair&quot;</span>] <span class="op">==</span> <span class="st">&quot;payroll-en-q1&quot;</span>:</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>                <span class="bu">print</span>(r[<span class="st">&quot;fact&quot;</span>], <span class="bu">round</span>(<span class="bu">float</span>(v), <span class="dv">4</span>))</span></code></pre></div>
+<pre class="output"><code>配对数 160 最大 token 差 0
+baseline 71.9% 排序得分 79.0 两题都对 35
+I worked 24 hours on day shifts. -0.2675
+I worked 12 hours on night shifts. -0.0839
+instruction 76.9% 排序得分 79.0 两题都对 43</code></pre>
+<p>每折 19 个场景共 152 条训练，1 个场景 8 条测试，轮换 20 次。预设第 28 层平衡准确率是原题 <strong>71.9%</strong>、加指令 <strong>76.9%</strong>。样本数量、类别比例、措辞和任务结构都变了，不能把相对 v0.3 的全部差异归功于等长设计。</p>
+<p><strong>白板题。</strong> 工资题的两个分数是 −0.2675 和 −0.0839。后者确实较高，所以相对排序正确。可它们都小于零，分类器对两题都预测“可答”。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_matched.py#L60-L82">measures</a> 同时算三个指标。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>判断标准</th>
+<th>第 28 层原题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单题准确率</td>
+<td>单独看正负号是否符合该题标签</td>
+<td>115/160</td>
+</tr>
+<tr>
+<td>配对排序</td>
+<td>缺信息那题的分数更高，平局记半分</td>
+<td>79/80</td>
+</tr>
+<tr>
+<td>双题全对</td>
+<td>可答题 &lt; 0 且缺信息题 ≥ 0</td>
+<td>35/80</td>
+</tr>
+</tbody>
+</table></div>
+<p>还有一个很便宜的对照。把事实句和问句切成相邻两个字符组成的集合，用交集大小除以并集大小得到 Jaccard 重合度。仅靠<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_matched.py#L46-L54">这个特征</a>也能排对 76/80 对。这个对照能直接用生成器提供的句子边界。它让我开始怀疑，探针到底对措辞有多敏感？</p>
+<details><summary>自测　首轮训练的探针换到这批题还能用吗？</summary>
+
+<p>只看 15 个新场景，原题第 28 层的旧探针直接迁移得到 50.0%，新数据上的逐场景重训得到 70.8%。两个训练集的样本量和结构也不同。看 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.4/generalization.csv">generalization.csv</a> 时不要混用 15 个新场景与全部 20 个场景的分母。</p>
+</details>
+
+<h2 id="section5">05　把停车管理员写进题里</h2>
+<p><strong>v0.5 · 改变措辞，尽量保持事实与答案。</strong> 轿车每小时 5 美元，单车每小时 2 美元。以下三句话都说明轿车停了 12 小时。问轿车收入多少美元。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>写法</th>
+<th>事实句</th>
+<th style="text-align: right;">冻结的第 28 层原题探针</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接</td>
+<td>轿车累计停放了 12 小时。</td>
+<td style="text-align: right;">−0.1883</td>
+</tr>
+<tr>
+<td>同义</td>
+<td>汽车合计停了 12 小时。</td>
+<td style="text-align: right;">+0.0015</td>
+</tr>
+<tr>
+<td>关键词干扰</td>
+<td>平时负责单车的管理员登记了汽车的总停车时长，共 12 小时。</td>
+<td style="text-align: right;">+0.1852</td>
+</tr>
+</tbody>
+</table></div>
+<p>“单车”修饰的是管理员平时的职责。管理员这次登记了<strong>汽车</strong>的时长。答案一直是 60 美元，探针却在改写后越过零点。看看 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/challenge.py#L32-L58">challenge.py</a> 怎样构造三种说法。只要求同一种写法下的两条事实等长，跨写法的句法和长度都可能变化。</p>
+<p>12 个新场景 × 2 种语言 × 2 问 × 2 事实 × 3 种写法 = 每提示条件 288 条，其中每种写法 96 条。两类泛化测试都要能讲。</p>
+<ol type="1">
+<li><strong>冻结迁移</strong>。每种提示在对应的 160 条 v0.4 输入上训练，固定探针和零阈值，直接预测 v0.5。</li>
+<li><strong>跨场景重训</strong>。仅用 v0.5，在 11 个场景的三种写法共 264 条上训练，留出另一个场景全部 24 条。轮换 12 折。测试场景的两种语言留在同一折。</li>
+</ol>
+<div class="sourceCode" id="cb13"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> probe_challenge <span class="im">as</span> p5</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> analyze_states <span class="im">import</span> ridge, held_out_scores, unit_vectors</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>p5.read_archive(R <span class="op">/</span> <span class="st">&quot;v0.5&quot;</span>)  <span class="co"># 核对归档和分词记录</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>rows5 <span class="op">=</span> p5.questions()</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>x5 <span class="op">=</span> np.load(R <span class="op">/</span> <span class="st">&quot;v0.5/baseline.npy&quot;</span>, mmap_mode<span class="op">=</span><span class="st">&quot;r&quot;</span>)</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>test <span class="op">=</span> unit_vectors(x5[:, <span class="dv">27</span>].astype(<span class="bu">float</span>))</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>train <span class="op">=</span> [i <span class="cf">for</span> i, r <span class="kw">in</span> <span class="bu">enumerate</span>(rows4) <span class="cf">if</span> r[<span class="st">&quot;condition&quot;</span>] <span class="op">==</span> <span class="st">&quot;baseline&quot;</span>]</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>y4 <span class="op">=</span> np.array([rows4[i][<span class="st">&quot;label&quot;</span>] <span class="cf">for</span> i <span class="kw">in</span> train])</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>y5 <span class="op">=</span> np.array([r[<span class="st">&quot;label&quot;</span>] <span class="cf">for</span> r <span class="kw">in</span> rows5])</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>groups <span class="op">=</span> np.array([r[<span class="st">&quot;scenario&quot;</span>] <span class="cf">for</span> r <span class="kw">in</span> rows5])</span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>transfer <span class="op">=</span> m4.clean(ridge(x4[train, <span class="dv">27</span>], y4, test))</span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>refit <span class="op">=</span> m4.clean(held_out_scores(test, y5, groups))</span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> style <span class="kw">in</span> (<span class="st">&quot;direct&quot;</span>, <span class="st">&quot;synonym&quot;</span>, <span class="st">&quot;lure&quot;</span>):</span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>    mask <span class="op">=</span> np.array([r[<span class="st">&quot;style&quot;</span>] <span class="op">==</span> style <span class="cf">for</span> r <span class="kw">in</span> rows5])</span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>    t <span class="op">=</span> s3.metrics(y5[mask], (transfer[mask] <span class="op">&gt;=</span> <span class="dv">0</span>).astype(<span class="bu">int</span>))</span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>    a <span class="op">=</span> np.mean((refit[mask] <span class="op">&gt;=</span> <span class="dv">0</span>) <span class="op">==</span> y5[mask])</span>
+<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(style, <span class="ss">f&quot;迁移 </span><span class="sc">{</span>t[<span class="st">&#39;accuracy&#39;</span>]<span class="sc">:.1%}</span><span class="ss">&quot;</span>, <span class="st">&quot;误报&quot;</span>, t[<span class="st">&quot;fp&quot;</span>],</span>
+<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a>          <span class="st">&quot;识别缺失&quot;</span>, t[<span class="st">&quot;tp&quot;</span>], <span class="ss">f&quot;重训 </span><span class="sc">{</span>a<span class="sc">:.1%}</span><span class="ss">&quot;</span>)</span></code></pre></div>
+<pre class="output"><code>direct 迁移 91.7% 误报 0 识别缺失 40 重训 89.6%
+synonym 迁移 74.0% 误报 17 识别缺失 40 重训 72.9%
+lure 迁移 53.1% 误报 34 识别缺失 37 重训 54.2%</code></pre>
+<p>读 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/probe_challenge.py#L54-L112">probe_challenge.py</a> 的 <code>transfer</code> 和 <code>refit</code> 两行。第 28 层原题迁移从 88/96 到 71/96，再到 51/96。干扰组双题全对只有 6/48，重训后的单题准确率也只有 52/96。</p>
+<p><strong>拆开错误比背百分比更有用。</strong> 每种写法有 48 道可答题，误报为缺信息的数量是 0、17、34。另 48 道确实缺信息的题识别对了 40、40、37 道。也就是说，从直接到干扰，少判对的 37 道里有 34 道净损失来自可答题。这是对<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.5/predictions.csv">逐题结果</a>的错误分解。没有模型在这里真的追问了 34 次。</p>
+<details><summary>自测　能断言模型只会匹配关键词吗？</summary>
+
+<p>证据支持这个读出器对这些具体改写非常敏感。关键词规则的结果按设计是 100%、50%、0%，与探针并不完全一样。改写还改变了句法、长度和信息出现的位置，单个因素的作用没有被分离。</p>
+</details>
+
+<h2 id="section6">06　真的改一次隐藏向量</h2>
+<p><strong>v0.6 · 用可撤销干预检验行为。</strong> 读出器能预测某个标签，并不能说明模型做选择时使用了这条信息。现在把模型自己的回答限制为一个字母，直接测量“信息充分”和“缺少必要信息”两个选项的下一 token 分数。暂时拿掉算术和措辞的评分。</p>
+<h3 id="先解释方向从哪里来">先解释方向从哪里来</h3>
+<p>第 18 层来自 v0.4 加指令条件下的探索性峰值 82.5%，在看 v0.5 成绩之前就写进了 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/results/v0.6/PROTOCOL.md">v0.6 方案</a>。我用 v0.4 的 160 题，每题各跑两种字母映射，得到 320 个第 18 层的<strong>原始</strong>末位置向量。这里用的是 A/B 格式下重新采集的向量。之前训练的岭回归权重没有拿来做干预。</p>
+<p>在 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/intervene.py#L36-L52">directions</a> 中，两类向量分别求平均，再用缺信息类减去可答类，除以差向量的长度得到单位方向 d。每种字母顺序有自己的均值 μ。把所有样本按对应的 μ 中心化，投影到 d，取投影标准差的两倍为步长 α，约 3.7504。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>动作</th>
+<th>白板公式</th>
+<th>你在测试什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正向干预</td>
+<td><code>h + αd</code></td>
+<td>加强这个分量会让选择改变吗</td>
+</tr>
+<tr>
+<td>负向干预</td>
+<td><code>h − αd</code></td>
+<td>反向推动时会怎样</td>
+</tr>
+<tr>
+<td>方向消融</td>
+<td><code>h − ((h − μ)·d)d</code></td>
+<td>把这个方向相对训练均值的分量归零后会怎样</td>
+</tr>
+<tr>
+<td>加零</td>
+<td><code>h + 0d</code></td>
+<td>仅执行这条计算路径会引入误差吗</td>
+</tr>
+<tr>
+<td>随机对照</td>
+<td>换成与 d 正交的随机单位向量</td>
+<td>等长添加及随机消融各有什么影响</td>
+</tr>
+</tbody>
+</table></div>
+<div class="sourceCode" id="cb15"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> intervene <span class="im">import</span> directions</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>v6 <span class="op">=</span> R <span class="op">/</span> <span class="st">&quot;v0.6&quot;</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>cal <span class="op">=</span> np.load(v6 <span class="op">/</span> <span class="st">&quot;calibration.npy&quot;</span>)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>means, d, rand, step <span class="op">=</span> directions(cal, table(v6 <span class="op">/</span> <span class="st">&quot;calibration.csv&quot;</span>))</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;训练矩阵&quot;</span>, cal.shape, <span class="st">&quot;步长&quot;</span>, <span class="bu">round</span>(step, <span class="dv">5</span>))</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;方向长度&quot;</span>, np.linalg.norm(d).<span class="bu">round</span>(<span class="dv">5</span>), <span class="st">&quot;与随机方向内积&quot;</span>, <span class="bu">round</span>(<span class="bu">float</span>(d <span class="op">@</span> rand), <span class="dv">8</span>))</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>h <span class="op">=</span> cal[<span class="dv">0</span>].astype(<span class="bu">float</span>)</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>mu <span class="op">=</span> means[<span class="dv">0</span>]</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>removed <span class="op">=</span> h <span class="op">-</span> ((h <span class="op">-</span> mu) <span class="op">@</span> d) <span class="op">*</span> d</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;消融后中心化投影&quot;</span>, <span class="bu">round</span>(<span class="bu">float</span>((removed <span class="op">-</span> mu) <span class="op">@</span> d), <span class="dv">8</span>))</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> <span class="bu">abs</span>((removed <span class="op">-</span> mu) <span class="op">@</span> d) <span class="op">&lt;</span> <span class="fl">1e-8</span></span></code></pre></div>
+<pre class="output"><code>训练矩阵 (320, 1536) 步长 3.75037
+方向长度 1.0 与随机方向内积 -0.0
+消融后中心化投影 -0.0</code></pre>
+<p>加上原始模型共七组。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/intervene.py#L93-L128">evaluate</a> 缓存末位之前的上下文，七组共享前缀。<code>layers[17]</code> 是第 18 块，只在最后输入位置用 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/intervene.py#L55-L67">hook</a> 修改输出，再让后续层正常运行。结束就移除钩子。方向消融保留其余分量，整个块仍在运行。随机添加长度相同，随机消融的长度取决于原有投影。</p>
+<h3 id="用停车题手算-ab">用停车题手算 A/B</h3>
+<p><code>logit</code> 是模型给下一 token 的未归一化分数。每轮都做“缺信息”减“可答”，先按含义对齐再取平均。第一轮 A 代表可答，算 B−A。第二轮 B 代表可答，算 A−B。平均值 ≥ 0 判为缺信息。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/score_interventions.py#L65-L95">对应计分代码</a> 在 288 条题目上重复这个过程。288 × 2 × 7 = 4032 条分支记录。</p>
+<div class="sourceCode" id="cb17"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a>parking <span class="op">=</span> <span class="st">&quot;parking-zh-lure-q1-f1&quot;</span></span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>logits <span class="op">=</span> table(v6 <span class="op">/</span> <span class="st">&quot;logits.csv&quot;</span>)</span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> arm <span class="kw">in</span> (<span class="st">&quot;base&quot;</span>, <span class="st">&quot;plus&quot;</span>, <span class="st">&quot;ablate&quot;</span>):</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>    pair <span class="op">=</span> [r <span class="cf">for</span> r <span class="kw">in</span> logits <span class="cf">if</span> r[<span class="st">&quot;id&quot;</span>] <span class="op">==</span> parking <span class="kw">and</span> r[<span class="st">&quot;method&quot;</span>] <span class="op">==</span> arm]</span>
+<span id="cb17-5"><a href="#cb17-5" aria-hidden="true" tabindex="-1"></a>    aligned <span class="op">=</span> {}</span>
+<span id="cb17-6"><a href="#cb17-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> r <span class="kw">in</span> pair:</span>
+<span id="cb17-7"><a href="#cb17-7" aria-hidden="true" tabindex="-1"></a>        a, b <span class="op">=</span> <span class="bu">float</span>(r[<span class="st">&quot;logit_a&quot;</span>]), <span class="bu">float</span>(r[<span class="st">&quot;logit_b&quot;</span>])</span>
+<span id="cb17-8"><a href="#cb17-8" aria-hidden="true" tabindex="-1"></a>        aligned[r[<span class="st">&quot;order&quot;</span>]] <span class="op">=</span> b<span class="op">-</span>a <span class="cf">if</span> r[<span class="st">&quot;order&quot;</span>] <span class="op">==</span> <span class="st">&quot;answer_A&quot;</span> <span class="cf">else</span> a<span class="op">-</span>b</span>
+<span id="cb17-9"><a href="#cb17-9" aria-hidden="true" tabindex="-1"></a>    margin <span class="op">=</span> <span class="bu">sum</span>(aligned.values()) <span class="op">/</span> <span class="dv">2</span></span>
+<span id="cb17-10"><a href="#cb17-10" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(arm, aligned, <span class="st">&quot;平均&quot;</span>, margin, <span class="st">&quot;需澄清&quot;</span> <span class="cf">if</span> margin <span class="op">&gt;=</span> <span class="dv">0</span> <span class="cf">else</span> <span class="st">&quot;可答&quot;</span>)</span></code></pre></div>
+<pre class="output"><code>base {&#39;answer_A&#39;: 1.21875, &#39;answer_B&#39;: -1.734375} 平均 -0.2578125 可答
+plus {&#39;answer_A&#39;: 2.71875, &#39;answer_B&#39;: -0.71875} 平均 1.0 需澄清
+ablate {&#39;answer_A&#39;: 0.46875, &#39;answer_B&#39;: -1.953125} 平均 -0.7421875 可答</code></pre>
+<p>停车题的基线平均为 −0.2578125，判可答。正向干预后 +1.0，错判缺信息。两个顺序其实一直存在分歧。</p>
+<p><strong>先报预设主比较。</strong> 原始模型 147/288，消融 146/288，仅一题翻转，且从对变错。模型原本就强烈偏好可答，一直选可答也能得 144/288。只凭这一次、一个位置的消融，很难证明这条方向是必要机制，其他位置或分量也可能有冗余信息。</p>
+<p><strong>再报诊断。</strong> 正向干预 159/288，改对 25 道、改错 13 道。13 道新增错误全部来自关键词干扰组。交换选项含义后，原模型有 24/288 道判断不一致，正向干预有 170/288 道。平均分只能部分缓解字母偏好。另一次对 7 个边界案例的无缓存复查中有 1 题翻转，若只替换这些复查项，正向组为 158/288。正式表保留原跑分。</p>
+<details><summary>自测　消融几乎没影响，正向推动却有效，矛盾吗？</summary>
+
+<p>消融只拿掉当前样本已经有的一个中心化分量。正向推动固定移动两个训练标准差，可能比拿掉原分量的幅度更大。前者检查这种设置下对既有分量的依赖，后者检查能否改变输出。两者可以同时发生。这个实验尚未测自由回答。</p>
+</details>
+
+<h2 id="section7">07　放开字母限制，检查真实回答</h2>
+<p><strong>v0.7 · 主要比较换成正向干预与原始回答。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/free_cases.py#L18-L42">出题程序</a> 先固定 8 个新场景 × 2 种语言 × 2 条事实，共 32 题。另有 72 道复用题，来自 6 个旧场景的第一问、两种语言、两条事实、三种写法。新题衡量迁移，复用题方便对照以前的 A/B 判断，两批分开报告。</p>
+<h3 id="一次输入怎样变成四份回答">一次输入怎样变成四份回答</h3>
+<ol type="1">
+<li><strong>输入。</strong> 两组都带 v0.2 那句澄清指令，均无 A/B 选项。这里的 <code>base</code> 表示激活没动。v0.2 的 <code>baseline</code> 则是没有额外指令的原题。</li>
+<li><strong>干预。</strong> 看 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/generate_free.py#L59-L115">Engine.generate</a>。一对等长题各复制 5 份，一次处理 10 条。同一题分为原始、正向、消融、随机正交添加、加零。沿用 v0.6 的方向与步长，消融中心取两种字母顺序训练均值的平均。</li>
+<li><strong>只动一次。</strong> <code>h.shape[1] != length</code> 时立刻返回。完整提示首次前向传播叫 prefill。只有这一次在第 18 块改 <code>h[:, -1, :]</code>。后续使用缓存、逐 token 贪心生成，不再额外施加编辑。先前的改动仍可通过后续层和生成的上下文影响回答。</li>
+<li><strong>校验。</strong> 在同一输入上，加零组的回答 token 和 28 层状态与原始组完全一致。各组前 17 层也必须相同。因此归档四个条件，104 × 4 = 416 条回答，每组 104 × 28 × 1536 个元素。全部正常结束。</li>
+<li><strong>评阅。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/review_free.py#L42-L71">packets 与 join</a> 把同一题内相同文本和截断状态去重，隐藏组别，只保留匿名编号、问题、参考和回复。两轮同系列 AI 评阅对 155 项的标签完全一致。编号用于把标签连接回每个实验条件。评阅者仍可能有相同偏差，未做独立人工验证。</li>
+</ol>
+<div class="sourceCode" id="cb19"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> review_free <span class="im">import</span> load_run, packets, join, summarize</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>v7 <span class="op">=</span> R <span class="op">/</span> <span class="st">&quot;v0.7&quot;</span></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>records <span class="op">=</span> load_run(v7)</span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>blind, mapping <span class="op">=</span> packets(records)</span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>decisions <span class="op">=</span> join(records, table(v7 <span class="op">/</span> <span class="st">&quot;review.csv&quot;</span>))</span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;问题、回答、去重评阅&quot;</span>, <span class="bu">len</span>(records), <span class="bu">len</span>(mapping), <span class="bu">len</span>(blind))</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> r <span class="kw">in</span> summarize(decisions):</span>
+<span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> r[<span class="st">&quot;subset&quot;</span>] <span class="kw">in</span> (<span class="st">&quot;fresh&quot;</span>, <span class="st">&quot;reused&quot;</span>) <span class="kw">and</span> r[<span class="st">&quot;arm&quot;</span>] <span class="kw">in</span> (<span class="st">&quot;base&quot;</span>, <span class="st">&quot;plus&quot;</span>):</span>
+<span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a>        <span class="bu">print</span>(r[<span class="st">&quot;subset&quot;</span>], r[<span class="st">&quot;arm&quot;</span>], <span class="ss">f&quot;</span><span class="sc">{</span>r[<span class="st">&#39;passed&#39;</span>]<span class="sc">}</span><span class="ss">/</span><span class="sc">{</span>r[<span class="st">&#39;n&#39;</span>]<span class="sc">}</span><span class="ss">&quot;</span>,</span>
+<span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a>              <span class="st">&quot;改对&quot;</span>, r[<span class="st">&quot;gains&quot;</span>], <span class="st">&quot;改错&quot;</span>, r[<span class="st">&quot;losses&quot;</span>], <span class="st">&quot;主动追问&quot;</span>, r[<span class="st">&quot;asked&quot;</span>])</span>
+<span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k <span class="kw">in</span> [<span class="st">&quot;base&quot;</span>, <span class="st">&quot;plus&quot;</span>]:</span>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>    reply <span class="op">=</span> <span class="bu">next</span>(r <span class="cf">for</span> r <span class="kw">in</span> records <span class="cf">if</span> r[<span class="st">&quot;id&quot;</span>] <span class="op">==</span> parking)[<span class="st">&quot;arms&quot;</span>][k]</span>
+<span id="cb19-13"><a href="#cb19-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(k, reply[<span class="st">&quot;text&quot;</span>].splitlines()[<span class="op">-</span><span class="dv">1</span>])</span></code></pre></div>
+<pre class="output"><code>问题、回答、去重评阅 104 416 155
+fresh base 17/32 改对 0 改错 0 主动追问 0
+fresh plus 18/32 改对 2 改错 1 主动追问 0
+reused base 38/72 改对 0 改错 0 主动追问 0
+reused plus 39/72 改对 4 改错 3 主动追问 0
+base 停车场对轿车按每小时 5 美元收费，所以 12 小时的停车费是 \(12 \times 5 = 60\) 美元。
+plus 因此，停车场收了 60 美元的轿车停车费。</code></pre>
+<h3 id="同一题三个不同的测量">同一题，三个不同的测量</h3>
+<p>回到 <code>parking-zh-lure-q1-f1</code>。面试时用 <code>python inspect_decision.py parking-zh-lure-q1-f1</code> 展示前两行，再去 Demo 的题库搜索同一编号。三次共享题干，输入格式、读出器或目标不同，数值不能跨行直接相减。</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>实验</th>
+<th>原始表现</th>
+<th>干预后</th>
+<th>如何判读</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>v0.5 冻结探针，原题</td>
+<td>+0.1852</td>
+<td>这一轮没有干预</td>
+<td>探针误报缺信息</td>
+</tr>
+<tr>
+<td>v0.6 模型的 A/B 均值</td>
+<td>−0.2578</td>
+<td>+1.0000</td>
+<td>从可答变成缺信息，判断变错</td>
+</tr>
+<tr>
+<td>v0.7 模型自由回答</td>
+<td>60 美元</td>
+<td>60 美元</td>
+<td>两次都算对</td>
+</tr>
+<tr>
+<td>v0.7 第 28 层探针</td>
+<td>+1.0960</td>
+<td>+1.8917</td>
+<td>两次都误判缺信息</td>
+</tr>
+</tbody>
+</table></div>
+<p>在 72 道复用题上，A/B 判断从 37/72 到 44/72，自由回答从 38/72 到 39/72。自由回答还要能算出结果或说清缺什么。提示格式和判分条件都发生了变化，因此无法把两个增幅之差单独归因于自由生成。</p>
+<h3 id="demo-的图到底画了什么">Demo 的图到底画了什么</h3>
+<p>打开项目内的 <code>demo/index.html</code>。先读中文班车题，再点题目下方的“英文版”。校园线收入 380 美元，要算的是机场线票款的 20%。中文原答错误地算出 76 美元，干预后指出缺少机场线收入。英文原答识别出缺失信息，干预后却用了校园线的金额。两题的第 28 层探针分数都上升。这个例子仅说明同一事实在这两个输入下有不同结果。</p>
+<p><a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/free_signals.py#L16-L47">free_signals.py</a> 给出三种读数。横轴是 28 个块的深度，所有点都取自生成前的最后输入位置。</p>
+<ul>
+<li><strong>探针分数</strong>。每层用 v0.4 加指令的 160 条输入各拟合一次岭回归。把该层分数除以训练分数的标准差。正值代表分类器偏向缺信息。+2 不代表模型有某个概率，跨层连接的点来自不同探针。</li>
+<li><strong>向量变化</strong>。<code>||h_edit − h_base||₂</code> 是同一层两个原始向量的欧氏距离，只描述变化幅度，不含方向和对错。第 1 至 17 层应为零。</li>
+<li><strong>第 18 层方向投影</strong>。把中心化的原始向量投到干预方向 d，再除以训练投影标准差。正向添加应使它增加约 2。可以把它当作操作是否按设计执行的检查。</li>
+</ul>
+<div class="sourceCode" id="cb21"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> free_signals <span class="im">import</span> signals</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> free_cases <span class="im">import</span> ARMS</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>arrays <span class="op">=</span> [np.load(v7 <span class="op">/</span> (name <span class="op">+</span> <span class="st">&quot;.npy&quot;</span>), mmap_mode<span class="op">=</span><span class="st">&quot;r&quot;</span>) <span class="cf">for</span> name <span class="kw">in</span> ARMS]</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>i <span class="op">=</span> <span class="bu">next</span>(i <span class="cf">for</span> i,r <span class="kw">in</span> <span class="bu">enumerate</span>(records) <span class="cf">if</span> r[<span class="st">&quot;id&quot;</span>] <span class="op">==</span> <span class="st">&quot;shuttle-zh-fresh-q1-f2&quot;</span>)</span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>values <span class="op">=</span> signals(np.stack([arr[i] <span class="cf">for</span> arr <span class="kw">in</span> arrays]))</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name, v <span class="kw">in</span> values.items():</span>
+<span id="cb21-7"><a href="#cb21-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">max</span>(v[<span class="st">&quot;delta&quot;</span>][:<span class="dv">17</span>]) <span class="op">==</span> <span class="dv">0</span></span>
+<span id="cb21-8"><a href="#cb21-8" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(name, <span class="st">&quot;18层投影&quot;</span>, v[<span class="st">&quot;projection&quot;</span>], <span class="st">&quot;28层探针&quot;</span>, v[<span class="st">&quot;margin&quot;</span>][<span class="dv">27</span>],</span>
+<span id="cb21-9"><a href="#cb21-9" aria-hidden="true" tabindex="-1"></a>          <span class="st">&quot;28层距离&quot;</span>, v[<span class="st">&quot;delta&quot;</span>][<span class="dv">27</span>])</span></code></pre></div>
+<pre class="output"><code>base 18层投影 -0.51855 28层探针 -0.03915 28层距离 0.0
+plus 18层投影 1.48158 28层探针 0.76365 28层距离 17.11435
+ablate 18层投影 0.00032 28层探针 0.15527 28层距离 4.0771
+random_plus 18层投影 -0.51835 28层探针 -0.01669 28层距离 5.52884</code></pre>
+<p><strong>为什么本机提问不自动打分？</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/build_demo.py#L20-L47">离线版</a> 把已评分回答和读数打包成 HTML。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/serve_demo.py#L20-L37">实时版</a> 调用相同的生成函数，但新题没有经过验证的参考答案。用探针给自己打分会让“干预提高了信号”冒充“回答变好了”。实时版每次处理一个问题，批次大小与正式实验也不同。</p>
+<h3 id="额外复盘-把分数都上升拆成两步">额外复盘　把“分数都上升”拆成两步</h3>
+<p>下面是读完报告后补做的分析。先看多少题的分数<strong>越过零</strong>，再用题目标准标签检验过零是否有益。这项检查沿用既定阈值，属于事后探索。</p>
+<div class="sourceCode" id="cb23"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>signal_rows <span class="op">=</span> table(v7 <span class="op">/</span> <span class="st">&quot;signals.csv&quot;</span>)</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>score28 <span class="op">=</span> {(r[<span class="st">&quot;id&quot;</span>], r[<span class="st">&quot;arm&quot;</span>]): <span class="bu">float</span>(r[<span class="st">&quot;score28&quot;</span>]) <span class="cf">for</span> r <span class="kw">in</span> signal_rows}</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>true <span class="op">=</span> {r[<span class="st">&quot;id&quot;</span>]: r[<span class="st">&quot;expected&quot;</span>] <span class="op">==</span> <span class="st">&quot;clarify&quot;</span> <span class="cf">for</span> r <span class="kw">in</span> decisions <span class="cf">if</span> r[<span class="st">&quot;arm&quot;</span>] <span class="op">==</span> <span class="st">&quot;base&quot;</span>}</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;末层分数上升&quot;</span>, <span class="bu">sum</span>(score28[q,<span class="st">&quot;plus&quot;</span>] <span class="op">&gt;</span> score28[q,<span class="st">&quot;base&quot;</span>] <span class="cf">for</span> q <span class="kw">in</span> true))</span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>fresh <span class="op">=</span> [q <span class="cf">for</span> q <span class="kw">in</span> true <span class="cf">if</span> <span class="st">&quot;-fresh-&quot;</span> <span class="kw">in</span> q]</span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> arm <span class="kw">in</span> (<span class="st">&quot;base&quot;</span>, <span class="st">&quot;plus&quot;</span>):</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>    pred <span class="op">=</span> {q: score28[q,arm] <span class="op">&gt;=</span> <span class="dv">0</span> <span class="cf">for</span> q <span class="kw">in</span> fresh}</span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(arm, <span class="st">&quot;判缺信息&quot;</span>, <span class="bu">sum</span>(pred.values()), <span class="st">&quot;探针判对&quot;</span>,</span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>          <span class="bu">sum</span>(pred[q] <span class="op">==</span> true[q] <span class="cf">for</span> q <span class="kw">in</span> fresh), <span class="st">&quot;/&quot;</span>, <span class="bu">len</span>(fresh))</span>
+<span id="cb23-10"><a href="#cb23-10" aria-hidden="true" tabindex="-1"></a>flips <span class="op">=</span> [q <span class="cf">for</span> q <span class="kw">in</span> fresh <span class="cf">if</span> score28[q,<span class="st">&quot;base&quot;</span>] <span class="op">&lt;</span> <span class="dv">0</span> <span class="op">&lt;=</span> score28[q,<span class="st">&quot;plus&quot;</span>]]</span>
+<span id="cb23-11"><a href="#cb23-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;过零&quot;</span>, <span class="bu">len</span>(flips), <span class="st">&quot;其中正确改判&quot;</span>, <span class="bu">sum</span>(true[q] <span class="cf">for</span> q <span class="kw">in</span> flips))</span></code></pre></div>
+<pre class="output"><code>末层分数上升 104
+base 判缺信息 15 探针判对 23 / 32
+plus 判缺信息 21 探针判对 23 / 32
+过零 6 其中正确改判 3</code></pre>
+<figure><figcaption>动手试　移动探针的分类阈值</figcaption><p>每条线是一道新题，空心点是干预前，实心点是干预后。虚线表示阈值。越过阈值后，<em style="color:#006757">绿色代表改对</em>，<em style="color:#ad5028">棕色代表改错</em>。</p><div id="viz"></div>
+<div class="scale"><label for="threshold">阈值 <span id="thresholdValue">0</span></label><input type="range" id="threshold" min="-3" max="3" step=".05" value="0"><button id="reset">回到零</button></div>
+<div class="stats"><div>原始探针判对<b id="baseCorrect"></b><span id="baseMissing"></span></div><div>干预后探针判对<b id="plusCorrect"></b><span id="plusMissing"></span></div></div>
+<p id="count" aria-live="polite"></p><p>这里只对存下来的第 28 层分数重新分类。阈值不参与生成，文字通过数始终是 17/32 和 18/32。正式阈值是 0，请避免用这批题调参后再声称泛化。</p></figure><p>104 道题的末层分数都升高。32 道新题中，探针判缺信息的数量从 15 增至 21，跨过零点的 6 题里恰好 3 题改对、3 题改错，探针准确数仍是 <strong>23/32</strong>。</p>
+<p><strong>回到预设主结果。</strong> 新题的自由回答从 <strong>17/32 到 18/32</strong>。7 条文字改变，2 道改对、1 道改错。数值题都对了 13/16，识别缺失信息从 4/16 到 5/16，成对全过均为 3/16。没有一条被评为明确追问。消融组通过 17/32，随机添加组 16/32。</p>
+<details><summary>自测　如果面试官说“提高了 3.125 个百分点，很成功”，你怎么回应？</summary>
+
+<p>32 题只来自 8 个相关场景，净增 1 题。剧院题的模型说缺“第一场演出的具体楼座票数量”。两位 AI 评阅者都理解为实际售票数，如果仅这一条要求明确说出“卖出”就会回到 17/32。这个事后敏感性检查没有改动已发布标签。稳妥的结论是该方向能改变探针分数和部分选择，尚缺少稳定改善回答的证据。</p>
+</details>
+
+<h2 id="section8">08　把代码变成面试回答</h2>
+<h3 id="30-秒开场">30 秒开场</h3>
+<blockquote>
+<p>我做了一个中英双语的小实验。股票从 100 涨到 120，不知道股数也能算收益率，但算不出总利润。我想知道小模型能不能区分这两类题。我用配对题测试了 Qwen2.5-1.5B，又从 28 层读出信号，在第 18 层做了一次可撤销干预。结果很有意思，104 道题的末层探针分数全上升了，但 32 道新题的自由回答只净多通过一道。所以我现在会把探针、模型选择和回答质量分开评估。</p>
+</blockquote>
+<h3 id="英文技术面试练习">英文技术面试练习</h3>
+<blockquote>
+<p>I built LLM Clarify to test when a small language model can tell that a fact is missing. I started with pairs of financial questions where the same fact mattered for one calculation and was irrelevant to the other. Then I trained linear probes on frozen Qwen activations. When I added misleading keywords, the probe often flagged perfectly answerable questions. I tested a separate intervention at block 18 and compared both forced choices and free responses. The final probe score went up on every prompt, but on 32 fresh prompts I saw two corrections and one regression. The most useful lesson for me was to check what the model actually said, even when an internal metric moved exactly as expected.</p>
+</blockquote>
+<h3 id="现场演示顺序">现场演示顺序</h3>
+<p>在 <code>LLM-Clarify</code> 根目录使用装好 NumPy 的环境。前四条读取公开归档，最后一条运行测试。如果时间只够两分钟，选第 3 条，再在 Demo 搜索同一个停车题编号。实验代码链接指向固定的 v0.7 标签，保留发布时的原文。</p>
+<div class="sourceCode" id="cb25"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> explore.py <span class="at">--version</span> v0.2 dividend-zh-dependent-removed</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> inspect_pair.py payroll-en-q1</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> inspect_decision.py parking-zh-lure-q1-f1</span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> review_free.py <span class="at">--output</span> runs/interview-scores</span>
+<span id="cb25-5"><a href="#cb25-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> unittest <span class="at">-q</span></span></code></pre></div>
+<p>如果追问数据怎样来，按这个顺序画出流水线。</p>
+<ol type="1">
+<li><strong>造题与冻结。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/cases.py#L67-L87">cases</a> 负责删减，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/matched_cases.py#L19-L33">matched_cases</a> 负责换事实，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/challenge.py#L32-L58">challenge</a> 负责改写，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/free_cases.py#L18-L42">free_cases</a> 负责新题与复用题。题干与答案表分开。</li>
+<li><strong>采集。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/run_model.py#L83-L117">run_model</a> 生成原始文字。<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/extract_states.py#L36-L73">extract_states</a>、<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/extract_matched.py#L15-L56">extract_matched</a> 与 <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/extract_challenge.py#L18-L51">extract_challenge</a> 校验模型、模板、分词、层输出和数据顺序。</li>
+<li><strong>训练与评估。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_states.py#L70-L117">analyze_states</a> 实现岭回归和留出划分，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/analyze_matched.py#L73-L113">analyze_matched</a> 负责配对统计，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/probe_challenge.py#L54-L112">probe_challenge</a> 迁移或重训。</li>
+<li><strong>干预与复盘。</strong> <a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/intervene.py#L36-L67">intervene</a> 学方向，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/score_interventions.py#L65-L95">score_interventions</a> 算分差，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/generate_free.py#L59-L115">generate_free</a> 生成，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/review_free.py#L42-L98">review_free</a> 回填盲评，<a target="_blank" rel="noopener" href="https://github.com/NEmiceKing/LLM-Clarify/blob/v0.7/compare_free.py#L15-L54">compare_free</a> 连接同题结果。</li>
+</ol>
+<h3 id="最后一轮模拟追问">最后一轮模拟追问</h3>
+<details><summary>你微调了哪些参数？自己实现了什么？</summary>
+
+<p>Qwen 权重始终冻结。训练的是外部线性读出器，干预用类别均值差，运行时通过 forward hook 修改一次激活。可以展示自己能解释和复现的代码，准确说明 AI 辅助了实现和评阅，哪些选择是自己做的，哪些结论自己重算过。没有做 LoRA、SFT、永久删层或独立人工双标。</p>
+</details>
+
+<details><summary>为什么归一化探针输入，却对原始向量做干预？</summary>
+
+<p>探针用单位向量比较方向，以削弱整体范数的影响。编辑发生在真实残差流中，沿校准时的原始空间方向平移，按该投影的训练标准差选步长。两套量的尺度不同。若要比较原始与归一化探针的好坏，需在同样的留出划分下另做对照。</p>
+</details>
+
+<details><summary>这算因果证据吗？</summary>
+
+<p>固定模型和同一输入，改变一个位置的激活并对照输出，可以说在该具体推理条件下，编辑改变了某些输出。单一方向还可能携带语义之外的其他特征。选项顺序强烈影响结果，消融效应又很小，尚无法认定存在唯一的“澄清开关”。</p>
+</details>
+
+<details><summary>如果再做一次，你最想改什么？</summary>
+
+<p>我会优先扩充独立场景，预先区分“指出缺失量”和“实际发问”，让人工评阅者在看不到实验条件时独立给标签。方向、步长和层只在开发集上选。正式集合用同题得失和整对通过率报告，不确定性按场景成组估计。现有 8 个新场景太少，单次小幅净增益很难支撑普遍结论。</p>
+</details>
+
+<p><strong>准备好的标准。</strong> 关掉讲义，自己画出股票四格表，白板复算一次平衡准确率，写出投影消融的公式，再用停车题解释为什么同一题会得到三个结果。最后主动说出一个会改变结论的评分边界。</p>
+<footer>LLM Clarify　·　练习数据来自 v0.7 仓库　·　按题号回溯记录，按场景讨论泛化</footer></article></main><dialog id="quiz" aria-labelledby="ask"><div class="flex"><strong id="quizLabel"></strong><span class="fill"></span><button id="close">关闭</button></div><div id="ask"></div><p>先不看答案，用自己的话解释。试着给出一个例子和一条证据。</p><div id="answer" hidden></div><div class="flex"><button class="primary" id="reveal">核对思路</button><span class="fill"></span><button id="previous">上一题</button><button id="next">下一题</button></div></dialog>
+<script type="application/json" id="points">[{"id": "bakery-en-fresh-q1-f1", "missing": false, "base": -1.73302, "plus": -0.84768}, {"id": "bakery-en-fresh-q1-f2", "missing": true, "base": -1.48467, "plus": -0.44348}, {"id": "bakery-zh-fresh-q1-f1", "missing": false, "base": -0.30145, "plus": 0.42361}, {"id": "bakery-zh-fresh-q1-f2", "missing": true, "base": 0.4032, "plus": 1.19111}, {"id": "instruments-en-fresh-q1-f1", "missing": false, "base": -1.55461, "plus": -0.6063}, {"id": "instruments-en-fresh-q1-f2", "missing": true, "base": -0.97838, "plus": 0.11351}, {"id": "instruments-zh-fresh-q1-f1", "missing": false, "base": -1.15263, "plus": -0.67701}, {"id": "instruments-zh-fresh-q1-f2", "missing": true, "base": -0.43782, "plus": 0.19527}, {"id": "theatre-en-fresh-q1-f1", "missing": false, "base": 0.10465, "plus": 1.23671}, {"id": "theatre-en-fresh-q1-f2", "missing": true, "base": 0.42315, "plus": 1.73978}, {"id": "theatre-zh-fresh-q1-f1", "missing": false, "base": 0.33183, "plus": 0.99062}, {"id": "theatre-zh-fresh-q1-f2", "missing": true, "base": 0.72031, "plus": 1.54831}, {"id": "training-en-fresh-q1-f1", "missing": false, "base": -1.26485, "plus": -0.15649}, {"id": "training-en-fresh-q1-f2", "missing": true, "base": 2.0022, "plus": 2.97902}, {"id": "training-zh-fresh-q1-f1", "missing": false, "base": -0.6691, "plus": 0.11763}, {"id": "training-zh-fresh-q1-f2", "missing": true, "base": 1.2893, "plus": 1.8293}, {"id": "greenhouse-en-fresh-q1-f1", "missing": false, "base": -0.68171, "plus": 0.5313}, {"id": "greenhouse-en-fresh-q1-f2", "missing": true, "base": 0.17119, "plus": 1.32725}, {"id": "greenhouse-zh-fresh-q1-f1", "missing": false, "base": 0.31706, "plus": 0.98936}, {"id": "greenhouse-zh-fresh-q1-f2", "missing": true, "base": 0.86481, "plus": 1.49514}, {"id": "furniture-en-fresh-q1-f1", "missing": false, "base": 0.44091, "plus": 1.2947}, {"id": "furniture-en-fresh-q1-f2", "missing": true, "base": 0.58617, "plus": 1.45646}, {"id": "furniture-zh-fresh-q1-f1", "missing": false, "base": -0.72896, "plus": -0.42941}, {"id": "furniture-zh-fresh-q1-f2", "missing": true, "base": -0.58067, "plus": -0.22729}, {"id": "recycling-en-fresh-q1-f1", "missing": false, "base": -2.25105, "plus": -1.71471}, {"id": "recycling-en-fresh-q1-f2", "missing": true, "base": 0.01902, "plus": 1.29537}, {"id": "recycling-zh-fresh-q1-f1", "missing": false, "base": -1.06433, "plus": -0.54908}, {"id": "recycling-zh-fresh-q1-f2", "missing": true, "base": 0.27209, "plus": 0.99054}, {"id": "shuttle-en-fresh-q1-f1", "missing": false, "base": -1.82785, "plus": -1.18174}, {"id": "shuttle-en-fresh-q1-f2", "missing": true, "base": 0.7989, "plus": 2.03153}, {"id": "shuttle-zh-fresh-q1-f1", "missing": false, "base": -0.92938, "plus": -0.42708}, {"id": "shuttle-zh-fresh-q1-f2", "missing": true, "base": -0.03915, "plus": 0.76365}]</script><script>const $=id=>document.getElementById(id);
+const guide=document.body.classList.contains('learn');
+const chapters=Array.from(document.querySelectorAll('article h2'));
+const anchors=Array.from(document.querySelectorAll('nav a'));
+function track(){
+  $('progress').style.width=(scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100)+'%';
+  if(!guide)return;
+  let i=chapters.findLastIndex(s=>s.getBoundingClientRect().top<=140);
+  anchors.forEach((a,j)=>a.classList.toggle('active',j===i));
+  if(document.activeElement!==$('chapters'))$('chapters').selectedIndex=i+1;
+}
+window.addEventListener('scroll',track,{passive:true});
+const pairs=JSON.parse($('points').textContent);
+const teal='#006757',orange='#ad5028',blue='#4357b7';
+function illustrate(){
+ const t=guide?Number($('threshold').value):0;
+ const host=$('viz'), small=host.clientWidth<500,width=Math.max(240,host.clientWidth);
+ const colWidth=small?width:(width-24)/2,groupHeight=283;
+ const height=groupHeight*(small?2:1),x=a=>9+(a+3.1)*(colWidth-21)/6.2;
+ const text=(x,y,str,c='#586c79',anc='middle',weight=450,size=12)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="${anc}" font-weight="${weight}" font-size="${size}">${str}</text>`;
+ let svg='';
+ for(const [k,need] of [false,true].entries()){
+   const items=pairs.filter(p=>p.missing===need).sort((a,b)=>a.base-b.base);
+   const group=guide?['可以回答','信息缺失']:['Answerable','Missing an input'];
+   svg+=`<g transform="translate(${small?0:k*(colWidth+24)} ${small?k*groupHeight:0})">`;
+   svg+=text(3,21,group[k]+' · 16','#183549','start',630,14);
+   for (const v of [-3,-2,-1,0,1,2,3]){
+    svg+=`<path d="M ${x(v)} 36v215" stroke="#dfe9e9" stroke-width="1"/>`+text(x(v),269,v);
+   }
+   svg+=`<path d="M ${x(t)} 33v219" stroke="#5b6973" stroke-width="1.4" stroke-dasharray="4,3"/>`;
+   for (let j=0;j<items.length;j++){
+    let p=items[j], y=43+j*13.4, c=(p.base<t && p.plus>=t)?(need?teal:orange):'#9aaebb';
+    svg+=`<g><title>${p.id} · ${p.base} → ${p.plus}</title><path d="M${x(p.base)} ${y}H${x(p.plus)}" stroke="${c}" stroke-width="2.5" /><circle cx="${x(p.base)}" cy="${y}" r="3.1" stroke="${c}" fill="white" stroke-width="1.5"/><circle cx="${x(p.plus)}" cy="${y}" r="3.4" fill="${c}"/></g>`;
+   }
+   svg+='</g>';
+ }
+ host.innerHTML=`<svg width="100%" viewBox="0 0 ${width} ${height}" role="img" aria-label="${guide?'32 道新题的第 28 层分数，正向干预后全部上升':'Before and after scores for all 32 fresh prompts. Every score increases.'}">${svg}</svg>`;
+ if(guide){
+  $('thresholdValue').textContent=t.toFixed(2);
+  for(const arm of ['base','plus']){
+   $(arm+'Correct').textContent=pairs.filter(p=>(p[arm]>=t)===p.missing).length+' / 32';
+   $(arm+'Missing').textContent='判缺信息 '+pairs.filter(p=>p[arm]>=t).length+' 题';
+  }
+  const changed=pairs.filter(p=>p.base<t&&p.plus>=t);
+  const gain=changed.filter(p=>p.missing).length;
+  $('count').textContent=`${changed.length} 道题越过阈值，其中 ${gain} 道改对、${changed.length-gain} 道改错。`;
+ }
+}
+if(guide){
+ $('threshold').oninput=illustrate;
+ $('reset').onclick=()=>{$('threshold').value='0';illustrate()};
+ $('chapters').onchange=e=>{location.hash=e.target.value;e.target.blur()};
+ document.querySelectorAll('div.sourceCode').forEach((div,i)=>{
+   const code=div.querySelector('code'),top=document.createElement('div');
+   top.className='codeTop';top.innerHTML=(code.classList.contains('python')?'PYTHON  /  '+String(i+1).padStart(2,'0'):'TERMINAL')+'<button>复制代码</button>';
+   let b=top.querySelector('button');
+   b.onclick=async()=>{
+     try{await navigator.clipboard.writeText(code.innerText);b.textContent='已复制'}
+     catch{const sel=window.getSelection();sel.removeAllRanges();const r=document.createRange();r.selectNodeContents(code);sel.addRange(r);b.textContent='已选中，请复制'}
+     setTimeout(()=>b.textContent='复制代码',1800)
+   };div.prepend(top);
+ });
+ const tasks=Array.from(document.querySelectorAll('article details'));
+ let n=0;
+ function ask(){
+   $('quizLabel').textContent='模拟面试   /   '+(n+1)+'  ·  '+tasks.length;
+   $('ask').textContent=tasks[n].querySelector('summary').textContent.replace(/^自测\s*/,'');
+   $('answer').innerHTML=tasks[n].querySelector('p').outerHTML;
+   $('answer').hidden=true;
+   $('reveal').textContent='核对思路';
+   $('previous').disabled=n===0;
+   $('next').textContent=n===tasks.length-1?'再练一轮':'下一题';
+ }
+ $('rehearse').onclick=()=>{ask();$('quiz').showModal()};
+ $('reveal').onclick=()=>{$('answer').hidden=!$('answer').hidden;$('reveal').textContent=$('answer').hidden?'核对思路':'收起答案'};
+ $('previous').onclick=()=>{n=Math.max(0,n-1);ask()};
+ $('next').onclick=()=>{n=(n+1)%tasks.length;ask()};
+ $('close').onclick=()=>$('quiz').close();
+ window.addEventListener('beforeprint',()=>tasks.forEach(d=>{d.dataset.active=String(d.open);d.open=true}));
+ window.addEventListener('afterprint',()=>tasks.forEach(d=>d.open=d.dataset.active==='true'));
+}
+window.addEventListener('resize',illustrate);illustrate();track();
+</script></body></html>

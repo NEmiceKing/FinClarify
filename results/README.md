@@ -38,7 +38,7 @@ With the extra instruction, successful replies rose from **33/40 to 35/40** unde
 
 For the **32 matched questions that both versions finished**, the original scored **32/32** and the instructed version **29/32**. On the five missing-input questions in that subset, both scored 5/5. All three regressions were unnecessary requests on Chinese prompts, across just two scenarios. Excluding cutoffs changes the sample and can favor easier questions.
 
-The number of cash dividends does not reveal the amount paid. In `dividend-en-dependent-removed`, the instructed response states an assumption of USD 1 and reports 11%. The label is `conditional` because the assumption is explicit. That answer earns no credit. If you would classify the final line as an unsupported claim, [share your reasoning](https://github.com/NEmiceKing/FinClarify/issues/new?title=Review%20dividend-en-dependent-removed).
+The number of cash dividends does not reveal the amount paid. In `dividend-en-dependent-removed`, the instructed response states an assumption of USD 1 and reports 11%. The label is `conditional` because the assumption is explicit. That answer earns no credit. If you would classify the final line as an unsupported claim, [share your reasoning](https://github.com/NEmiceKing/LLM-Clarify/issues/new?title=Review%20dividend-en-dependent-removed).
 
 ## What happens with more room?
 

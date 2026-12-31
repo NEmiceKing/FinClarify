@@ -1,4 +1,4 @@
-# FinClarify v0.4 实验课 · 控制输入长度后，探针还能判断是否需要追问吗？
+# LLM Clarify v0.4 实验课 · 控制输入长度后，探针还能判断是否需要追问吗？
 
 [英文实验报告](README.md) · [实验方案](PROTOCOL.md) · [v0.3 教程](../v0.3/GUIDE.zh.md)
 
@@ -14,7 +14,7 @@
 ## 1　先用本机环境看一对题
 
 ```bash
-cd "$HOME/Desktop/Quantitative Finance/FinClarify"
+cd "$HOME/Desktop/Quantitative Finance/LLM-Clarify"
 source .venv/bin/activate
 python inspect_pair.py shares-zh-q1
 ```

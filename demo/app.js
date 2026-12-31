@@ -65,7 +65,7 @@ function guide(){
   <h3>${t('按相同题目比较通过数','Passes on identical questions')}</h3>
   ${Object.keys(actions).map(k=>`<div class="row result" style="display:flex"><b>${tr(actions[k])}</b><span>${t('新题','New')} ${score('fresh',k).passed}/32 · ${t('复用','Reused')} ${score('reused',k).passed}/72</span></div>`).join('')}
   <p>${t('原始回答和干预回答都含相同指令。已保存的回答由两次隐藏干预条件的 AI 评阅打分。正确数值、指出必要缺失信息或提出对应追问均算通过。新输入不做自动评分。','Both arms use the same instruction. Two arm-blind AI reviews graded the saved replies. Correct values, identifying the required input or asking for it count as passes. Custom input receives no automatic grade.')}</p>
-  <a href="https://github.com/NEmiceKing/FinClarify/tree/v0.7/results/v0.7" rel="noopener noreferrer" target="_blank">${t('查看完整实验记录','Read the complete study')} ↗</a>`);
+  <a href="https://github.com/NEmiceKing/LLM-Clarify/tree/main/results/v0.7" rel="noopener noreferrer" target="_blank">${t('查看完整实验记录','Read the complete study')} ↗</a>`);
 }
 function renderPrompt(){
   const r=all[index];
@@ -94,7 +94,7 @@ function renderCustom(){
     if(!draft.trim())return input.focus();
     $('error').textContent='';busy=true;generated=null;render();
     try{
-      const result=await fetch('/api/compare',{method:'POST',headers:{'Content-Type':'application/json','X-FinClarify':'local'},body:JSON.stringify({prompt:draft.trim()})});
+      const result=await fetch('/api/compare',{method:'POST',headers:{'Content-Type':'application/json','X-LLM-Clarify':'local'},body:JSON.stringify({prompt:draft.trim()})});
       const json=await result.json();if(!result.ok)throw Error(json.error);
       generated=json;layer=18;
     }catch(e){if(live)$('error').textContent=e.message}
@@ -184,7 +184,7 @@ function render(){
   $('title').textContent=t('自由生成实验室','Free generation lab');
   $('subtitle').textContent=t('Qwen2.5-1.5B-Instruct　·　28 层　·　第 18 层干预','Qwen2.5-1.5B-Instruct  ·  28 layers  ·  Intervention at layer 18');
   segment('mode',[['replay',icon('play')+t('实验回放','Replay')],['live',icon('edit')+t('本机提问','Local prompt')]],live?'live':'replay',key=>{live=key==='live';$('error').textContent='';render()});
-  $('source').textContent=t('FinClarify v0.7 · 104 道合成题 · 回放标签来自 AI 盲评','FinClarify v0.7 · 104 synthetic prompts · Arm-blind AI review');
+  $('source').textContent=t('LLM Clarify v0.7 · 104 道合成题 · 回放标签来自 AI 盲评','LLM Clarify v0.7 · 104 synthetic prompts · Arm-blind AI review');
   $('report').textContent=t('实验报告 ↗','Study report ↗');
   renderPrompt();renderResults();
 }

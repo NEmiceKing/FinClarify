@@ -7,7 +7,7 @@ v0.5 在模型外部训练一个分类器，检查能否从向量里读出“需
 ## 1　先看一条真的翻转记录
 
 ```bash
-cd "$HOME/Desktop/Quantitative Finance/FinClarify"
+cd "$HOME/Desktop/Quantitative Finance/LLM-Clarify"
 source .venv/bin/activate
 python inspect_decision.py courier-zh-synonym-q2-f1
 ```

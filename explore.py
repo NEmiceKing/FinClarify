@@ -45,7 +45,7 @@ def main():
     notes = followup_notes(args.version, case_id) if args.extended else {}
     review = reviews[case_id]
     key = keys[case_id]
-    print(f"FinClarify · {MODELS[args.version]} · {case_id}")
+    print(f"LLM Clarify · {MODELS[args.version]} · {case_id}")
     print(f"\nPrompt / 题目\n{prompts[case_id]}")
     print(f"\nReference / 参考: {key['expected']} — {key['reference']}")
     for name, title in [("baseline", "原始提问"), ("instruction", "加提示词")]:

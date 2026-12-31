@@ -30,13 +30,13 @@ class Chart(Figure):
     def __init__(self, title, description, version, height):
         self.elements = [
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" role="img">',
-            f"<title>{title} · FinClarify {version} · Qwen2.5 1.5B</title>",
+            f"<title>{title} · LLM Clarify {version} · Qwen2.5 1.5B</title>",
             f"<desc>{description}</desc>",
             f'<rect width="{WIDTH}" height="{height}" rx="14" fill="#f8fafc"/>',
             '<g font-family="Arial, Helvetica, sans-serif">',
         ]
         self.text(28, 40, title, 25, INK, "start", 700)
-        self.text(WIDTH - 28, 38, f"Qwen2.5 1.5B  /  FinClarify {version}", 15, MUTED, "end", 600)
+        self.text(WIDTH - 28, 38, f"Qwen2.5 1.5B  /  LLM Clarify {version}", 15, MUTED, "end", 600)
 
     def box(self, x, y, w, h, fill, radius=4):
         self.elements.append(f'<rect x="{x:g}" y="{y:g}" width="{w:g}" height="{h:g}" '

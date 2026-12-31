@@ -1,4 +1,4 @@
-"""Serve only the local FinClarify demo. Custom questions stay in memory."""
+"""Serve only the local LLM Clarify demo. Custom questions stay in memory."""
 
 import argparse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -68,7 +68,7 @@ class Handler(BaseHTTPRequestHandler):
         host = self.headers.get("Host")
         if (self.path != "/api/compare" or host not in self.server.hosts
                 or self.headers.get("Origin") != "http://" + host
-                or self.headers.get("X-FinClarify") != "local"
+                or self.headers.get("X-LLM-Clarify") != "local"
                 or self.headers.get_content_type() != "application/json"
                 or self.server.local_dir is None):
             return self.send(403, {"error": "Use the local demo in live mode."})
@@ -104,7 +104,7 @@ if __name__ == "__main__":
     if args.live and not (args.local_dir / "model.safetensors").is_file():
         parser.error("Live mode needs --local-dir pointing at the pinned Qwen snapshot")
     with LocalDemo(args.port, args.local_dir if args.live else None, args.device) as server:
-        print(f"FinClarify · http://127.0.0.1:{server.server_port} · Ctrl+C to stop", flush=True)
+        print(f"LLM Clarify · http://127.0.0.1:{server.server_port} · Ctrl+C to stop", flush=True)
         try:
             server.serve_forever()
         except KeyboardInterrupt:

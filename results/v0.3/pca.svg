@@ -4,7 +4,7 @@
 <rect width="1080" height="522" rx="14" fill="#f8fafc"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="28.00" y="39.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Principal components of prompt representations</text>
-<text x="1052.00" y="37.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.3</text>
+<text x="1052.00" y="37.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  LLM Clarify v0.3</text>
 <rect x="30" y="61" width="14" height="14" rx="3" fill="#0a706a"/>
 <text x="52.00" y="74.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Answerable</text>
 <rect x="180" y="61" width="14" height="14" rx="3" fill="#bb4910"/>

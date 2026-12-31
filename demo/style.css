@@ -16,7 +16,7 @@ header{background:#fff;border-bottom:1px solid var(--hair)}
 .bar,.brand,nav,.row,.seg,.plain,.chip,.icon,.action,.link,.cardTitle{display:flex;align-items:center;gap:10px}
 .row,.bar{justify-content:space-between}
 .bar{height:65px}
-.brand{font-size:21px;font-weight:740;letter-spacing:-.6px}
+.brand{white-space:nowrap;font-size:21px;font-weight:740;letter-spacing:-.6px}
 .version{font:600 12px/1.6 ui-monospace,monospace;padding:0 7px;letter-spacing:0;color:var(--teal);background:#ebf6f3;border-radius:6px}
 nav{gap:20px}
 .plain{font-size:14px;gap:6px;color:var(--slate)}
@@ -112,3 +112,5 @@ footer{align-items:flex-start!important;flex-wrap:wrap}.graph{margin-top:12px}
 }
 
 .answer.short{white-space:pre-line;text-wrap:balance}.action.primary{white-space:nowrap}.action.primary:disabled{cursor:default}
+
+@media(max-width:360px){.brand .version{display:none}}

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 758" role="img">
-<title>Clarification probes across three wordings · FinClarify v0.5 · Qwen2.5 1.5B</title>
+<title>Clarification probes across three wordings · LLM Clarify v0.5 · Qwen2.5 1.5B</title>
 <desc>Balanced accuracy across 28 layers for direct wording, synonyms and keyword lures. Rows compare transfer and refitting. Columns compare the original and instructed prompts.</desc>
 <rect width="1080" height="758" rx="14" fill="#f8fafc"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="28.00" y="40.00" text-anchor="start" font-size="25" font-weight="700" fill="#142c45">Clarification probes across three wordings</text>
-<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  FinClarify v0.5</text>
+<text x="1052.00" y="38.00" text-anchor="end" font-size="15" font-weight="600" fill="#496079">Qwen2.5 1.5B  /  LLM Clarify v0.5</text>
 <line x1="29.00" y1="72.00" x2="57.00" y2="72.00" stroke="#244cb4" stroke-width="2.4"/>
 <circle cx="43.00" cy="72.00" r="4.1" fill="#244cb4" stroke="white" stroke-width="0.9" opacity="1"></circle>
 <text x="66.00" y="78.00" text-anchor="start" font-size="16" font-weight="400" fill="#142c45">Direct</text>

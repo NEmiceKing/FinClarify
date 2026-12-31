@@ -1,4 +1,4 @@
-# FinClarify v0.3 实验课 · 从一道股息题到 28 层线性探针
+# LLM Clarify v0.3 实验课 · 从一道股息题到 28 层线性探针
 
 [结果报告](README.md) · [事先写下的实验方案](PROTOCOL.md) · [v0.2 生成与评分](../v0.2/GUIDE.zh.md)
 
@@ -8,10 +8,10 @@
 
 ## 1　激活环境，确认文件
 
-在这台 Mac 已有的项目目录中运行。若从其他位置克隆仓库，请先进入自己的 FinClarify 目录。
+在这台 Mac 已有的项目目录中运行。若从其他位置克隆仓库，请先进入自己的 LLM-Clarify 目录。
 
 ```bash
-cd "$HOME/Desktop/Quantitative Finance/FinClarify"
+cd "$HOME/Desktop/Quantitative Finance/LLM-Clarify"
 source .venv/bin/activate
 python -c 'import sys, numpy as np; print(sys.executable, np.__version__)'
 ls -lh results/v0.3/hidden.npy
