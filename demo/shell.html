@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>FinClarify · Qwen2.5 / Intervention Lab</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23077068'/%3E%3Cpath d='M5 18H10L14 8L18 24L22 14H27' fill='none' stroke='white' stroke-width='2.6'/%3E%3C/svg%3E">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#076e64"/><path d="M5 20H11L15 9L20 27L24 16H31" stroke="white" stroke-width="2.7" stroke-linejoin="round" fill="none"/></svg>FinClarify<span class="version">v0.7</span></div>
+<nav><button id="translate" class="plain">EN</button><button id="guide" class="plain"></button><a class="plain github" href="https://github.com/NEmiceKing/FinClarify" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav>
+</div></header>
+<main class="wrap">
+<section class="intro"><div><h1 id="title"></h1><div id="subtitle" class="subtle"></div></div>
+<div class="seg" id="mode"></div></section>
+<section class="panel question">
+<div class="row" id="picker"></div>
+<div id="prompt"></div>
+<div id="custom" hidden></div>
+<div id="error" role="alert"></div>
+</section>
+<div class="row compare"><div class="row"><h2 id="compare-title"></h2><span id="change" class="chip"></span></div><div class="seg" id="arms"></div></div>
+<div id="answers" class="answers" aria-live="polite"></div>
+<section class="panel graph" id="signal">
+<div class="row graph-header"><div><h2 id="graph-title"></h2><div id="graph-caption" class="subtle"></div></div><div class="seg" id="graph-mode"></div></div>
+<div id="plot"></div>
+<div class="row metrics" id="metrics"></div>
+<div id="signal-help" class="subtle"></div>
+</section>
+<footer class="row"><span id="source"></span><a href="https://github.com/NEmiceKing/FinClarify/tree/v0.7/results/v0.7" target="_blank" rel="noopener noreferrer" id="report"></a></footer>
+</main>
+<dialog id="dialog"><div class="row dialogHead"><h2 id="dialogtitle"></h2><button id="close" class="icon" aria-label="关闭 / Close">✕</button></div><div id="dialogbody"></div></dialog>
+<script id="records" type="application/json">__EXAMPLES__</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

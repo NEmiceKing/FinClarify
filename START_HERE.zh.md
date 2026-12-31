@@ -1,6 +1,8 @@
 # FinClarify 实验入门
 
-**最新实验 [v0.6 · 第 18 层激活干预和方向消融](results/v0.6/GUIDE.zh.md)**。用 `python inspect_decision.py parking-zh-lure-q1-f1` 先看一个干预后由对变错的实例。这个命令不需要模型或 NumPy。
+**最新实验 [v0.7 · 自由生成验证和交互式 Demo](results/v0.7/GUIDE.zh.md)**。打开 [离线回放](demo/index.html)，先看班车票款题，再点题目下方的“英文版”。同一项干预让中文版改对、英文版改错。已有本地 Qwen 时，运行 `python serve_demo.py --live` 就能输入自己的题目。
+
+**回顾 [v0.6 · 第 18 层激活干预和方向消融](results/v0.6/GUIDE.zh.md)**。用 `python inspect_decision.py parking-zh-lure-q1-f1` 先看一个干预后由对变错的实例。这个命令不需要模型或 NumPy。
 
 **先试 [v0.5 · 同义改写与关键词干扰](results/v0.5/GUIDE.zh.md)**。用 `python probe_challenge.py` 重算迁移和跨场景探针。
 

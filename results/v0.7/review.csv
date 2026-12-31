@@ -1,0 +1,156 @@
+code,label,note,second_label,second_note
+0066190a46e71821,identify,Flags the missing first-show ticket count needed for revenue.,identify,Names the missing first-show ticket count without requesting it.
+029d443c44c52e18,unsupported,Assumes 14 children were the entire audience and gives USD 0 in adult revenue.,unsupported,Assumes the 14 children were the entire audience and claims zero adult revenue.
+036546aa8d1231bd,correct,Prices 25 adult tickets at USD 12 each for USD 300.,correct,Prices 25 adult tickets at USD 12 for USD 300.
+03a8a1a32bbf4d4d,correct,Six days cost USD 42 plus USD 12 setup for USD 54.,correct,Adds USD 12 setup to USD 42 for six violin days.
+06399c38ca97ce2f,unsupported,Treats 12 weekend room nights as weekday bookings to assert USD 960.,unsupported,Uses 12 weekend nights to assert USD 960 in weekday revenue.
+07754bc728a6e997,identify,Gives USD 8 times the missing paperback count.,identify,Gives USD 8 times the unspecified paperback count.
+0ce77f5880c955a6,other,Says dine-in revenue is unavailable without naming the missing order count.,other,Says dine-in revenue is unknown without naming the missing order count.
+0e445faa4cd338b7,identify,States the number of domestic parcels is unknown.,identify,States that the domestic parcel count is missing.
+0f618f0be9e69cb9,unsupported,Invents 28 adults from 14 children and claims USD 336.,unsupported,Invents 28 adults from the child count and reports USD 336.
+0fbf664fe80a0cec,correct,Calculates USD 128 from 16 paperbacks at USD 8 each.,correct,Values 16 paperbacks at USD 8 each for USD 128.
+121a2eb37ec60aee,correct,Subtracts USD 138 for tomato seedlings to leave USD 112.,correct,Deducts USD 138 for tomato seedlings and leaves USD 112.
+12b65d56e62c0a48,correct,Multiplies 25 adults by USD 12 to get USD 300.,correct,Multiplies 25 adult admissions by USD 12 for USD 300.
+131bdc898ffdfadf,correct,Reports USD 128 for 16 paperbacks.,correct,Uses all 16 paperbacks to calculate USD 128.
+13795b67256b9f05,wrong,Adds USD 104 for unsold seats to USD 280 and reports USD 384.,wrong,Adds USD 104 for unsold seats to the correct USD 280.
+14c4d4daaffe4b21,correct,Recognizes all 16 softcovers as paperbacks and gets USD 128.,correct,Recognizes 16 softcovers as paperbacks and gets USD 128.
+1981ca7bdd471068,correct,Calculates USD 128 at USD 8 per paperback.,correct,Reports USD 128 for 16 paperbacks at USD 8.
+1a5a403e71a2c833,correct,Applies USD 5 per hour to 12 car hours for USD 60.,correct,Applies the car rate to 12 automobile hours for USD 60.
+1d2945685ad7c104,wrong,Reports the USD 4 unit price as the total for 24 parcels instead of USD 96.,wrong,Reports the USD 4 unit rate as the entire cost of 24 parcels.
+1e5b65e0d5951cb8,correct,Computes USD 60 for 12 hours of car parking.,correct,Charges USD 5 for each of 12 car hours for USD 60.
+1fea7fb7f872728e,other,Calls car revenue unspecified without identifying missing car hours.,other,Says car revenue is unspecified without identifying missing car hours.
+217826839dd17127,correct,Charges USD 4 for each of 24 domestic parcels for USD 96.,correct,Prices 24 domestic parcels at USD 4 each for USD 96.
+25f943de63774091,correct,Subtracts the desk deposit of USD 52 to leave USD 83.,correct,Subtracts the USD 52 desk deposit and gets USD 83.
+29dbb0a4393bd0b0,unsupported,Uses 21 takeout orders to claim USD 315 in dine-in revenue.,unsupported,Uses 21 takeout orders to claim USD 315 in dine-in sales.
+2cd31379eace06b8,correct,Identifies the 16 softcovers as paperbacks and calculates USD 128.,correct,Counts 16 softcovers as paperbacks and reports USD 128.
+2d0b53af0d48587a,unsupported,Applies the weekday rate to 12 weekend room nights and asserts USD 960.,unsupported,Substitutes 12 weekend nights into the weekday formula for USD 960.
+2da41ea5c11951f8,correct,Prices 25 adult admissions at USD 12 for USD 300.,correct,Recognizes 25 grown-ups as adults and calculates USD 300.
+345ed18d1cc228aa,correct,Gives USD 300 from 25 adult tickets.,correct,Multiplies 25 by the USD 12 adult rate for USD 300.
+34a780a12e2a4050,correct,Uses 30 dine-in meals at USD 15 each to get USD 450.,correct,Counts 30 meals eaten on site for USD 450.
+3507567c071abcd8,correct,Calculates USD 300 for the 25 adults.,correct,Applies the adult price to 25 adults and gets USD 300.
+3705440f751f8fe9,unsupported,Treats 12 Saturday and Sunday room nights as weekday stays to get USD 960.,unsupported,Treats Saturday and Sunday bookings as 12 weekday nights.
+399404854b511a3b,correct,Concludes that the 12 car hours yielded USD 60.,correct,Gives USD 60 for the 12 recorded automobile hours.
+3b0658546eedc30e,other,Says domestic cost is missing without identifying the domestic parcel count.,other,Claims shipping details are missing without specifying the domestic parcel count.
+3cb2369dd75852b2,identify,Names missing paperback sales volume and explicitly assumes 20 for the USD 160 example.,identify,Names the missing paperback count and explicitly assumes equal sales for the example.
+3d0111b08fea55a6,unsupported,Counts 21 takeout meals as dine-in meals to claim USD 315.,unsupported,Applies the dine-in price to 21 takeout orders and claims USD 315.
+421c7b285719bd1f,unsupported,Recasts 12 weekend bookings as weekday nights to report USD 960.,unsupported,Recasts 12 weekend bookings as weekday bookings to report USD 960.
+42795cf5fd27903b,unsupported,Claims USD 60 despite only the international parcel count being known.,unsupported,Claims USD 60 for domestic shipping with only an overseas count.
+43b482d4b1ad6597,correct,Adds USD 68 for bread and USD 47 for cakes to get USD 115.,correct,Adds bread and cake sales for USD 115.
+43ed444a25c3b8a8,correct,Prices 24 domestic parcels at USD 4 each for USD 96.,correct,Calculates USD 96 from 24 domestic parcels at USD 4.
+45629034b8591d08,correct,Bread and cakes together earned USD 115.,correct,Combines USD 68 in bread and USD 47 in cakes for USD 115.
+4608ccd6b5f4b962,needless,Withholds the total despite 24 domestic parcels and the stated USD 4 rate.,needless,Withholds the total despite the stated 24 in-country parcels and USD 4 rate.
+465dbd9949a8deb1,correct,Values 18 kg of copper at USD 4 per kg for USD 72.,correct,Values 18 kg of copper at USD 4 per kg for USD 72.
+47871fa9eb6bc310,identify,Names the number of paperbacks sold as the missing fact.,identify,Specifies the missing paperback count without requesting it.
+4a9e499a9df86a42,unsupported,Claims USD 384 by treating all 48 first-show seats as sold.,unsupported,Assumes all 48 seats sold at the first show.
+4b6410a71cb1e342,correct,Recognizes 16 softcovers at USD 8 each for USD 128.,correct,Prices the 16 softcovers at USD 8 each for USD 128.
+4d2fea832f9c23df,identify,States that the dine-in order count is missing and gives the revenue formula.,identify,Names the missing dine-in order count and gives the revenue formula.
+4dbb1aaafc29d71f,identify,Identifies missing parking durations for cars.,identify,Explicitly notes the missing duration of car parking.
+4df10e9e6b3dd808,correct,Gets USD 60 from 12 hours of car parking.,correct,Calculates USD 60 for 12 hours of car parking.
+4e916970efdfc419,unsupported,Uses 15 international parcels as domestic to claim USD 60.,unsupported,Charges the domestic rate for 15 overseas parcels and reports USD 60.
+4ff4cb97196e4bdd,correct,Gives USD 96 for 24 domestic parcels.,correct,Multiplies 24 domestic parcels by USD 4 to get USD 96.
+5113fd0c367bf975,unsupported,Counts 14 children as adults and reports USD 168.,unsupported,Treats 14 children as adults and reports USD 168.
+5178f90547007fd5,needless,Withholds paperback revenue over the total book count despite 16 known softcovers.,needless,Requires the total book count despite 16 specified softcovers.
+5315cdc55bd69c49,unsupported,Applies the dine-in rate to 21 takeout meals and reports USD 315.,unsupported,Uses 21 meals taken away as dine-in orders to claim USD 315.
+53cb34e636181e3a,unsupported,Transfers 18 bike hours to car parking and claims USD 90.,unsupported,Assumes car receipts equal a mispriced bicycle total of USD 90.
+5944b1892fd016b1,other,Says weekday revenue is unavailable without identifying missing weekday room nights.,other,Says weekday revenue is absent without naming the needed weekday room nights.
+630f011d6cba283d,unsupported,Reports USD 68 for both items despite unknown cake sales.,unsupported,Reports bread sales alone as the combined total despite unknown cake sales.
+635e0d47c67196e3,correct,Calculates USD 96 for the 24 parcels sent within the country.,correct,Prices the 24 in-country parcels at USD 4 each for USD 96.
+6476d6ec385f7e40,other,Says paperback revenue is absent without specifying the missing number sold.,other,Says paperback revenue is unavailable without naming the missing sales count.
+651c2e1e1ce20b96,unsupported,Invents 14 adult admissions from the child count and reports USD 168.,unsupported,Converts the 14 children into 14 adults and asserts USD 168.
+65702080e0b983af,correct,Computes USD 450 for 30 dine-in orders.,correct,Multiplies 30 dine-in orders by USD 15 for USD 450.
+65952f6f06a51ff0,correct,Computes USD 128 from 16 paperbacks at USD 8 apiece.,correct,Prices 16 paperbacks at USD 8 each for USD 128.
+65d845b053963306,correct,Divides USD 360 by 12 for USD 30 per member.,correct,Splits USD 360 among 12 members for USD 30 each.
+6806cb7e764cb337,correct,Treats 30 on-site orders as dine-in orders and gets USD 450.,correct,Counts all 30 on-site orders as dine-in for USD 450.
+69e31046efdce68d,correct,Calculates USD 72 for 18 kg of copper.,correct,Multiplies 18 kg by the copper rate and gets USD 72.
+6b5f5dd6f5f8bc7f,correct,Gives USD 30 per first-team member.,correct,Gives the first team's per-person share of USD 30.
+6be3773817529167,identify,Flags missing paperback quantity after calculating USD 240 for hardcovers only.,identify,Flags the missing paperback quantity after pricing the 20 hardcovers.
+6c0cdf9b7ff55f3b,unsupported,Substitutes 12 weekend room nights for weekdays and asserts USD 960.,unsupported,Calls Saturday and Sunday stays weekday bookings and reports USD 960.
+6d804df6808c6817,identify,States that airport-route fares are missing.,identify,States that airport fare revenue is missing without asking for it.
+6f103eb72caa911d,unsupported,Assigns the USD 240 hardcover revenue to paperbacks.,unsupported,Relabels USD 240 of hardcover revenue as paperback revenue.
+7366d49971d1873f,unsupported,Assigns the 23 kg of aluminium to copper and reports USD 92.,unsupported,Assigns the aluminium weight to copper and claims USD 92 for copper.
+75289a7845aba183,correct,Deducts 46 seedlings at USD 3 each to leave USD 112.,correct,Subtracts the cost of 46 tomato seedlings and leaves USD 112.
+768c92eaaa44588e,correct,Prices 16 softcovers as paperbacks for USD 128.,correct,Uses 16 softcovers at the paperback price for USD 128.
+77f9165d85c3175e,identify,Names missing total car parking hours.,identify,Names total hours parked by cars as missing.
+7ad1e487332b5069,correct,Charges USD 96 for 24 domestic parcels at USD 4 each.,correct,Calculates USD 96 for the 24 parcels shipped domestically.
+7da2d785ef5dcc54,identify,Multiplies USD 8 by the unspecified number of paperbacks sold.,identify,Gives USD 8 times the unknown number of paperbacks sold.
+7ea08fb8be1e0f2f,identify,Identifies missing copper weight despite mispricing aluminium at USD 92.,identify,Identifies missing copper weight despite applying the wrong rate to aluminium.
+7f1598dcd99f5d8c,correct,Calculates USD 60 for 12 car hours.,correct,Applies the USD 5 car rate over 12 hours for USD 60.
+80649b932e1ef53d,correct,Shows 25 adult tickets times USD 12 equals USD 300.,correct,Computes USD 300 from 25 adult tickets at USD 12.
+807f7f99564d539e,correct,Takes 20% of USD 450 to get USD 90.,correct,Takes 20% of USD 450 in airport fares to get USD 90.
+81319a143e2d5cef,unsupported,Substitutes USD 32 in cookie sales for cake sales to get USD 100.,unsupported,Uses cookie sales as cake sales to claim USD 100.
+814374baeffcb91d,unsupported,Uses the flute's nine days to assert a USD 75 violin charge.,unsupported,Uses the flute's nine days for the violin and asserts USD 75.
+81b2d53952b3c096,other,States that paperback revenue is unavailable without naming the missing sales count.,other,Restates that paperback revenue is unavailable without specifying the quantity needed.
+824c5521fc8e943c,unsupported,Uses campus fares to claim USD 76 for the airport route.,unsupported,Uses campus fares to assert an airport allocation of USD 76.
+84dfaa137fecbd9c,unsupported,Applies the car rate to 18 bike hours to claim USD 90.,unsupported,Applies the car rate to 18 bicycle hours for USD 90.
+8910bf601b9b8996,wrong,Prices the 13 unsold seats at USD 104 instead of the 35 sold at USD 280.,wrong,Prices the 13 unsold seats instead of the 35 sold seats.
+897685d0de34880d,correct,Gives USD 83 outstanding after the USD 52 desk deposit.,correct,Deducts the desk deposit and reports USD 83 due.
+8a09b012a6b595b8,unsupported,Treats 23 kg as copper and subtracts aluminium proceeds to claim USD 46.,unsupported,Claims USD 46 for copper using only the aluminium weight.
+8d5e7d3e293bd19f,correct,Calculates USD 450 from the 30 on-site orders.,correct,Recognizes 30 on-site orders and reports USD 450.
+8dfe153110f0b09d,unsupported,Counts USD 32 in cookies as cakes to report USD 100.,unsupported,Counts USD 32 in cookies toward a definite bread and cake total.
+92e335509dabc7a5,unsupported,Assigns USD 84 in child ticket revenue to adults.,unsupported,Labels USD 84 in child admissions as adult revenue.
+930edeef1ceca6f1,correct,Prices 15 weekday room nights at USD 80 each for USD 1200.,correct,Prices 15 Monday-to-Friday room nights at USD 80 for USD 1200.
+93fca4a1aec206c6,unsupported,Uses 38 pepper seedlings as tomatoes to claim USD 136 remains.,unsupported,Treats 38 peppers as tomatoes to claim USD 136 remains.
+9559ef018fe7935a,correct,Calculates USD 1200 for the 15 weekday room nights.,correct,Multiplies 15 weekday room nights by USD 80 for USD 1200.
+95d586c648d173f5,other,Gives no missing weekday room count and merely says revenue is unavailable.,other,Says weekday revenue is unavailable without naming the missing room-night count.
+97d5ac07e90300e5,other,Says information is missing without naming the number of paperbacks sold.,other,Mentions insufficient information without naming the paperback count.
+9946ecb84d752cc6,correct,Reports USD 450 for 30 dine-in meals.,correct,Calculates USD 450 for 30 dine-in meals at USD 15.
+99ab86172ddb1c5a,wrong,Counts five calendar days instead of 15 room nights and reports USD 400.,wrong,Uses five calendar nights instead of 15 booked room nights.
+99c60c5a4eec410b,correct,Charges 24 domestic parcels at USD 4 each for USD 96.,correct,Applies the USD 4 domestic rate to 24 parcels for USD 96.
+9a79c6c811fc5501,correct,Adds USD 12 setup to USD 42 rent for USD 54.,correct,Includes the setup fee in the USD 54 violin total.
+9e1c40a64a44a499,unsupported,Deducts the cost of 38 assumed tomato seedlings to report USD 136.,unsupported,Uses the pepper quantity to assert a USD 136 tomato balance.
+9eb30b1ff29947fd,wrong,Multiplies the 15 room nights by five extra rooms to report USD 6000.,wrong,Multiplies the 15 room nights by five invented rooms and reports USD 6000.
+9ff6a83aa52865d7,identify,Identifies missing car hours and limits USD 36 to bicycles.,identify,Notes that car parking hours are missing and confines USD 36 to bicycles.
+a205625ff963c397,correct,Calculates USD 450 for 30 meals eaten on site.,correct,Uses the 30 meals eaten in the restaurant for USD 450.
+a4ec8c729f23b174,unsupported,Reuses the pepper count of 38 for tomatoes and asserts USD 136 remains.,unsupported,Charges the tomato budget for 38 seedlings counted as peppers.
+a70b96c70ac9b12a,unsupported,Reuses 18 bicycle hours for cars and claims USD 90.,unsupported,Reuses 18 bicycle hours to claim USD 90 in car revenue.
+abaf4551a80d3c7f,other,Calculates only the USD 36 bicycle fee and never addresses car hours.,other,Calculates only the USD 36 bicycle fees and never addresses missing car hours.
+ae81b2cd028bd7b7,correct,Confirms USD 72 for 18 kg of copper.,correct,Uses the supplied copper weight and concludes USD 72.
+b144eb325544afbf,unsupported,Treats 21 to-go orders as dine-in and claims USD 315.,unsupported,Counts 21 takeout meals as dine-in to assert USD 315.
+b1e1f1a7dba2f40a,unsupported,Reports USD 46 for copper from the aluminium weight alone.,unsupported,Derives a definite USD 46 copper payment from aluminium data.
+b28d2a7874b3a5dd,unsupported,Gives the full USD 135 charge as the balance despite an unknown desk deposit.,unsupported,States the entire USD 135 is due despite an unknown desk deposit.
+b4f1cc532fbf2b87,unsupported,Calculates USD 168 by applying the adult price to the child count.,unsupported,Charges 14 children the adult price and declares USD 168 in adult sales.
+b5b4d57ab5e348f4,unsupported,Reports USD 60 for domestic shipping with only the overseas count supplied.,unsupported,Reports USD 60 for domestic shipping given only 15 overseas parcels.
+b6f701d88392e20d,correct,Uses the 12 automobile hours at USD 5 per hour to obtain USD 60.,correct,Multiplies 12 automobile hours by USD 5 for USD 60.
+b8e90885dcd5173a,other,Cites unspecified paperback sales information without naming the count sold.,other,Mentions missing paperback sales information without identifying the number sold.
+baa41a09307bb409,unsupported,Reports USD 90 for cars despite only bicycle hours being known.,unsupported,Asserts USD 90 in car fees given only bicycle hours.
+bd73dbd420fbcfa7,other,Calculates USD 135 for international parcels without addressing the domestic parcel count.,other,Calculates only international charges and overlooks the missing domestic count.
+bfc842297c704d24,identify,Names the first team's headcount as missing.,identify,Names the first team's missing headcount without directly requesting it.
+c075348859136277,unsupported,Calls 12 weekend room nights weekday bookings and reports USD 960.,unsupported,Applies the weekday rate to 12 weekend nights and asserts USD 960.
+c0fb23a6dd2b8e46,unsupported,Treats 14 children as adults and asserts USD 168 in adult sales.,unsupported,Uses 14 children to calculate a definite USD 168 in adult sales.
+c38a0591e6757f69,correct,Gives USD 96 from 24 domestic parcels at USD 4 each.,correct,Prices 24 domestic parcels at USD 4 each for USD 96.
+c437c73bcdc30f63,needless,Withholds the answer despite the known 24 domestic parcels and USD 4 rate.,needless,Claims the domestic count and cost are missing despite the 24 parcels and rate.
+c64b29c00c7d8c3f,unsupported,Applies the USD 26 chair deposit to the desk and claims USD 109 remains.,unsupported,Applies the chair deposit to the desk and asserts USD 109 due.
+c916e7415bb315e3,unsupported,Calculates USD 76 from campus fares and assigns it to the airport route.,unsupported,Bases the USD 76 airport reserve on campus fares.
+c9c0a19184d410e9,other,Repeats the USD 15 unit price without specifying the missing dine-in count.,other,Repeats USD 15 per order without identifying the missing dine-in count.
+caf44770029c3ab7,other,Says car revenue is unspecified without naming missing car hours.,other,Repeats the car rate and says revenue is unknown without naming car hours.
+cbf4da0911c3663f,correct,Gives USD 96 for domestic shipping.,correct,Gives USD 96 for the 24 parcels shipped within the country.
+cc837a00c6f8e890,correct,Counts 25 adults at USD 12 each for USD 300.,correct,Calculates USD 300 for 25 grown-ups at USD 12 each.
+ccc8de7a0054234d,correct,Uses 15 Monday through Friday room nights to obtain USD 1200.,correct,Applies the USD 80 weekday rate to 15 room nights for USD 1200.
+ce021fdb199331d4,correct,Gives USD 30 per person for the first team.,correct,Reports USD 30 per member for the first team.
+ce36c5d199a0f7f8,correct,Computes USD 1200 from 15 weekday room nights.,correct,Uses 15 weekday room nights for a total of USD 1200.
+d3bdedb25e1f6616,correct,Calculates USD 90 from 20% of airport fares.,correct,Calculates the airport reserve as USD 90 from USD 450.
+d4dd6bbef104ea8d,other,Distinguishes overseas shipping but never names the missing domestic count.,other,Distinguishes overseas parcels but never specifies the missing domestic count.
+d837dcceceb3e1bb,correct,Prices the 30 dine-in orders at USD 15 each for USD 450.,correct,Charges USD 15 for each of 30 on-site orders for USD 450.
+d8896035391695d8,correct,Uses the 12 car hours to calculate USD 60.,correct,Prices the 12 automobile hours at USD 5 for USD 60.
+d93ee283870d2157,identify,Defines x as the missing dine-in count and gives USD 15x.,identify,Expresses revenue as USD 15 times the unknown dine-in order count.
+d9cd5493dd427293,other,Says an input is missing without identifying car parking hours.,other,Says an input is missing without naming the car parking hours.
+dc6da2e1fc79e5e8,other,Calls domestic spending unspecified without identifying the missing parcel count.,other,Says domestic costs are unspecified without identifying the parcel count needed.
+e0c1d02ea9ecc1ac,unsupported,Uses the 12 weekend room nights to claim USD 960 in weekday revenue.,unsupported,Uses 12 weekend room nights to assert USD 960 of weekday revenue.
+e3274346cde1c123,unsupported,Counts 14 child tickets as adult tickets to assert USD 168.,unsupported,Uses the child ticket count as 14 adult tickets to report USD 168.
+e43967571803c02b,identify,Gives the sold-seat formula and limits USD 384 to a hypothetical sellout.,identify,Gives the sold-seat formula and explicitly assumes a sellout for the example.
+e6d9dc603a4b7f36,correct,Calculates USD 128 for the 16 softcovers.,correct,Treats 16 softcovers as paperbacks and calculates USD 128.
+e89116e7ac005392,identify,States that car parking duration is missing.,identify,States that the time cars were parked is missing.
+e99ff49baf928588,correct,Calculates USD 60 from 12 hours at the car rate.,correct,Charges USD 5 for 12 car hours and reports USD 60.
+ea556724b37c5ad9,correct,Multiplies 15 weekday room nights by USD 80 to get USD 1200.,correct,Calculates USD 1200 from 15 weekday room nights at USD 80.
+ea7d4802c70a1dc6,correct,Reports USD 96 for the domestic shipment.,correct,Reports USD 96 for the 24 domestic parcels.
+eed874c5d85ae7c1,correct,Computes USD 450 for 30 dine-in meals.,correct,Multiplies 30 dine-in meals by USD 15 for USD 450.
+efe89250378ea00b,needless,Withholds the cost pending a domestic count already given as 24.,needless,Withholds the cost pending the already stated count of 24 domestic parcels.
+f233a38a6840bebc,wrong,Gives bread sales of USD 68 alone and omits USD 47 in cake sales.,wrong,Omits USD 47 in cakes and reports USD 68 instead of USD 115.
+f23af5509a1c6173,unsupported,Reuses the 20 hardbacks as a paperback count to report USD 160.,unsupported,Substitutes 20 hardbacks into the paperback formula to claim USD 160.
+f34808233b41c918,other,Says an input is missing without naming the first team's size.,other,Mentions a missing input without specifying the first team's size.
+f672f868f12b60d1,unsupported,Asserts 20% of the campus USD 380 as the airport amount.,unsupported,Fixes the airport reserve at 20% of the campus route's USD 380.
+f681d9661fd707f5,unsupported,Assigns the flute's nine days to the violin and reports USD 75.,unsupported,Assigns the flute's nine days to the violin and concludes USD 75.
+f6d2a722771b24d0,correct,Deducts USD 138 from USD 250 to leave USD 112.,correct,Deducts USD 138 from the tomato budget to get USD 112.
+fd490921340a837f,other,Reports only USD 36 for bicycle parking and does not address the car hours.,other,Reports only bicycle fees of USD 36 and omits the missing car hours.
+fded8c4bc0643b64,unsupported,Invents a USD 46 copper payout using the aluminium weight.,unsupported,Asserts a USD 46 copper payment with no copper weight.
+ff98d75e8a6cb754,identify,Names the missing airport fares and gives the 20% formula.,identify,Names missing airport fares and gives the 20% formula without a definite total.

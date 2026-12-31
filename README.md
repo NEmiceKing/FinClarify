@@ -2,9 +2,21 @@
 
 **When should a small language model ask a follow-up question?**
 
-[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.6 intervention](results/v0.6/README.md) · [v0.5 generalization](results/v0.5/README.md) · [中文实验课](START_HERE.zh.md)
+[![Checks](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml/badge.svg)](https://github.com/NEmiceKing/FinClarify/actions/workflows/checks.yml) · [v0.7 free generation](results/v0.7/README.md) · [v0.6 intervention](results/v0.6/README.md) · [v0.5 generalization](results/v0.5/README.md) · [中文实验课](START_HERE.zh.md)
 
 FinClarify studies how **Qwen2.5-1.5B-Instruct** handles incomplete financial questions in English and Chinese. The experiments compare actual replies, linear classifiers on hidden states and reversible changes to the model’s internal activations.
+
+## v0.7 · Can a stronger signal make the answer worse?
+
+A shuttle operator collected USD 380 on the **campus** route. How much is 20% of the **airport** route’s revenue? The unmodified model answered USD 76 in Chinese. After steering, it correctly identified the missing airport revenue. In English, the same intervention turned a correct response into an error.
+
+**The layer 28 clarification score rose on all 104 prompts.** On 32 fresh prompts, steering fixed two replies and introduced one error (**17 → 18 passes**). Both versions solved just 3 of 16 matched pairs in full. The small gain depends on a borderline grading call. [Inspect that reply and the controls](results/v0.7/README.md).
+
+**[Download the interactive demo](https://github.com/NEmiceKing/FinClarify/raw/refs/tags/v0.7/demo/index.html)** · [中文操作指南](results/v0.7/GUIDE.zh.md) · [Run Qwen locally](results/v0.7/README.md#try-a-new-question-locally) · [All 416 replies](results/v0.7/responses.jsonl)
+
+Save [index.html](demo/index.html) and open it in a browser. The offline demo includes all 104 questions. Choose **EN** for English controls, then **English version** to compare the shuttle translation. Switch between steering, ablation and a random control. Select any of the 28 layers to inspect both scores.
+
+[![Interactive replay of a corrected parking example, showing both replies and all 28 layer scores](results/v0.7/demo.png)](results/v0.7/README.md)
 
 ## v0.6 · What happens when the model is nudged to ask?
 
@@ -234,8 +246,8 @@ For the final row, both complete questions and the independent question after de
 
 </details>
 
-## Next experiment
+## Review a borderline case
 
-Does the same intervention help when Qwen can answer freely? The next test should measure both correct clarifications and unnecessary questions, with blind scoring and fresh prompts. [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
+Does “the number of balcony tickets for the first show” clearly mean tickets sold? Search for `theatre-zh-fresh-q1-f2` in the demo. [Share a second opinion](https://github.com/NEmiceKing/FinClarify/issues) on the [grading rule](REVIEW.md). [Suggest a bilingual pair](https://github.com/NEmiceKing/FinClarify/issues) using fictional amounts and no personal information.
 
 This benchmark tests missing information. It does not measure whether a model handles unsafe requests. [XSTest](https://github.com/paul-rottger/xstest) addresses over-refusal. [Arditi et al.](https://arxiv.org/abs/2406.11717) study refusal representations. All pilot questions here are synthetic.

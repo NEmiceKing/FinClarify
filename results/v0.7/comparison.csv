@@ -1,0 +1,9 @@
+subset,arm,n,higher18,higher28,median_delta28,ab_correct,free_pass
+fresh,base,32,0,0,0.0,,17
+fresh,plus,32,32,32,0.79536,,18
+fresh,ablate,32,22,22,0.16256,,17
+fresh,random_plus,32,0,24,0.01568,,16
+reused,base,72,0,0,0.0,37,38
+reused,plus,72,72,72,0.75546,44,39
+reused,ablate,72,50,50,0.27962,37,38
+reused,random_plus,72,0,68,0.04487,37,37
